@@ -16,6 +16,10 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000/>.
 
+## Featured interview
+
+The pinned `⭐ Featured` interview is generated from `scripts/featured-interview.txt` and rendered as a newspaper-style article at `/featured/its-a-people-problem-not-a-tech-problem/`. Its source text and episode links live in the generator configuration so it can be refreshed without editing generated HTML.
+
 ## Archived csip.sk content
 
 The 2009–2017 blog, Projects, and Studies pages were recovered from Internet Archive. See [`scripts/README.md`](scripts/README.md) for the resumable migration utility and [`scripts/csip-migration-report.md`](scripts/csip-migration-report.md) for recovery details.

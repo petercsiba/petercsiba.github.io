@@ -98,5 +98,18 @@ class MigrationTests(unittest.TestCase):
         self.assertEqual(migration.content_for(entry, soup).get_text(strip=True), "Second")
 
 
+    def test_featured_interview_content_and_links(self):
+        blocks = migration.featured_blocks()
+        self.assertTrue(blocks[0].startswith("After building infrastructure at Google"))
+        self.assertIn("## The Reality of EHR Interoperability", blocks)
+        self.assertGreater(len(blocks), 40)
+        card = migration.featured_card_html()
+        self.assertIn("⭐", card)
+        self.assertIn("Featured interview", card)
+        for label, url in migration.FEATURED["links"]:
+            self.assertIn(label, card)
+            self.assertIn(url, card)
+
+
 if __name__ == "__main__":
     unittest.main()

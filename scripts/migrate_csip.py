@@ -39,6 +39,17 @@ ASSET_MAP_FILE = CACHE / "asset-map.json"
 FAILURES_FILE = CACHE / "failures.json"
 PENDING_FILE = ROOT / "scripts" / "csip-pending-media.json"
 REPORT_FILE = ROOT / "scripts" / "csip-migration-report.md"
+FEATURED = {
+    "path": "featured/its-a-people-problem-not-a-tech-problem/",
+    "title": "It’s a people problem, not a tech problem.",
+    "source": "scripts/featured-interview.txt",
+    "links": [
+        ("[YouTube]", "https://www.youtube.com/watch?v=spuVLGlbors"),
+        ("[Apple Podcasts]", "https://podcasts.apple.com/gb/podcast/s3-e2-its-a-people-problem-not-a-tech-problem/id1734000908?i=1000787141266"),
+        ("[Spotify]", "https://open.spotify.com/episode/38Fx1qDvfHBo91ec4wzY3E?si=48674658a0064eb5"),
+        ("[LinkedIn]", "https://www.linkedin.com/feed/update/urn:li:activity:7542654600387145730/"),
+    ],
+}
 
 ARCHIVE_TIMESTAMP = "20251018231518"
 ARCHIVE_PREFIX = "https://web.archive.org/web/"
@@ -753,6 +764,7 @@ def header_markup() -> str:
     <div class="shell-wide header-row">
       <a class="site-name" href="/">Peter Csiba</a>
       <nav aria-label="Main navigation">
+        <a href="/featured/its-a-people-problem-not-a-tech-problem/">⭐ Featured</a>
         <a href="/#archive">Archive</a>
         <a href="https://blog.petercsiba.com/">Current writing</a>
         <a href="/#about">About</a>
@@ -910,6 +922,7 @@ def render_index(entries: list[dict]) -> str:
 <body>
 {header_markup()}
   <main class="shell-narrow home-main">
+{featured_card_html()}
     <section class="hero" id="about">
       <img class="hero-portrait" src="images/peter-profile.webp" alt="Peter Csiba portrait" width="112" height="112">
       <div class="hero-copy">
@@ -1074,11 +1087,38 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .footer-links a { color: #666; text-decoration: none; }
 .footer-links a:hover { color: var(--accent); }
+.featured-strip { margin-bottom: 42px; padding: 22px 0 26px; border-top: 3px double var(--ink-strong); border-bottom: 3px double var(--ink-strong); }
+.featured-label { margin: 0 0 8px; color: var(--link); font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.featured-star { color: var(--accent); }
+.featured-strip h2 { margin: 0 0 12px; color: var(--ink-strong); font-family: var(--font-serif); font-size: clamp(29px, 4vw, 38px); font-weight: 400; line-height: 1.18; letter-spacing: -.015em; }
+.featured-strip h2 a { color: var(--ink-strong); text-decoration: none; }
+.featured-strip h2 a:hover { color: var(--link); text-decoration: underline; }
+.featured-standfirst { margin: 0 0 14px; font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.6; }
+.featured-links { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.featured-links a { color: var(--link); text-decoration: none; }
+.featured-links a:hover { color: var(--accent); text-decoration: underline; }
+.interview-page { padding-top: 34px; }
+.interview-masthead { padding: 16px 0 28px; text-align: center; border-bottom: 3px double var(--ink-strong); }
+.interview-kicker { margin: 0 0 10px; color: var(--link); font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
+.interview-masthead-name { margin: 0; color: var(--muted); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
+.interview-masthead h1 { margin: 16px auto 12px; max-width: 900px; color: var(--ink-strong); font-family: var(--font-serif); font-size: clamp(38px, 6vw, 62px); font-weight: 400; line-height: 1.08; letter-spacing: -.02em; }
+.interview-standfirst { margin: 0 auto 22px; max-width: 720px; font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.55; color: #444; }
+.interview-byline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.interview-episode-links a { color: var(--link); text-decoration: none; }
+.interview-episode-links a:hover { color: var(--accent); text-decoration: underline; }
+.interview-body { margin: 36px 0 44px; column-count: 2; column-gap: 52px; column-rule: 1px solid var(--line); font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.72; hyphens: auto; }
+.interview-body p { margin: 0 0 1.15em; break-inside: avoid; }
+.interview-body h2 { column-span: all; margin: 34px 0 22px; padding: 14px 0; color: var(--ink-strong); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: var(--font-serif); font-size: 27px; font-weight: 400; letter-spacing: .03em; text-align: center; text-transform: uppercase; }
+.interview-question { color: var(--ink-strong); font-family: var(--font-sans); font-weight: 600; break-after: avoid; }
+.question-mark { margin-right: 6px; color: var(--accent); }
+.speaker { color: var(--link); font-family: var(--font-sans); font-size: .82em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.lead-paragraph::first-letter { float: left; padding: 5px 9px 0 0; color: var(--link); font-family: var(--font-serif); font-size: 3.4em; line-height: .82; }
 @media (max-width: 900px) {
   .article-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .article-aside { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .aside-card { margin-bottom: 0; }
   .archive-links { grid-column: 1 / -1; }
+  .interview-body { column-count: 1; column-rule: none; }
 }
 @media (max-width: 640px) {
   .shell-wide, .shell-narrow { width: min(calc(100% - 28px), 768px); }
@@ -1099,12 +1139,138 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .entry-content { font-size: 17px; }
   .article-aside { grid-template-columns: 1fr; }
   .archive-links { grid-column: auto; }
+  .featured-strip h2 { font-size: 29px; }
+  .interview-masthead h1 { font-size: 35px; }
+  .interview-standfirst { font-size: 18px; }
+  .interview-byline { flex-direction: column; }
 }
 @media print {
   .site-header nav, .article-aside, .breadcrumbs, .site-footer { display: none; }
   .article-layout { display: block; }
 }
 """
+
+def featured_blocks() -> list[str]:
+    """Parse the newspaper interview source into paragraphs, headings, and Q&A."""
+    source = (ROOT / FEATURED["source"]).read_text(encoding="utf-8")
+    blocks = []
+    current = []
+
+    def flush() -> None:
+        if current:
+            blocks.append(" ".join(current))
+            current.clear()
+
+    for line in source.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("## "):
+            flush()
+            blocks.append("## " + stripped[3:].strip())
+        elif not stripped:
+            flush()
+        else:
+            current.append(stripped)
+    flush()
+    return blocks
+
+
+def featured_links_html() -> str:
+    return " · ".join(
+        f'<a href="{html.escape(url, quote=True)}" target="_blank" rel="noopener noreferrer">{label}</a>'
+        for label, url in FEATURED["links"]
+    )
+
+
+def featured_body_html() -> str:
+    speaker = re.compile(r"^(Peter Csiba|Csiba):\s*(.+)$")
+    parts = []
+    first_paragraph = True
+    for block in featured_blocks()[2:]:
+        if block.startswith("## "):
+            parts.append(f"<h2>{html.escape(block[3:])}</h2>")
+            continue
+        match = speaker.match(block)
+        if match:
+            parts.append(
+                f'<p class="interview-answer"><span class="speaker">{html.escape(match.group(1))}:</span> '
+                f'{html.escape(match.group(2))}</p>'
+            )
+            continue
+        if block.endswith("?"):
+            parts.append(
+                f'<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> '
+                f'{html.escape(block)}</p>'
+            )
+            continue
+        css_class = ' class="lead-paragraph"' if first_paragraph else ""
+        parts.append(f"<p{css_class}>{html.escape(block)}</p>")
+        first_paragraph = False
+    return "\n".join(parts)
+
+
+def featured_card_html() -> str:
+    standfirst = html.escape(featured_blocks()[0])
+    return f"""    <section class="featured-strip" aria-labelledby="featured-heading">
+      <p class="featured-label"><span class="featured-star" aria-hidden="true">⭐</span> Featured interview · Transformational Blueprints</p>
+      <h2 id="featured-heading"><a href="/{FEATURED['path']}">{html.escape(FEATURED['title'])}</a></h2>
+      <p class="featured-standfirst">{standfirst}</p>
+      <p class="featured-links">As told to Mario · <a href="/{FEATURED['path']}">Read the interview →</a> · {featured_links_html()}</p>
+    </section>"""
+
+
+def write_featured() -> None:
+    assets = "../" * len(FEATURED["path"].strip("/").split("/"))
+    standfirst = html.escape(featured_blocks()[0])
+    body = featured_body_html()
+    target = ROOT / FEATURED["path"] / "index.html"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{html.escape(FEATURED['title'])} | Peter Csiba</title>
+  <meta name="description" content="{standfirst}">
+  <link rel="canonical" href="{SITE_URL}/{FEATURED['path']}">
+  <link rel="icon" type="image/x-icon" href="{assets}images/favicon.ico">
+  <link rel="stylesheet" href="{assets}style.css">
+</head>
+<body>
+{header_markup()}
+  <main class="shell-wide interview-page">
+    <section class="interview-masthead">
+      <p class="interview-kicker"><span class="featured-star" aria-hidden="true">⭐</span> Featured interview · Transformational Blueprints</p>
+      <p class="interview-masthead-name">Peter Csiba · As told to Mario</p>
+      <h1>{html.escape(FEATURED['title'])}</h1>
+      <p class="interview-standfirst">{standfirst}</p>
+      <p class="interview-byline"><span>{html.escape(featured_blocks()[1])}</span><span class="interview-episode-links">{featured_links_html()}</span></p>
+    </section>
+    <article class="interview-body">
+{body}
+    </article>
+    <p class="back-link"><a href="/#archive">← All writing and projects</a></p>
+  </main>
+{footer_markup()}
+</body>
+</html>
+""", encoding="utf-8")
+
+    redirect = ROOT / "featured" / "index.html"
+    redirect.parent.mkdir(parents=True, exist_ok=True)
+    redirect.write_text(f"""<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=its-a-people-problem-not-a-tech-problem/index.html">
+  <link rel="canonical" href="{SITE_URL}/{FEATURED['path']}">
+  <title>{html.escape(FEATURED['title'])} | Peter Csiba</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body><main class="shell-narrow" style="padding-top:48px"><p><a href="its-a-people-problem-not-a-tech-problem/index.html">Continue to {html.escape(FEATURED['title'])} →</a></p></main></body>
+</html>
+""", encoding="utf-8")
+
 
 def build(skip_assets: bool = False) -> list[dict]:
     posts = read_json(POSTS_INVENTORY, [])
@@ -1155,6 +1321,7 @@ def build(skip_assets: bool = False) -> list[dict]:
     (ROOT / "style.css").write_text(STYLE, encoding="utf-8")
     write_legacy_redirect("clanky", "/#archive", "the writing archive")
     write_legacy_redirect("about", "/#about", "About Peter")
+    write_featured()
     failures = [failure for failure in failures if failure.get("stage") not in {"post", "legacy"}]
     write_json(ASSET_MAP_FILE, asset_map)
     write_json(FAILURES_FILE, failures)
@@ -1215,9 +1382,16 @@ def generate_report(entries: list[dict], asset_map: dict, failures: list) -> Non
 
 def audit() -> bool:
     entries = read_json(POSTS_INVENTORY, []) + read_json(LEGACY_INVENTORY, [])
+    pages = [ROOT / entry["path"] / "index.html" for entry in entries]
+    pages.extend([
+        ROOT / "index.html",
+        ROOT / FEATURED["path"] / "index.html",
+        ROOT / "featured" / "index.html",
+        ROOT / "about" / "index.html",
+        ROOT / "clanky" / "index.html",
+    ])
     errors = []
-    for entry in entries:
-        target = ROOT / entry["path"] / "index.html"
+    for target in pages:
         if not target.exists():
             errors.append(f"Missing generated page: {target.relative_to(ROOT)}")
             continue

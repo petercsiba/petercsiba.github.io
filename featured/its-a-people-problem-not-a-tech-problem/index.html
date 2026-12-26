@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>It’s a people problem, not a tech problem. | Peter Csiba</title>
+  <meta name="description" content="After building infrastructure at Google and Robinhood, Peter Csiba joined Assort Health when it was 10 people. Fifteen months and a $120 million Series C later, he shares why trust—not code—is the hardest part of health tech.">
+  <link rel="canonical" href="https://www.petercsiba.com/featured/its-a-people-problem-not-a-tech-problem/">
+  <link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/featured/its-a-people-problem-not-a-tech-problem/">⭐ Featured</a>
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide interview-page">
+    <section class="interview-masthead">
+      <p class="interview-kicker"><span class="featured-star" aria-hidden="true">⭐</span> Featured interview · Transformational Blueprints</p>
+      <p class="interview-masthead-name">Peter Csiba · As told to Mario</p>
+      <h1>It’s a people problem, not a tech problem.</h1>
+      <p class="interview-standfirst">After building infrastructure at Google and Robinhood, Peter Csiba joined Assort Health when it was 10 people. Fifteen months and a $120 million Series C later, he shares why trust—not code—is the hardest part of health tech.</p>
+      <p class="interview-byline"><span>As told to Mario on Transformational Blueprints. This interview has been edited for length and clarity.</span><span class="interview-episode-links"><a href="https://www.youtube.com/watch?v=spuVLGlbors" target="_blank" rel="noopener noreferrer">[YouTube]</a> · <a href="https://podcasts.apple.com/gb/podcast/s3-e2-its-a-people-problem-not-a-tech-problem/id1734000908?i=1000787141266" target="_blank" rel="noopener noreferrer">[Apple Podcasts]</a> · <a href="https://open.spotify.com/episode/38Fx1qDvfHBo91ec4wzY3E?si=48674658a0064eb5" target="_blank" rel="noopener noreferrer">[Spotify]</a> · <a href="https://www.linkedin.com/feed/update/urn:li:activity:7542654600387145730/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a></span></p>
+    </section>
+    <article class="interview-body">
+<p class="lead-paragraph">Assort Health has become one of health tech’s fastest-rising stories. Founded in November 2023, the company recently closed a $120 million Series C led by Menlo Ventures, reaching a $1.2 billion valuation on the back of 20x revenue growth in 15 months.</p>
+<p>Behind that growth is a team navigating one of software’s most unforgiving domains: integrating voice AI into the fragmented world of Electronic Health Records (EHRs). We sat down with Peter Csiba, an engineering manager overseeing EHR integrations, health data, and infrastructure at Assort, to talk about why pure-tech plays fail in healthcare, what Robinhood’s biggest outages taught him, and how to survive the “write-only code era.”</p>
+<h2>From Search and Trading to Healthcare</h2>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Before we get into your role at Assort, how did you get to where you are now?</p>
+<p class="interview-answer"><span class="speaker">Peter Csiba:</span> I’ve been in engineering for about 20 years—that’s when I got my first paycheck writing software. Eventually, I thought, Where is the software mecca? Silicon Valley. I made it out here, got my green card through Google—always thankful for their legal team—and then caught the startup bug.</p>
+<p>I joined Robinhood early and did a lot of platform-level engineering there, building systems that transact about $1 billion a day. When the AI wave hit in 2023, I called it quits and started tinkering on my own. I really liked voice AI, and applying it to healthcare made a lot of sense. I found Assort Health through a mutual friend who angel-invested. I loved the team and the mission, and I joined right around the inflection point 15 months ago. We were 10 people then; now we’re 200. It’s been a ride.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> What makes Assort Health different from other health-tech companies using AI?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> Healthcare, in the end, is a human problem. You have to have both sides of the table: the professionals on the clinic side who understand care, patient needs, and clinic operations, and the technical partner working alongside them.</p>
+<p>What Assort does really well is truly understand the customer. We fly on-site. We act as consultants to some extent. We build trust first—we don’t just rely on cold outreach or standard tech playbooks. We value the relationship with the clinic and make sure we’re on the same page.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> How does the technology actually serve the clinic day to day?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> We started with a voice AI agent to handle front-office calls, mostly around appointment scheduling. A patient calls in, we verify them, and ask what they need. Say they say, &quot;I was playing soccer with my kid over the weekend, tripped, and my knee hurts.&quot; We handle the triage, route them to the right specialist, and integrate directly with the clinic’s EHR and systems of record to book them.</p>
+<p>For the clinic staff, front offices are often completely hammered. On Mondays, they can’t even take a bathroom break—they’re glued to the desk for four hours straight. After deploying us, they can actually focus on the patients standing in front of them and handle the more human tasks in the office.</p>
+<h2>What Makes a Great Engineer—and the Through-Line Across Domains</h2>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> What do you think makes a great engineer today, and does that change in a startup?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> It depends on the context, but there are common traits: you actually want the job, you’re excited about the mission, and you know your craft well enough to tell what is slop and what is right. You understand trade-offs—knowing which core systems require rigorous engineering and which internal tools just need to hit the “good enough” bar.</p>
+<p>At Google, you need someone who can go extremely deep on a narrow slice serving billions of users. At a startup, it’s whatever moves the business. You have to be more business-minded, closer to the customer, and comfortable thriving in ambiguity with limited resources and no frameworks. You can’t gold-plate everything—you have to know when 75% delivers the commercial value now, and save the last 25% for later.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> You’ve built infrastructure for search, trading, and now healthcare data. What’s the through-line, or is it just hard problems in different domains?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> The common denominator is getting the foundational data right. Any system you build on top—whether it’s search, trading, or voice AI—collapses if the foundation is sloppy. If you scrape the internet poorly, search results are bad. In finance, the data has to be 100% accurate. In healthcare, if you miss a critical data point during triage, the stakes are even higher.</p>
+<p>That goes back to trust, which you only earn by being right over time. For engineers, high stakes are just another constraint on the system—and that’s what makes the problem exciting.</p>
+<h2>The Reality of EHR Interoperability</h2>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Walk me through what EHR interoperability actually means in practice at Assort. What does it take to write back to a system like Epic without breaking a health system’s workflow?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> At Assort, we currently integrate with about 15 EHRs—both reads and writes—mostly in the front-office, practice-management scope. Epic is a different world from the rest.</p>
+<p>I like to approach it by reminding ourselves that we share a common customer and want a common outcome. Epic is very careful about sharing data and write capabilities, and rightfully so—they’re protecting access to millions of patients in a single hospital system. They’ve been solving this problem for decades, so I respect their systems and processes. For Silicon Valley engineers, the biggest adjustment is patience. You have to prove yourself step by step and learn their bespoke architecture.</p>
+<p>It must be tough getting different EHRs—or even two versions of the same EHR—to agree on what a piece of patient data means.</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> That’s a great point. The configuration of the individual clinic’s system often matters more than the API boundary itself.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Assort went from a $3.5 million seed to a $1.2 billion valuation in about two and a half years. How did EHR interoperability engineering change from seed stage to post-Series C?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> At seed stage, it’s about extreme focus. Landing one clinic, one contract, one EHR is make-or-break. You over-index on speed. Honestly, with some EHRs, we moved a bit too fast early on and scarred those relationships.</p>
+<p>We’ve since come back and shifted to a partnership mindset. Now we take our time and approach EHRs as allies: “We’re complementing your modules with voice AI. Your clinics want this, and building it in-house is hard. Let us handle this so you can focus on the core EHR.” Technically, we’ve also built a more unified patient record across a dozen-plus EHRs. It’s impossible to make it 100% unified—which hurts my engineering heart a little—because these systems reflect human existence, and humans are too complex to fit neatly into one schema.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Has there been a specific EHR edge case or bottleneck that surprised you?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> Scale comes up constantly. Multiple EHRs strictly limit the number of live requests we can make, forcing us into asynchronous workarounds. Some EHRs also have competing products, so while they’re legally required to provide patient data, they make it hard to build on top of. That’s why you see so much of the industry relying on internal endpoints, RPA, and computer-use workarounds.</p>
+<p>Long-term, I think EHRs will open up, act more like core databases and sources of truth, and monetize API access directly. Epic is already doing this—charging anywhere from a few cents to $2 per API call. That sounds crazy for an API call, but they’re providing the underlying value.</p>
+<h2>The “Write-Only Code Era” and “Splash-Driven Promotions”</h2>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> You’ve written about the “write-only code era,” where AI produces more code than humans can meaningfully review. How do you square fast AI output with the rigor healthcare data demands?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> It comes back to investing your energy in the foundations. You spend your effort making sure the data constraints and guardrails—the “harness”—are airtight. For example, ensuring an agent can only ever access one specific patient’s data.</p>
+<p>Once you accept that healthcare is deeply individual—we have around 40 orthopedic clinics, and none of them are the same—you realize you’ll always need bespoke, one-off logic. If your foundations and guardrails are rock-solid, you can build custom logic on top with confidence, test it rigorously, and iterate. Especially with AI, we’ve found that only reps get you to confidence.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> You’ve also talked about “splash-driven promotions,” where flashy AI demos get credit over cheap, correct solutions. Have you seen that tension play out?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> It’s a huge problem, and it goes well beyond engineering—into slide decks, demos, and go-to-market. You can now produce something that looks incredible very quickly. In a few years, I think engineering will build strong enough harnesses to separate slop from real rigor.</p>
+<p>What scares me more is the human side. If a board or leadership team has one minute to evaluate something, there’s no way they can tell if it’s a flashy demo or a production-ready system. That creates a promotion dynamic where an engineer who ships four half-working, presentable demos looks more impressive than someone doing the real, unglamorous work.</p>
+<h2>Lessons from Outages and Founding</h2>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Robinhood’s trading infrastructure had very public outages. What did that teach you about building high-stakes systems, and how does it show up in your work today?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> We still remember those outages by date—January 29, 2021; December 12, 2018; March 2, 2022. I still have jitters from December 12. I was baking my banana cake that day and burned it while dealing with the outage. It’s like a Harry Potter scar eight years later.</p>
+<p>The lesson is about finding the right balance. If you have zero outages, you’re probably not pushing hard enough—even Google and Facebook have outages because net-new logic and speed carry risk. But you can’t go YOLO either. After major outages at Robinhood, we essentially paused feature development for a month to build guardrails, identify systemic patterns, and shift leadership’s mindset from flashy launches to slow, confidence-building rollouts.</p>
+<p>We do the same at Assort. Whether downtime is our fault or a vendor’s, patients’ health and time are at stake. We take every incident seriously so that any given failure happens once, at most.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Before Assort, you started an AI voice-note company. What happened, and what did you take away from it?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> I wanted to do more AI at my previous company and couldn’t, so I quit. As someone who speaks English as a third language, I loved voice AI—it understood me in the car, and it’s a human-first interface that both my kids and my grandma can use. My wife, who has an MBA and a McKinsey background, and I decided to give it a shot.</p>
+<p>I learned the classic first-time founder lessons: focus on distribution, talk to customers, and shadow them. I over-indexed on building a tool for my own problem rather than finding a real market niche—ironically, the exact pipeline Assort uses today (talking on the phone to update a system of record) was right in that wheelhouse. After four months, with two kids and no family nearby, the volatility was just too much. We decided it was time to go get paid and raise our kids.</p>
+<h2>Advice for Health-Tech CTOs and Engineers</h2>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> For an early-stage health-tech CTO about to tackle their first real EHR integration, what do you wish someone had told you before Assort scaled?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> It’s a people problem, not a tech problem. Don’t try to figure it out in isolation. Engage with the community—people have been wrestling with these exact integration problems for over a decade, and blogs like the Health API Guy are goldmines. Also, don’t be afraid to use intermediaries early on. At Assort, we used Redox because they already had the relationships with the EHRs that we didn’t.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> What would you tell your Robinhood-era self about moving from finance to healthcare?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> Both are high-stakes, but finance is objective—it’s all numbers, and 100% accuracy is clearly defined. Healthcare is deeply subjective. Even for a common cold, ask three people and you’ll get three different answers. Coming from a math background, the biggest mindset shift was realizing you shouldn’t try to build a system that handles 100% of cases. Aim to get 95% right, and design clean escalations to a human for the other 5%.</p>
+<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> Finally, what advice would you give to software engineers right now—especially juniors trying to break into startups in the AI era?</p>
+<p class="interview-answer"><span class="speaker">Csiba:</span> Engineering is moving higher up the abstraction stack. When I started, I was practically writing assembly; now I’m orchestrating systems in English. That means the job is moving closer to humans, and the smaller the company, the closer you are to the customer. If you’re early in your career, go as early-stage as you’re comfortable with so you don’t get siloed.</p>
+<p>As for landing a job: inbound applications are mostly noise now because of AI auto-apply. In a post-AI world, it’s swinging right back to human relationships. Engage your network—the 10 people you know from school or internships. You have to think a bit like a go-to-market person and build a mini-market for yourself. In the end, your job is only as good as your second-best opportunity.</p>
+    </article>
+    <p class="back-link"><a href="/#archive">← All writing and projects</a></p>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

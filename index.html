@@ -1,156 +1,216 @@
-<!-- Most of this shamelessly copied from https://thomwolf.io/ -->
-
-<!-- Use latest doctype to prevent quirks mode -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <title>Peter Csiba</title>
-
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="
-        default-src 'self';
-        script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com;
-        style-src 'self' 'unsafe-inline';
-        img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com;
-        connect-src 'self' https://www.google-analytics.com;
-        frame-src 'self' https://www.googletagmanager.com;
-    ">
-
-    <!-- SEO stuff -->
-    <meta name="description" content="Peter Csiba's portfolio and blog. Software engineer with a background in search, trading, and FinTech. Sharing insights, career journey, and current projects, including blogs, public speaking, and recent endeavors.">
-    <meta name="keywords" content="Peter Csiba, software engineer, Google, Robinhood, FinTech, blog, portfolio, programming, backend development">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Peter Csiba",
-      "jobTitle": "Software Engineer",
-      "url": "https://www.petercsiba.com",
-      "sameAs": [
-        "https://github.com/petercsiba",
-        "https://blog.petercsiba.com"
-      ]
-    }
-    </script>
-
-    <!-- Google tag (gtag.js) -->
-    <!-- TODO: I might need consent for European customers -->
-    <script defer src="https://www.googletagmanager.com/gtag/js?id=G-9Z18G2G6P0" type="text/javascript" ></script>
-    <script defer type="text/javascript" >
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-9Z18G2G6P0');
-    </script>
-
-
-    <meta name="viewport" content="width=800">
-    <link rel="stylesheet" type="text/css" href="style.css">
-
-    <link rel="icon" type="image/webp" sizes="48x48" href="/images/favicon-48x48.webp">
-    <link rel="icon" type="image/webp" sizes="32x32" href="/images/favicon-32x32.webp">
-    <link rel="icon" type="image/webp" sizes="16x16" href="/images/favicon-16x16.webp">
-    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peter Csiba</title>
+  <meta name="description" content="Peter Csiba's writing, studies, software projects, and travel notes from 2009 onward.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://www.petercsiba.com/">
+  <link rel="icon" type="image/webp" sizes="32x32" href="images/favicon-32x32.webp">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="container">
-        <div class="top-row">
-            <div class="ddesc">
-                <h1>Peter Csiba</h1>
-                <span class="email">email me [at] petercsiba [dot] com</span>
-            </div>
-        </div>
-        <div class="top-row">
-            <div id="dpic">
-                <img src="images/peter-csiba-round-white-158x158px.png" class="ppic" alt="peter csiba profile picture">
-            </div>
-        </div>
-        <div class="top-row">
-            <div class="ddesc">
-                <div id="dico">
-                    <a href="https://twitter.com/peter_csiba"><img src="images/twitter.svg" class="iico" alt="twitter logo"></a>
-                    <a href="https://github.com/petercsiba"><img src="images/github.svg" class="iico" alt="github logo"></a>
-                    <a href="https://www.linkedin.com/in/peter-csiba/"><img src="images/linkedin.svg" class="iico" alt="linkedin logo"></a>
-                    <a href="https://bento.me/peter-csiba"><img src="images/bento.webp" class="iico" alt="bento.me logo"></a>
-                </div>
-            </div>
-        </div>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
     </div>
-    <div class="container">
-        <div class="row">
-            My destiny was decided by my surname, CSIBA = Computer Scientist In Bay Area.
+  </header>
+  <main class="shell-narrow home-main">
+    <section class="hero" id="about">
+      <img class="hero-portrait" src="images/peter-profile.webp" alt="Peter Csiba portrait" width="112" height="112">
+      <div class="hero-copy">
+        <p class="eyebrow">Software engineer · Builder · Bay Area</p>
+        <h1>Peter Csiba</h1>
+        <p>Hey folks! I write at <a href="https://blog.petercsiba.com/"><strong>Unsupervised Journey</strong></a> about software, AI, finance, and learning through doing. I previously worked on search at <a href="https://www.google.com/">Google</a>, trading and money movement at <a href="https://robinhood.com/">Robinhood</a>, and payments at <a href="https://www.parafin.com/">Parafin</a>.</p>
+        <p class="tagline">CSIBA = Computer Scientist In Bay Area. Lives by “Better Done than Worry”.</p>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://github.com/petercsiba" aria-label="GitHub"><img src="images/github.svg" alt=""></a>
+          <a href="https://www.linkedin.com/in/peter-csiba/" aria-label="LinkedIn"><img src="images/linkedin.svg" alt=""></a>
+          <a href="https://twitter.com/peter_csiba" aria-label="Twitter"><img src="images/twitter.svg" alt=""></a>
+          <a href="https://bento.me/peter-csiba" aria-label="Bento"><img src="images/bento.webp" alt=""></a>
+          <a class="contact-note" href="https://www.strv.com/blog/silicon-valley-insights-with-peter-csiba-from-robinhood/">Invited talk: STRV, Prague 2018 ↗</a>
         </div>
-        <div class="row">
-            Or am I a Creative Squid?
-        </div>
-        <div class="row">
-            Who knows.
-        </div>
-        <div class="row">
-            Lives by "Better Done than Worry"
-        </div>
-        <div class="row">
-            <b>Currently re-learning by building random stuff</b> and sharing as it goes on <a href="https://blog.petercsiba.com/">my blog</a>.
-            Happy to try hack up sth for you - let me know! Follow me along on <a href="https://github.com/petercsiba">my Github</a>
-        </div>
-        <hr>
+      </div>
+    </section>
+
+    <section id="archive" class="archive">
+      <div class="archive-heading">
+        <p class="eyebrow">The archive · 2009–2017</p>
+        <h2>Writing &amp; projects</h2>
+        <p>88 blog posts, projects, and study notes in Slovak and English, newest first.</p>
+        <nav class="year-nav" aria-label="Jump to year"><a href="#year-2017">2017</a> <a href="#year-2016">2016</a> <a href="#year-2015">2015</a> <a href="#year-2014">2014</a> <a href="#year-2013">2013</a> <a href="#year-2012">2012</a> <a href="#year-2011">2011</a> <a href="#year-2010">2010</a> <a href="#year-2009">2009</a></nav>
+      </div>
+    <section class="archive-year" id="year-2017">
+      <h3>2017</h3>
+      <ol class="archive-list">
+        <li><a href="/2017/12/16/ako-dalej-po-troch-rokoch-v-pupku-technologii/">Ako ďalej po troch rokoch v pupku technológií?</a><span class="entry-date">16 Dec</span></li>
+        <li><a href="/2017/11/04/studenti-chodte-na-staz/">Študenti: Choďte na stáž</a><span class="entry-date">4 Nov</span></li>
+        <li><a href="/2017/07/04/hunting-for-an-in-demand-job-lessons-learned/">Hunting for an in-demand job – lessons learned.</a><span class="entry-date">4 Jul</span></li>
+        <li><a href="/2017/06/21/rock-the-rockies-lonely-roadtrip-across-13-ntl-parks/">Rock the Rockies – Lonely roadtrip across 13 Ntl. Parks</a><span class="entry-date">21 Jun</span></li>
+        <li><a href="/2017/01/15/trosku-preplavanie-rokom-2016/">Trošku preplávanie rokom 2016</a><span class="entry-date">15 Jan</span></li>
+        <li><a href="/2017/01/15/high-sierras-a-mt-whitney-tyzdnove-putovanie/">High Sierras a Mt. Whitney, týždňové putovanie</a><span class="entry-date">15 Jan</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2016">
+      <h3>2016</h3>
+      <ol class="archive-list">
+        <li><a href="/2016/07/22/aljaska-2016/">Aljaška 2016</a><span class="entry-date">22 Jul</span></li>
+        <li><a href="/2016/03/11/velky-kanon-a-udolie-smrti/">Veľký Kaňon a Údolie Smrti</a><span class="entry-date">11 Mar</span></li>
+        <li><a href="/2016/02/03/moje-polienko-do-ohna/">Moje polienko do ohňa</a><span class="entry-date">3 Feb</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2015">
+      <h3>2015</h3>
+      <ol class="archive-list">
+        <li><a href="/2015/12/11/vsichni-su-uz-v-mexiku/">Všichni sú už v Mexiku</a><span class="entry-date">11 Dec</span></li>
+        <li><a href="/2015/10/25/trosku-dalsi-polrok/">Trošku ďalší polrok</a><span class="entry-date">25 Oct</span></li>
+        <li><a href="/2015/06/20/magdalena/">Magdaléna</a><span class="entry-date">20 Jun</span></li>
+        <li><a href="/2015/04/15/trosku-polrok/">Trošku Polrok</a><span class="entry-date">15 Apr</span></li>
+        <li><a href="/2015/02/12/preco-som-sa-sem-vlastne-trepal/">Prečo som sa sem vlastne trepal?</a><span class="entry-date">12 Feb</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2014">
+      <h3>2014</h3>
+      <ol class="archive-list">
+        <li><a href="/2014/12/23/ou-trosku-slovensko-ma-caka/">Ou, trošku Slovensko ma čaká.</a><span class="entry-date">23 Dec</span></li>
+        <li><a href="/2014/12/05/panko-vyletik/">Pánko výletík</a><span class="entry-date">5 Dec</span></li>
+        <li><a href="/2014/11/19/pipkos/">Pipkoš</a><span class="entry-date">19 Nov</span></li>
+        <li><a href="/2014/11/04/halloween-a-bicyklovanie/">Halloween a Bicyklovanie</a><span class="entry-date">4 Nov</span></li>
+        <li><a href="/2014/10/29/frisbee-cajky-a-financie-v-usa/">Frisbee, Čajky a Financie v USA.</a><span class="entry-date">29 Oct</span></li>
+        <li><a href="/2014/10/20/pan-francisco/">Pán Francisco</a><span class="entry-date">20 Oct</span></li>
+        <li><a href="/2014/10/13/reinstalacia/">Reinštalácia</a><span class="entry-date">13 Oct</span></li>
+        <li><a href="/2014/10/05/prvunke-dni-v-chillfornii/">Prvunké dni v Chillfornií.</a><span class="entry-date">5 Oct</span></li>
+        <li><a href="/studium/diplomova-praca/">Master Thesis – Bidirectional Neural Networks</a><span class="entry-date"><span class="entry-kind">Studies</span>Jun 2014</span></li>
+        <li><a href="/2014/01/31/using-topic-model-and-lsh-for-finding-similar-articles-in-pubmed/">Using Topic model and LSH for finding similar articles in PubMed</a><span class="entry-date">31 Jan</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2013">
+      <h3>2013</h3>
+      <ol class="archive-list">
+        <li><a href="/projekty/unsupervised-parsing-on-wsj-10-replicating-results-of-dennis-05/">Unsupervised parsing on WSJ-10</a><span class="entry-date"><span class="entry-kind">Studies</span>Apr 2013</span></li>
+        <li><a href="/2013/04/04/submitted-assignment-about-unsupervised-grammar-parsing-for-wsj-10/">Submitted assignment about unsupervised grammar parsing for WSJ-10</a><span class="entry-date">4 Apr</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2012">
+      <h3>2012</h3>
+      <ol class="archive-list">
+        <li><a href="/2012/08/05/stranka-znovu-zije/">Stránka znovu žije!</a><span class="entry-date">5 Aug</span></li>
+        <li><a href="/2012/08/05/migracia-z-yegonu-na-websupport/">Migrácia z Yegonu na Websupport</a><span class="entry-date">5 Aug</span></li>
+        <li><a href="/studium/bakalarska-praca-anonymne-siete/">Bakalárska práca – Anonymné siete</a><span class="entry-date"><span class="entry-kind">Studies</span>Jun 2012</span></li>
+        <li><a href="/2012/05/30/vojtech-jarnik-international-mathematical-competition-2012/">Vojtěch Jarník International Mathematical Competition 2012</a><span class="entry-date">30 May</span></li>
+        <li><a href="/2012/05/03/praca-pocas-skoly/">Práca počas školy</a><span class="entry-date">3 May</span></li>
+        <li><a href="/2012/04/15/frisbee-turnaj-slovenska-liga-1-kolo-2012/">Frisbee turnaj – Slovenská liga 1. kolo 2012</a><span class="entry-date">15 Apr</span></li>
+        <li><a href="/2012/04/09/frisbee-turnaj-paganello/">Frisbee turnaj – Paganello</a><span class="entry-date">9 Apr</span></li>
+        <li><a href="/2012/03/31/61-rocnik-matematickej-olympiady/">61. ročník Matematickej Olympiády</a><span class="entry-date">31 Mar</span></li>
+        <li><a href="/2012/03/25/frisbee-turnaj-winterleague-2012/">Frisbee turnaj – Winterleague 2012</a><span class="entry-date">25 Mar</span></li>
+        <li><a href="/2012/03/23/naboj-2012/">Náboj 2012</a><span class="entry-date">23 Mar</span></li>
+        <li><a href="/2012/03/17/frisbee-turnaj-blowout/">Frisbee turnaj – Blowout</a><span class="entry-date">17 Mar</span></li>
+        <li><a href="/2012/03/07/dvanastminutovka/">Dvanásťminútovka</a><span class="entry-date">7 Mar</span></li>
+        <li><a href="/2012/02/13/sustredenie-korespondencneho-matematickeho-seminara-kategoria-alfa/">Sústredenie Korešpondenčného matematického seminára kategória alfa</a><span class="entry-date">13 Feb</span></li>
+        <li><a href="/2012/01/05/zrozeni-k-behu-christopher-mcdoughall/">Zrození k behu – Christopher McDoughall</a><span class="entry-date">5 Jan</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2011">
+      <h3>2011</h3>
+      <ol class="archive-list">
+        <li><a href="/2011/11/03/medzinarodna-vikendovka-veducich-matematickych-seminarov/">Medzinárodná víkendovka vedúcich matematických seminárov</a><span class="entry-date">3 Nov</span></li>
+        <li><a href="/2011/10/22/zaciatok-mojho-tretieho-rocnika-pozor-obcas-som-to-prehnal-s-filozofiou/">Začiatok môjho tretieho ročníka – pozor, občas som to prehnal s filozofiou.</a><span class="entry-date">22 Oct</span></li>
+        <li><a href="/2011/09/20/viliam-bur-o-skolstve-a-o-vselicom-2-at-bur-blog-sme-sk/">Viliam Búr: O školstve a o všeličom (2) at bur.blog.sme.sk</a><span class="entry-date">20 Sep</span></li>
+        <li><a href="/2011/09/20/php-blank-page-and-no-error/">PHP blank page and no error.</a><span class="entry-date">20 Sep</span></li>
+        <li><a href="/2011/08/14/slovensky-raj-2011-dovolenka/">Slovenský raj 2011 – Dovolenka</a><span class="entry-date">14 Aug</span></li>
+        <li><a href="/2011/08/07/skolsky-vander-smnd-2011-oravska-magura-a-mala-fatra/">Školský vander SMND 2011 – Oravská Magura a Malá Fatra.</a><span class="entry-date">7 Aug</span></li>
+        <li><a href="/2011/08/03/18th-imc-2011-bulgaria-blagoevgrad/">18th IMC 2011 – Bulgaria, Blagoevgrad</a><span class="entry-date">3 Aug</span></li>
+        <li><a href="/2011/07/19/why-winner-win-at/">Why winner win at…</a><span class="entry-date">19 Jul</span></li>
+        <li><a href="/2011/07/14/share-buttons/">Share buttons</a><span class="entry-date">14 Jul</span></li>
+        <li><a href="/2011/07/10/pohoda-2011/">Pohoda 2011</a><span class="entry-date">10 Jul</span></li>
+        <li><a href="/studium/">Štúdium &lt; 2013</a><span class="entry-date"><span class="entry-kind">Studies</span>2011</span></li>
+        <li><a href="/projekty/tazup-file-sharing-protocol-with-client-application/">Tazup – File sharing protocol with client application</a><span class="entry-date"><span class="entry-kind">Project</span>2011</span></li>
+        <li><a href="/studium/poznamky-k-predmetom/">Poznámky k predmetom</a><span class="entry-date"><span class="entry-kind">Studies</span>2011</span></li>
+        <li><a href="/projekty/infected-hex-remake/">Infected Hex remake</a><span class="entry-date"><span class="entry-kind">Project</span>2011</span></li>
+        <li><a href="/2011/07/01/hodnotenie-2-rocnika-na-fmfi-uk-informatika/">Hodnotenie 2. ročníka na FMFI UK – Informatika</a><span class="entry-date">1 Jul</span></li>
+        <li><a href="/studium/fmfi-uk-2-rocnik/">FMFI UK – 2. ročník – Predmety a učitelia</a><span class="entry-date"><span class="entry-kind">Studies</span>2011</span></li>
+        <li><a href="/2011/06/26/prednasky-zo-sustredenia-kms-beta-leto-2011/">Prednášky zo sústredenia KMS Beta Leto 2011</a><span class="entry-date">26 Jun</span></li>
+        <li><a href="/2011/06/24/c-vs-c/">C++ vs C#</a><span class="entry-date">24 Jun</span></li>
+        <li><a href="/2011/06/17/poznamky-k-predmetu-neuronove-siete/">Poznámky k predmetu Neurónove siete</a><span class="entry-date">17 Jun</span></li>
+        <li><a href="/2011/06/12/kms-sustredenie-beta-leto-2011/">KMS Sústredenie Beta Leto 2011</a><span class="entry-date">12 Jun</span></li>
+        <li><a href="/2011/06/02/poznamky-k-predmetu-teoria-kodovania/">Poznámky k predmetu Teória kódovania</a><span class="entry-date">2 Jun</span></li>
+        <li><a href="/2011/05/25/kratky-abstrakt-s-klucovymi-slovami-a-deleniami-k-predmetu-operacne-systemy/">Poznámky k predmetu Operačné systémy</a><span class="entry-date">25 May</span></li>
+        <li><a href="/2011/05/24/work-at-facebook/">Work at Facebook</a><span class="entry-date">24 May</span></li>
+        <li><a href="/2011/05/24/rychlostne-programovanie/">Rýchlostné programovanie</a><span class="entry-date">24 May</span></li>
+        <li><a href="/2011/05/21/google-codejam-2011-round-1b/">Google Codejam 2011 Round 1B</a><span class="entry-date">21 May</span></li>
+        <li><a href="/2011/05/18/prirodzene-kubicke-spajny-spline/">Prirodzené kubické spajny (Spline)</a><span class="entry-date">18 May</span></li>
+        <li><a href="/2011/05/17/cebysevove-polynomy/">Čebyševové polynómy</a><span class="entry-date">17 May</span></li>
+        <li><a href="/2011/05/04/tazup-file-sharing-protocol-with-client-application/">Tazup – File sharing protocol with client application</a><span class="entry-date">4 May</span></li>
+        <li><a href="/2011/03/31/vojtech-jarnik-international-math-competition-2011/">Vojtech Jarnik International Math Competition 2011</a><span class="entry-date">31 Mar</span></li>
+        <li><a href="/projekty/neural-networks/">Neural Networks</a><span class="entry-date"><span class="entry-kind">Studies</span>2011</span></li>
+        <li><a href="/2011/03/30/celostatne-kolo-matematickej-olympiady/">Celoštátne kolo matematickej olympiády</a><span class="entry-date">30 Mar</span></li>
+        <li><a href="/2011/02/07/pribudol-projekt-infected-hex-remake/">Pribudol projekt – Infected Hex remake</a><span class="entry-date">7 Feb</span></li>
+        <li><a href="/2011/02/06/sustredenie-kms-zima-2011/">Sústredenie KMS – Zima 2011</a><span class="entry-date">6 Feb</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2010">
+      <h3>2010</h3>
+      <ol class="archive-list">
+        <li><a href="/studium/fmfi-uk-3-semester/">FMFI UK – 3. semester – Predmety</a><span class="entry-date"><span class="entry-kind">Studies</span>2010</span></li>
+        <li><a href="/2010/10/23/acm-qualification-at-comenius-university/">ACM Qualification at Comenius University</a><span class="entry-date">23 Oct</span></li>
+        <li><a href="/2010/10/23/acm-ctu-open-contest-2010/">ACM CTU Open Contest 2010</a><span class="entry-date">23 Oct</span></li>
+        <li><a href="/2010/10/19/sustredenie-uspesnych-riesitelov-mo/">Sústredenie úspešných riešiteľov MO</a><span class="entry-date">19 Oct</span></li>
+        <li><a href="/2010/09/16/middle-european-mathematical-olympiad-2010/">Middle European Mathematical Olympiad 2010</a><span class="entry-date">16 Sep</span></li>
+        <li><a href="/2010/09/12/letny-tabor-trojstenu-2010-lom-nad-rimavicou/">Letný Tábor Trojstenu 2010 – Lom nad Rimavicou</a><span class="entry-date">12 Sep</span></li>
+        <li><a href="/2010/08/28/dokoncenie-druheho-semestra/">Dokončenie druhého semestra.</a><span class="entry-date">28 Aug</span></li>
+        <li><a href="/2010/08/21/stranka-o-webovej-aplikacii-karikatury-sk/">Stránka o webovej aplikácií karikatúry.sk</a><span class="entry-date">21 Aug</span></li>
+        <li><a href="/projekty/karikatury/">Karikatúry.sk</a><span class="entry-date"><span class="entry-kind">Project</span>2010</span></li>
+        <li><a href="/2010/08/18/dovolenka-v-slovenskom-raji/">Dovolenka v Slovenskom raji</a><span class="entry-date">18 Aug</span></li>
+        <li><a href="/2010/08/06/zverejnenie-aplikacie-csip-termin/">Zverejnenie aplikácie Csip – Termín</a><span class="entry-date">6 Aug</span></li>
+        <li><a href="/projekty/csip-termin/">Csip – Termíny</a><span class="entry-date"><span class="entry-kind">Project</span>2010</span></li>
+        <li><a href="/2010/08/05/upravy-na-stranke/">Úpravy na stránke</a><span class="entry-date">5 Aug</span></li>
+        <li><a href="/2010/08/04/rybacka-v-starom-haji/">Rybačka v Starom háji</a><span class="entry-date">4 Aug</span></li>
+        <li><a href="/2010/08/02/cyklotura-v-okoli-jahodnej/">Cyklotúra v okolí Jahodnej</a><span class="entry-date">2 Aug</span></li>
+        <li><a href="/2010/07/28/majstrovstva-sveta-juniorov-vo-frisbee-florencia/">Majstrovstvá sveta juniorov vo Frisbee – Florencia</a><span class="entry-date">28 Jul</span></li>
+        <li><a href="/2010/07/08/vylet-do-pobaltia/">Výlet do Pobaltia</a><span class="entry-date">8 Jul</span></li>
+        <li><a href="/2010/07/08/sustredenie-kms/">Sústredenie KMS beta 2010 leto</a><span class="entry-date">8 Jul</span></li>
+        <li><a href="/projekty/tvorba-rts-strategie/">RTS Strategy – Beyond the Skies</a><span class="entry-date"><span class="entry-kind">Project</span>2010</span></li>
+        <li><a href="/projekty/halma-simple/">Halma Simple</a><span class="entry-date"><span class="entry-kind">Project</span>2010</span></li>
+        <li><a href="/projekty/gsvm/">GSVM</a><span class="entry-date"><span class="entry-kind">Project</span>2010</span></li>
+        <li><a href="/studium/fmfi-uk-2-semester/">FMFI UK – 2. semester – Predmety</a><span class="entry-date"><span class="entry-kind">Studies</span>2010</span></li>
+        <li><a href="/2010/05/20/3d-model/">3D Model</a><span class="entry-date">20 May</span></li>
+        <li><a href="/2010/05/13/kms-tv/">KMS TV</a><span class="entry-date">13 May</span></li>
+        <li><a href="/2010/05/09/chrast-2010-frisbee-turnaj/">Chrast 2010 – Frisbee turnaj</a><span class="entry-date">9 May</span></li>
+        <li><a href="/2010/05/05/particle-system-pascal/">Particle System Pascal</a><span class="entry-date">5 May</span></li>
+        <li><a href="/2010/05/02/brainworkshop/">Brainworkshop</a><span class="entry-date">2 May</span></li>
+        <li><a href="/2010/05/01/konecny-vzhlad/">Konečný vzhľad</a><span class="entry-date">1 May</span></li>
+        <li><a href="/2010/05/01/gsvm-panorama/">GSVM – Panoráma</a><span class="entry-date">1 May</span></li>
+        <li><a href="/2010/03/31/nova-stranka/">Nová stránka</a><span class="entry-date">31 Mar</span></li>
+      </ol>
+    </section>
+    <section class="archive-year" id="year-2009">
+      <h3>2009</h3>
+      <ol class="archive-list">
+        <li><a href="/studium/fmfi-uk-1-semester/">FMFI UK – 1. semester – Predmety</a><span class="entry-date"><span class="entry-kind">Studies</span>2009</span></li>
+        <li><a href="/2009/07/22/50th-imo-2009-nemecko-bremy/">50th International Mathematical Olympiad 2009, Germany, Bremen</a><span class="entry-date">22 Jul</span></li>
+        <li><a href="/projekty/particle-wars/">Particle Wars</a><span class="entry-date"><span class="entry-kind">Project</span>2009</span></li>
+        <li><a href="/projekty/particle-system/">Particle System</a><span class="entry-date"><span class="entry-kind">Project</span>2009</span></li>
+      </ol>
+    </section>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
     </div>
-
-    <div class="container">
-        <h2>Short bio</h2>
-        <div class="row">
-            <div class="row">
-                I’ve been programming since Internet reached our little village in Eastern Europe.
-                During school I become that pure math programmer archetype who preferred watching his feet over others eyes 🤷
-                Lucked out many times - and I thank many folks. My parents, brother, teachers and many peers<br />
-            </div>
-            <div class="row">
-                My career in Big World^TM career began at <a href="https://www.google.com/">Google</a>, where I worked on web search infrastructure, optimizing performance and cost.
-                BIG change for me. BUT after a while I desired to become more than a small slow gear in that giant machine ⚙️.
-            </div>
-            <div>
-                I then joined <a href="https://robinhood.com/">Robinhood</a> as their 60th employee and been there through IPO and after. <br />
-                What a ride! Very fond memories ❤️<br />
-                During my time there I become a core contributor to several critical backend services such as trading and money movement infrastructures. Made the news too #dumpsterfire.
-            </div>
-            <div class="row">
-                Next, I kept with FinTech at ex-Robinhood founded <a href="https://www.parafin.com/">Parafin</a>, where I led the migration of our complex communications infrastructure. <br />
-                Also improved loan servicing logic, and payment systems ✉️💸.
-            </div>
-            <div class="row">
-                Most recently, I started exploring how is it to build systems end-to-end from ground-up. Now it is the time - as so many tools to make it easy! Right? 🧠
-                Well, first we attempted to build an <a href="https://www.linkedin.com/company/voxana-ai/">AI voice-note</a> product with <a href="https://katkasabo.com/">Katka Sabo</a>.
-                Learned some, now trying again with something much smaller. Let's see 👀
-            </div>
-        </div>
-        <hr>
-    </div>
-
-    <div class="container">
-        <h2>Blog</h2>
-        <div class="row">
-            Back in early 2010s I used to blog. Now I hope to resume <a href="https://blog.petercsiba.com/">sharing learnings</a>.
-        </div>
-        <hr>
-    </div>
-
-    <div class="container">
-        <div class="row">
-            <h2>Invited Talks and News</h2>
-            <ul>
-                <li>On <strong>November 2, 2018</strong>, I gave a talk at the <a href="https://www.strv.com/blog/silicon-valley-insights-with-peter-csiba-from-robinhood/"> STRV</a> in Prague, CZ</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="container">
-        <div id="bottom" class="row">
-            Copyright Peter Csiba 2024-2024
-        </div>
-    </div>
-
-
-</body></html>
+  </footer>
+</body>
+</html>

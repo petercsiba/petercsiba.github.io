@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Using Topic model and LSH for finding similar articles in PubMed | Peter Csiba</title>
+  <meta name="description" content="In this work we analyse topics of articles in PubMed and search for similar articles. This project is for my Machine Learning course at Comenius University and also for our company Black Swan Rational . Links The full project report. The fu">
+  <link rel="canonical" href="https://www.petercsiba.com/2014/01/31/using-topic-model-and-lsh-for-finding-similar-articles-in-pubmed/">
+  <link rel="icon" type="image/x-icon" href="../../../../images/favicon.ico">
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/#year-2014">2014</a><span>›</span><span>Writing</span>
+    </nav>
+    <div class="article-layout">
+      <article class="article-main">
+        <header class="entry-header">
+          <p class="entry-meta"><span class="kind-label">Writing</span> · <time>Jan 31, 2014</time></p>
+          <h1>Using Topic model and LSH for finding similar articles in PubMed</h1>
+        </header>
+        <div class="entry-content">
+
+
+<p>In this work we analyse topics of articles in <a href="http://www.ncbi.nlm.nih.gov/pubmed/" target="_blank" title="PubMed">PubMed</a> and search for similar articles. This project is for my Machine Learning course at Comenius University and also for our company <a href="http://blackswanrational.com/" target="_blank" title="Black Swan Rational">Black Swan Rational</a>. </p>
+
+
+<h3>Links</h3>
+
+
+<p>The full project report.<br/>
+The full project directory.<br/>
+If interested please ask for the used PubMed dataset. </p>
+
+
+<h3>Task</h3>
+
+
+<p>Our aim was to find related articles in the PubMed article database.<br/>
+<span id="more-1208"></span> Pubmed is an<br/>
+open database of about 22 million science articles in medicine. We wanted to design some-<br/>
+thing like a recommender system for science articles meaning that ”if you found interesting<br/>
+this article, you should also look at”. We want to apply the results for our project ”sci-<br/>
+curve.com” to link similar articles and maybe visualizing this tree and clusters, i.e. topics.<br/>
+Please note that almost all of the code was written by the author and is licenses under<br/>
+GPLv3.</p>
+
+
+<h3>Keywords</h3>
+
+
+<p>PubMed, Topic Model, LSH, LSI, gensim, python, c++, recommender system,<br/>
+kNN, cosine similarity.</p>
+
+
+<h3>Our approach</h3>
+
+
+<p>First of all, as the dataset is quite big, we selected 1,6M articles which have<br/>
+citations (that’s about 5%). Then we parsed the articles from XML to following datasets:</p>
+
+
+<ul>
+<li>corpus.csv – tokenized abstracts</li>
+<li>citations.csv – one-to-many mapping from one article which cited many</li>
+</ul>
+
+
+<p>Then we transformed the corpus to:</p>
+
+
+<ul>
+<li>dictionary.pkl – one-to-one mapping between token (from corpus) and it’s unique<br/>
+integer identifier.</li>
+<li>word frequencies.csv – for each word frequency of usage in all documents (from<br/>
+corpus).</li>
+<li>docs used.csv – filtered and transformed tokens; for example number where omitted.</li>
+</ul>
+
+
+<p>After the data was preprocessed we trained a topic model on docs used with gensim using<br/>
+LSI:</p>
+
+
+<ul>
+<li>lsi.pkl – the trained model (it took about 16h).</li>
+<li>topics.csv – most significant tokens for each topic.</li>
+<li>vectors.csv – transformed docs used to LSI space. These vectors should be compared<br/>
+with cosine similarity.</li>
+</ul>
+
+
+<p>Finally, we developed two metrics based on LSI vectors and the citation graph to calculate<br/>
+the distance between two articles. To fasten the computation we used our LSH implementation in C++. Note that we first tried the bruteforce O(N 2) kNN implementation to know<br/>
+if our metrics are working.</p>
+
+
+<ul>
+<li>bf dist.csv – tuples (dist, id1, id2) of the closest articles. For each bucket in LSH we<br/>
+did O(n2 ) kNN, inserted all pairs to a global list and sorted. Note that only 2% of all<br/>
+were stored as there were over 1,000,000,000 pairs.</li>
+<li>buckets.csv – for each bucket LSH the list of articles which belong to them.
+</li></ul>
+
+
+<p>Note that we also had two smaller datasets of size 10,000 (small) and 100,000 (citation_small) which were used for testing purposes and preliminary results.<br/>
+Also note that to download the PubMed dataset we used their open API. Pubmed allows<br/>
+to use its API to download the whole dataset.</p>
+
+
+<h3>Output</h3>
+
+
+<p>We compare the given cosine-similarity distance with exact citation walk distance<br/>
+on several hundred examples (note that it’s computationally expensive to run BFS on such<br/>
+a graph). We also show example of few abstract (i.e. text) pairs with different distances.<br/>
+To illustrate the dataset we include plots showing distributions of the data we used and<br/>
+transformed.</p>
+
+
+ .author-info 
+
+
+        </div>
+        <div class="article-end">
+          <span></span>
+          <p>Thanks for reading.</p>
+        </div>
+      </article>
+      <aside class="article-aside" aria-label="Related information">
+        <div class="aside-card author-card">
+          <img src="../../../../images/peter-profile.webp" alt="Peter Csiba">
+          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+        </div>
+        <div class="aside-card">
+          <h2>From 2014</h2>
+          <ul>
+          <li><a href="/2014/12/23/ou-trosku-slovensko-ma-caka/">Ou, trošku Slovensko ma čaká.</a></li>
+          <li><a href="/2014/12/05/panko-vyletik/">Pánko výletík</a></li>
+          <li><a href="/2014/11/19/pipkos/">Pipkoš</a></li>
+          <li><a href="/2014/11/04/halloween-a-bicyklovanie/">Halloween a Bicyklovanie</a></li>
+          <li><a href="/2014/10/29/frisbee-cajky-a-financie-v-usa/">Frisbee, Čajky a Financie v USA.</a></li>
+          </ul>
+        </div>
+        <div class="aside-card archive-links">
+          <h2>Archive years</h2>
+          <p><a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

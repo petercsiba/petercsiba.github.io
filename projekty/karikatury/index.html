@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karikatúry.sk | Peter Csiba</title>
+  <meta name="description" content="Odkaz na karikatúry.sk Úvod Bol to môj prvý projekt na začiatkoch mojej cesty tvorby webových aplikácií. Preto tu budem hovoriť hlavne o tom, ako som sa vyvíjal, aké chyby som robil. Samozrejme spomeniem aj to, čo vlastne aplikácia kariaktú">
+  <link rel="canonical" href="https://www.petercsiba.com/projekty/karikatury/">
+  <link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/#year-2010">2010</a><span>›</span><span>Project</span>
+    </nav>
+    <div class="article-layout">
+      <article class="article-main">
+        <header class="entry-header">
+          <p class="entry-meta"><span class="kind-label">Project</span> · <time>2010</time></p>
+          <h1>Karikatúry.sk</h1>
+        </header>
+        <div class="entry-content">
+
+
+<p><a href="http://www.karikatury.sk">Odkaz na karikatúry.sk</a></p>
+
+
+<p><strong>Úvod</strong><br/>
+Bol to môj prvý projekt na začiatkoch mojej cesty tvorby webových aplikácií. Preto tu budem hovoriť hlavne o tom, ako som sa vyvíjal, aké chyby som robil. Samozrejme spomeniem aj to, čo vlastne aplikácia kariaktúry.sk vie. </p>
+
+
+<p><em>Začiatky vývoja</em>. Najskôr som v tajnosti vyvinul nové riešenie pre časť otcovej stránky v javascripte. Potom ma poveril správou jeho webu, lebo vedel, že ho čoskoro v porozumení tvorby webových aplikácií predbehnem (áno, prvú verziu svojej stránky si robil otec sám, a sám si naštudoval ako sa to robí z vtedy slávnej stránky <a href="http://www.jakpsatweb.cz">Jak psat web</a>). Doteraz mu zostal post “Dizajnér stránky” – určuje ako to bude vyzerať.<br/>
+Stránka najskôr slúžila len na prezentáciu jeho tvorby. To jest ilustrácie knižiek a zopár karikatúr.<br/>
+Postupne sa to rozrastalo a tak som pridal galériu (aj tá má svoju osobitnú históriu, boli postupne zverejnené asi tri riešenia).  Následne sa pridal objednávkový formulár (pred nejakými Vianocami) a nakoniec možnosť pre otca uploadovať nové kresby nezávisle odo mňa. </p>
+
+
+<p>Možné <em>budúce zásahy</em> sú interakcia s Facebookom a prípadne prepísanie celého projektu (čo s dnešnými znalosťami a dostupnými riešeniami je deň-dva práce).</p>
+
+
+<p><strong>Krátka história</strong></p>
+
+
+<p>Pozorujem tu istý vývin v mojom prístupe. Najprv kopírovanie HTML stránok a prepisovanie niektorých častí. Potom som spravil šablónu a nechal javascript aby dopĺňal obsah. Hneď ako som zistil, že existuje Php, začal som obsah napĺňať na serverovskej časti a získaval som ho zo statických súborov. A nakoniec, existencia MySQL databáz mi umožňovala namiesto súborov s dátami používať oveľa sofistikovanejší spôsob práce s dátami. </p>
+
+
+<p>Tento proces sa udial v priebehu roka aj pol. Neľutujem, že som išiel postupne a zažil toľko strastí. Lepšie som si uvedomil pre a proti jednotlivých postupov, ich možnosti, výhody a na čo sa dajú použiť (alebo skôr na čo sa nedajú použiť).<br/>
+Veľmi ma brzdilo vo vývine to, že som bol samouk, nepýtal som sa na rady nikoho živého a dokonca som ani neinteragoval s entitami na fórach. Tak som sa k niektorým sofistikovanejším riešeniam ani nedostal (nech ste akokoľvek múdry, neviete priniesť optimálne riešenia bez cudzej pomoci). </p>
+
+
+<p>Ale pozrime sa na druhú stranu mince prístupu: “vždy robím všetko sám, bez pomoci a od základov”. To je výborný prístup, keď sa chcem <em>poriadne naučiť a pochopiť ako to funguje</em>.<br/>
+Samozrejme tento prístup je neefektívny, ak ide o to robiť fungujúce veľké projekty za čo najkratší čas.<br/>
+<em>Krátko by som to zhrnul</em>. Samouk je dobrá vec na cvičenie, zväčšenie pochopenia už poznaného. Získavanie nových informácií je nutné pre rozšírenie okruhu poznania.  <em>Dosť bolo filozofovanie, vráťme sa  k samotnému projektu.</em></p>
+
+
+<p><strong>Čo táto aplikácia vie</strong></p>
+
+
+<ul>
+<li><a href="http://www.karikatury.sk/karikatury-archiv.php">Dynamicky zobrazuje všetky uploadované karikatúry.</a></li>
+<li><a href="http://www.karikatury.sk/php/galeria.php?galid=9&amp;ktory=16">Je možné si ich prezerať a hodnotiť v galériách</a></li>
+<li>Po prezretí <a href="http://www.karikatury.sk/karik-ponuka.php">ponuky</a> je možné vyplniť <a href="http://www.karikatury.sk/form_ponuka.php">objednávku</a>, kde sa Vám automaticky vypočíta cena, podľa vašich nastavení. Objednávka a ponuka je dostupná aj v angličtine.</li>
+<li>Aplikácia vyhodnocuje <a href="http://www.karikatury.sk/top.php">“najlepšie” karikatúry</a> v zmysle počtu získaných bodov (áno viem, nie je to spravodlivý spôsob hodnotenia).</li>
+</ul>
+
+
+<p><strong>Čo mi to dalo</strong><br/>
+Skúsenosti. Základy. Možnosť pracovať na “väčšom” projekte a pocit dôvery inej osoby v moje riešenie. </p>
+
+
+<p>Ako každého 15ročného chlapca, ktorý sa naučí písať web, ma to samozrejme motivovalo k ďalšiemu vzdelávaniu sa. Bol to výborný štartér. </p>
+
+
+<p><strong>O čo ma to pripravilo</strong><br/>
+Bohužiaľ, prístup “všetko spravím sám bez cudzích nástrojov” sa v dnešnej dobe nevypláca. To som zistil pri projekte <a href="http://www.gastanko.sk/">Gaštanko.sk</a>. Tam som sa miestami fakt stratil. Kód začal byť repetitívny, neprehľadný a nevyužíval som žiadne objekty (triedy, classes) – lebo som o nich nevedel (to je deficit prístupu “neskúsený samouk”). </p>
+
+
+<p>Všetky tieto chyby boli spôsobené nedostatočnými informáciami o možnostiach nástrojov, ktoré som používal (alebo teda nedostatok informácií o existencií nástrojov, ktoré som nepoužíval). Z toho plynie, že je nutné si držať prehľad o tom, čo sa deje vo Vašej brandži, lebo Vám to určite niekedy veľmi pomôže. </p>
+
+
+<p>Táto nedostatočná informovanosť bola spôsobená tým, že som neprešiel celé tutoriály, nestiahol a nepozrel si zdrojové kódy nejakých webových aplikácií, nemal žiadneho “tútora” (osobu, z ktorou by som mohol konzultovať svoje kroky) a tak. <em>(Slabé učenie, nedostatok príkladov, žiadny usmerňovač na správnu cestu – postup)</em>. Dosť bolo filozofie, vráťme sa ku karikatúry.sk.</p>
+
+
+<p><strong>Krátka galéria</strong></p>
+
+
+<div id="gallery_250"></div>
+
+
+<div></div>
+
+
+
+
+<div></div>
+
+
+<p class="media-note"><em>Media note: 5 original image(s) are catalogued for a later recovery pass.</em></p>
+        </div>
+        <div class="article-end">
+          <span></span>
+          <p>Thanks for reading.</p>
+        </div>
+      </article>
+      <aside class="article-aside" aria-label="Related information">
+        <div class="aside-card author-card">
+          <img src="../../images/peter-profile.webp" alt="Peter Csiba">
+          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+        </div>
+        <div class="aside-card">
+          <h2>From 2010</h2>
+          <ul>
+          <li><a href="/studium/fmfi-uk-3-semester/">FMFI UK – 3. semester – Predmety</a></li>
+          <li><a href="/2010/10/23/acm-qualification-at-comenius-university/">ACM Qualification at Comenius University</a></li>
+          <li><a href="/2010/10/23/acm-ctu-open-contest-2010/">ACM CTU Open Contest 2010</a></li>
+          <li><a href="/2010/10/19/sustredenie-uspesnych-riesitelov-mo/">Sústredenie úspešných riešiteľov MO</a></li>
+          <li><a href="/2010/09/16/middle-european-mathematical-olympiad-2010/">Middle European Mathematical Olympiad 2010</a></li>
+          </ul>
+        </div>
+        <div class="aside-card archive-links">
+          <h2>Archive years</h2>
+          <p><a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

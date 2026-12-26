@@ -1,0 +1,315 @@
+%TODO github reference
+\newcommand{\Tech}[1]{#1} 
+\newcommand{\TechExperience}[1]{#1}  % "Experience with"
+\newcommand{\NonTech}[1]{}  % i.e. General
+\newcommand{\UniProjects}[1]{}  % ~1-3w projects
+\newcommand{\Panko}[1]{}
+% Controls for longer resume:
+\newcommand{\LongResume}[1]{}
+\newcommand{\References}[1]{} 
+\newcommand{\Links}[1]{} 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Medium Length Graduate Curriculum Vitae
+% LaTeX Template
+% Version 1.1 (9/12/12)
+%
+% This template has been downloaded from:
+% http://www.LaTeXTemplates.com
+%
+% Original author:
+% Rensselaer Polytechnic Institute (http://www.rpi.edu/dept/arc/training/latex/resumes/)
+%
+% Important note:
+% This template requires the res.cls file to be in the same directory as the
+% .tex file. The res.cls file provides the resume style used for structuring the
+% document.
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[margin, 10pt]{res} % Use the res.cls style, the font size can be changed to 11pt or 12pt here
+
+\usepackage{helvet} % Default font is the helvetica postscript font
+\usepackage{color}
+\usepackage{hyperref}
+
+\newcommand{\mytilde}{\raise.17ex\hbox{$\scriptstyle\mathtt{\sim}$}}
+
+%!!!! i changed the sty: 
+%\resumewidth=7.5in
+
+%\def\ds@overlapped{\ifx\@@section\relax\newsectionwidth{0.5in}\let
+%  \@@section\unboxed@sectiontitle\fi}
+%\def\ds@margin{\ifx\@@section\relax\newsectionwidth{0.8in}\let
+%  \@@section\boxed@sectiontitle\fi}
+
+%\usepackage[margin=0.5in]{geometry}
+\setlength{\parskip}{-5.0pt plus 0pt minus 0pt}
+
+\addtolength{\oddsidemargin}{-.5in}
+\addtolength{\evensidemargin}{-.5in}
+%\addtolength{\textwidth}{1.75in}
+\addtolength{\topmargin}{-.75in}
+%\addtolength{\bottommargin}{-1.75in}
+%	\addtolength{\textheight}{1.75in}
+
+
+\begin{document}
+\begin{resume}
+
+%----------------------------------------------------------------------------------------
+%	NAME AND ADDRESS SECTION
+%----------------------------------------------------------------------------------------
+\hspace{0.25cm} {\bf PETER CSIBA,} {\small Mountain View, 94043, CA, USA, {\color{blue}{\underline{petherz@gmail.com}}}; cell: +1650-210-6516 +421905967094} \\
+
+%----------------------------------------------------------------------------------------
+%	EXPERIENCE SECTION
+%----------------------------------------------------------------------------------------
+\section{experience}
+\hfill \\
+%Project - Name (date), customer - Name
+%Description, Properties. 
+%Responsibilities - tags, team work, achievement. 
+%Experience with - tags from technical skills
+% TODO make this more elaborate
+{\bf Google, Inc., MOUNTAIN VIEW, CALIFORNIA} \hfill (full-time, team of \mytilde10) \enspace  Oct '14--Present\\
+{\bf Software Engineer - Search Serving Backend - Improving result quality and cutting costs.}\\ 
+  \TechExperience{{\it Experience with:} C++, Distributed Systems. {\it Responsibilities:} Reimplementing web-search query flow; redesigning our per-query statistical model to cut cost; choosing new document sort order; creating environment to test such setups; analyze cpu/memory/flash/latency/result-quality tradeoffs. 
+Designed and developed novel encoding schemes to cut index size, improved one of Google’s hottest loops by 10\%; playing with SSE.\\
+  Quality cluster oncall rotation used by hundreds daily; hosted summer technical intern; conducted 50 interviews; received 6 referral bonuses. Altogether, saved Google dozens of times my salary annually.\\}
+
+{\bf Black Swan Rational s.r.o.}, BRATISLAVA, SLOVAKIA \hfill (\mytilde40h/m, team of four) \enspace  Dec '13--Apr '14\\
+{\bf Part-time Junior Data Mining Analyst} \\
+\LongResume{
+Predicting which customers will get in more income from a historical dataset for a local company with about 10,000 customers.
+Considering several classifiers, generating features and optimizing parameters. We were able to drop half of clients and retain 90\% of income. \\
+}  % END LongResume
+\TechExperience{{\it Experience with:} SciKit, Python, Machine Learning, Unix Shell \\}
+
+{\bf VacuumApps s.r.o.}, BRATISLAVA, SLOVAKIA \hfill (\mytilde50h/m, team of eight) \enspace Nov '13--Jan '14\\
+{\bf Part-time Dart Developer.} Developing and using custom Dart framework clean-dart\\
+\LongResume{Worked on {\it clean-dart} - an open source Dart framework for seemless synchronizing of data between client and server. Developing an application on top of it \\
+}  % END LongResume
+\TechExperience{{\it Experience with:} Google Dart, Facebook React, Event-Based Prog., Algorithms \& Data Structures \\}
+%\href{https://github.com/cleandart}
+
+\LongResume{{\bf PARTNERS GROUP SK s.r.o., BRATISLAVA, SLOVAKIA} \hfill Oct '12--Feb '13\\
+{\bf Consultant (Trainee till Jan '13)} Financial advisor and salesman \\ 
+}  % END LongResume
+
+{\bf EEA s.r.o.}, BRATISLAVA, SLOVAKIA \hfill (\mytilde40h/m, team of two) \enspace Oct '11--Nov '12\\
+{\bf Part-time Java Developer.} Developing plugins for JIRA, Servicing existing products\\
+\LongResume{
+Maintaining and supporting internal administration systems on various projects including projects for a bank, a telecommunication operator and a government. \\
+}  % END LongResume
+\TechExperience{{\it Experience with:} Atlassian JIRA, Java, Groovy, Google Gadgets, jQuery, C \\}
+
+{\bf Trojsten NGO}, BRATISLAVA, SLOVAKIA \hfill (\mytilde30h/m, group of 50) \enspace Sep '09--Jun '14\\
+{\bf Volunteer educator:} Co-organise competitions and camps for talented high school students in mathematics\\
+\LongResume{
+{\it Trojsten} is a Slovak NGO working with most talented high school children in the fields of mathematics, physics and informatics. Trojsten organizes three postal competitions and week-long camps for the best contestants. Approx. 70 volunteers
+In 2012, 2013 and 2014 I was one of main organisers of one-day competition "Naboj", whic has over 1200 participants in 8 cities in five countries\\
+}  % END LongResume
+
+\LongResume{
+{\bf Freelancer projects} \hfill '07--\\
+TODO TODO TODO
+%Implementing user-experience for webapp for an US logistics company \hfill Sep '13\\
+%Filip & Roman
+%Kolesar
+%Designing and implementing system for on-site multinatonal mathematical competition "Naboj"  \hfill Feb '12\\
+%Designing and implementing an PHP Framework from scratch for an eShop \hfill '07--'09\\
+}  %END LongResume
+
+\Tech{
+\section{tech skills (5-expert, 1-beginner)} 
+\hfill \\
+{\bf Languages:} 
+{\bf C++{[}4{]}}, 
+{\bf Java{[}3{]}}, 
+Python{[}2{]}, 
+PHP{[}2{]}, 
+%Groovy{[}2{]}, 
+%HTML{[}4{]}, 
+%XML{[}4{]}, 
+%C\#{[}3{]}, 
+SQL{[}2{]}, 
+%UML{[}2{]}, 
+%Antlr{[}2{]},
+%LLVM{[}2{]}, 
+%jQuery{[}2{]}, 
+%Swing{[}2{]}, 
+%JavaScript{[}2{]}, 
+%CSS{[}2{]}, 
+LaTeX{[}2{]}, 
+%Dart{[}2{]}, 
+%React{[}2{]}, 
+%Ruby{[}1{]}, 
+Haskel{[}1{]}
+\Panko{PANKO{[}5{]}}
+\\
+{\bf Methodologies:} 
+{\bf Algorithms \& Complexity{[}4{]}}, 
+{\bf Distributed Systems{[}3{]}}, 
+{\bf Machine Learning{[}3{]}}
+%Object-Oriented Programming{[}3{]}, 
+%Event-Based Programming{[}3{]}
+%Design Patterns{[}3{]}
+%Database systems{[}3{]} 
+\\
+{\bf Frameworks:} 
+SciKit{[}1{]},
+OpenGL{[}1{]}
+%Symfony PHP{[}2{]}, 
+Atlassian JIRA{[}2{]},
+%.NET{[}2{]}, 
+%Ruby on Rails{[}1{]},
+\\
+{\bf Tools:} 
+Unix Shell{[}2{]},
+Git{[}2{]}, 
+Vim{[}2{]},
+%Eclipse{[}3{]},  
+Gnuplot{[}1{]}
+Octave{[}1{]},
+R{[}1{]}
+%RapidMiner{[}3{]}, 
+%Blender{[}3{]},
+%GIMP{[}2{]}
+%Cura{[}3{]}
+%MS Visual Studio{[}2{]}, 
+\\
+%{\bf Other:} 
+%Facebook React{[}3{]}, 
+%MySQL{[}2{]}, 
+%PostgreSQL{[}2{]},
+%Google Gadgets{[}2{]}, 
+%MongoDb{[}1{]}, 
+%SQLite{[}1{]},
+%Onion Routing{[}3{]} 
+%\\
+}  % END Tech
+
+%----------------------------------------------------------------------------------------
+%	ACHIEVEMENTS SECTION
+%----------------------------------------------------------------------------------------
+\section{achievements}
+\hfill \\
+{\it Team 19th \& 21st} at ACM ICPC Central Europe Regional Contest, Wroclaw \& Krakow, Poland \hfill 2009 \& 2013\\
+{\it Individual 24th \& 25th} at Vojtech Jarnik IMC, Olomouc, Czech rep. \hfill 2011 \& 2010\\
+{\it Honorable mention} from International Mathematical Competition, Blagoevgrad, Bulgaria \hfill 2011\\
+{\it Acknowledgement} for successful representation of Slovakia by {\it President of Slovakia} \hfill 2010\\ %TODO (doc. JUDr. Ivan Gašparovič, CSc.)
+{\bf Bronze medal} (78th place) from International Olympiad in Informatics, Plovdiv, Bulgaria \hfill 2009\\
+{\it Honorable mention} from International Olympiad in Mathematics, Bremen, Germany \hfill 2009\\
+{\bf Bronze medal} (17th place) from Middle European Mathematical Olympiad, Olomouc, Czech rep. \hfill 2008\\
+%----------------------------------------------------------------------------------------
+%	EDUCATION SECTION
+%----------------------------------------------------------------------------------------
+\section{education}
+\hfill \\
+{\bf COMENIUS UNIVERSITY}, BRATISLAVA, SLOVAKIA \hfill Sep '09--Aug '14\\
+Bachelor and Masters in Computer Science, Graduated with {\it GPA} 3.6 \\
+{\it MS. Thesis:} Analysis of Generalized Recirculation-based Learning Algorithm in Bidirectional Neural Network\\
+{\it BS. Thesis:} Anonymity in computer networks using Onion routing (in Slovak)\\
+        
+{\bf UNIVERSITY VAN AMSTERDAM}, AMSTERDAM, NETHERLANDS \hfill Jan '13--Jul '13\\
+Exchange studies with specialization in Artificial Intelligence. Finished with {\it GPA} 3.75 \\
+
+%{\bf SCHOOL FOR GIFTED CHILDREN, BRATISLAVA, SLOVAKIA} \hfill 2001--2009\\
+%\
+%Developing and maintaining websites (gastanko.sk, karikatury.sk, csip.sk, ds-chess.com and 4 others)\\ %obecjahodna.sk, szsu.sk, eurofalz.sk, adriatour.sk
+%        Project: #TODO :SOC
+
+\UniProjects{
+{\bf University projects, BRATISLAVA, SLOVAKIA} \hfill Sep '09--Jun '14\\%
+Designing my own programming language "PANKO" and implementing a compiler for it (used Antlr) \hfill Jan '14\\
+Replicating Dennis '05 - an exemplar-based approach to unsupervised parsing (team of two, Java) \hfill May '13\\
+Implementing Edmonds algorithm for finding best matching in general graphs (used C++) \hfill Jan '13\\ 
+Implementing PCA with GHA and using it for image compression (used PHP) \hfill May '11\\ 
+Designing and implementing own torrent-like protocol "Tazup" (team of three, Java) \hfill Apr '11\\
+\LongResume{
+Designing and implementing an event based framework for our real-time 3D strategy game (C++) \hfill May '10\\
+}  % END LongResume
+}  % END UniProjects
+
+%----------------------------------------------------------------------------------------
+%	COMMUNITY
+%----------------------------------------------------------------------------------------
+%\section{community}
+% \hfill \\
+%{\bf Tutor:} Have talks for the Slovak IMO team and evaluate solutions at various mathematical competitions (SKMO.sk, 2009--2013)\\
+%{\bf Volunteer staff} at international frisbee tournament Windmill Windup in Amsterdam with over 1200 participants (2 weeks) \\
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+\NonTech{
+\section{skills} 
+\hfill \\
+{\bf Languages:} Slovak/Czech (native), English (fluent), German (beginner), Hungarian (native)\\
+{\bf Programming languages:} C++, Java, Python, Dart; ability to learn others\\
+{\bf Developing algorithms:} Attending competitions such as ACM, Google Code Jam; Regularly practicing \\
+}  % END NonTech
+
+%----------------------------------------------------------------------------------------
+%	OTHER
+%----------------------------------------------------------------------------------------
+%\section{other} 
+%\hfill \\
+%\Tech{{
+%\bf Languages:} Slovak/Czech (native), English (fluent), German (beginner), Hungarian (native)\\
+%}  %END Tech
+%{\bf McKinsey \& Company:} Attendant of the 4 day Horizon 2013 workshop in Stockholm, Sweden  \\
+
+%----------------------------------------------------------------------------------------
+%	PERSONAL
+%----------------------------------------------------------------------------------------
+\section{personal} 
+\hfill \\
+{\bf Sports:} Rock climbing, Ultimate Frisbee (been to worlds), Chess (been to team Europeans), Backpacking (Mt. Whitney, Muhabura, Triglav, Galdhopiggen).
+{\bf Travel:} Visited 40 countries accross 4 continents.
+%{\bf Sports:} 
+%{\it Ultimate frisbee}, participated in \mytilde30 international tournaments including {\it team 7th} place at Paganello - World Beach Ultimate Cup (Outsiterz club, member since 2009);
+%{\it Hiking} (Muhabura, Triglav, Galdhopiggen)\\
+%{\bf Chess:} Regularly participating in tournaments and national leagues since 1999 till 2008, {\it 6th place} at Slovak Championships in category boys under 16, {\it team 3rd} at International Children's Chess Games in Serbia\\
+%{\bf Travel:} Visited 40 countries accross 4 continents\\
+%\LongResume{
+%{\bf 3D printing hobbyist:} Delivered 50 printouts into 15 countries over 3 continents \\ 
+%}  % END LongResume
+\nopagebreak
+
+%TODO have a landing page with links 
+\Links{
+\section{links}
+{\it Master Thesis:} \href{http://www.csip.sk/uploads/master\_thesis\_assignment.pdf}{\tt Analysis of the Generalized Recirculation-based Learning Algorithm in Bidirectional Neural Network}. \\
+{\it Bachelor thesis:} \href{http://www.csip.sk/uploads/bc_pc_online.pdf}{\tt Anonymity in computer networks using Onion routing} (in Slovak). \\
+\href{http://www.csip.sk/uploads/csiba_transcript_of_records.pdf}{\tt Transcript of records}. \\
+\href{http://www.linkedin.com/pub/peter-csiba/67/459/424}{\tt LinkedIn Profile} \\
+}
+
+%----------------------------------------------------------------------------------------
+%	REFERENCES 
+%----------------------------------------------------------------------------------------
+
+\References{ 
+\section{references} 
+To Whom it May Concern:
+
+I highly recommend Peter Csiba as a candidate for summer emplyoyment. Peter worked in EEA s.r.o. under my supervision during years 2011-2012. He take part mostly in software development of Atlassian plugins in Java and Groovy.
+He worked independently, learned quickly new technologies, sharing his thoughts on company knowledge management system.
+The most striking  Peter’s ability is to discover even minute consequences of realized change.
+It was the pleasure to lead such a talented person and the pity for our company that he prefer the study over work.
+Best wishes,
+
+Mgr. Jozef Kotlár
+CTO
+EEA s.r.o.
+mobile: +421 918 619890
+http://www.eea.sk
+}
+
+\end{resume}
+\end{document}

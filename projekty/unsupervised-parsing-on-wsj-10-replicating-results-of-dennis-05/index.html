@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unsupervised parsing on WSJ-10 | Peter Csiba</title>
+  <meta name="description" content="I worked on this project with Peter Schmidt for the Unsupervised Language Learning class on my Exchange stay at University van Amsterdam. REPORT SOURCE CODE (without DATA) SOURCE CODE with DATA The project was based on the article An exempl">
+  <link rel="canonical" href="https://www.petercsiba.com/projekty/unsupervised-parsing-on-wsj-10-replicating-results-of-dennis-05/">
+  <link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/#year-2013">2013</a><span>›</span><span>Studies</span>
+    </nav>
+    <div class="article-layout">
+      <article class="article-main">
+        <header class="entry-header">
+          <p class="entry-meta"><span class="kind-label">Studies</span> · <time>Apr 2013</time></p>
+          <h1>Unsupervised parsing on WSJ-10</h1>
+        </header>
+        <div class="entry-content">
+
+
+<p>I worked on this project with Peter Schmidt for the Unsupervised Language Learning class on my Exchange stay at University van Amsterdam. </p>
+
+
+<p>REPORT</p>
+
+
+<p>SOURCE CODE (without DATA) </p>
+
+
+<p>SOURCE CODE with DATA </p>
+
+
+<p>The project was based on the article <a href="http://csjarchive.cogsci.rpi.edu/proceedings/2005/docs/p583.pdf"> An exemplar-based approach to unsupervised parsing, Dennis ’05 </a>. The goal: Given a sentence with POS-tags induce the parse tree. We use exemplars from gold parses and induce only binary parse trees. </p>
+
+
+<p>More can be found in the report and the article.  </p>
+
+
+<h3>Results</h3>
+
+
+<p>Our bars are <strong>con_sim, top_sim, con_lsh and top_lsh</strong>.<br/>
+</p>
+
+
+<p>We see that from the four configurarions of with Topics/without Topics and with LSH/without LSH the with Topics without LSH achieved the best results. Moreover the results are almost the same as results of Dennis ’05 and we are really happy for that. </p>
+
+
+<p>We were surprised that “with Topics” gived us only a very small improvement. Still, it should be considered as the algorithm is deterministic, i.e. without any random decisions. </p>
+
+
+<p>On the other hand, we were not able to reconstruct the SNED30 result (at least we achieved similar recall values). We guess that this could be because of the parameters of the LSH function. Dennis uses 300 rules in 5 hash functions – we found this setting inferior – so we use 600 rules and 10 hash functions and therefore the number of sentences satisfying the 30 NN limit is greater. In our case 192 of 519, i.e. 37\% of sentences satisfied that condition.</p>
+
+
+<p class="media-note"><em>Media note: 1 original image(s) are catalogued for a later recovery pass.</em></p>
+        </div>
+        <div class="article-end">
+          <span></span>
+          <p>Thanks for reading.</p>
+        </div>
+      </article>
+      <aside class="article-aside" aria-label="Related information">
+        <div class="aside-card author-card">
+          <img src="../../images/peter-profile.webp" alt="Peter Csiba">
+          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+        </div>
+        <div class="aside-card">
+          <h2>From 2013</h2>
+          <ul>
+          <li><a href="/2013/04/04/submitted-assignment-about-unsupervised-grammar-parsing-for-wsj-10/">Submitted assignment about unsupervised grammar parsing for WSJ-10</a></li>
+          </ul>
+        </div>
+        <div class="aside-card archive-links">
+          <h2>Archive years</h2>
+          <p><a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

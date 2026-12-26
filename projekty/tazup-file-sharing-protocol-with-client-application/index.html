@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tazup – File sharing protocol with client application | Peter Csiba</title>
+  <meta name="description" content="Introduction On some subjects the output is a project. Specially, Tazup is the output of the subject called Computer Networks at FMFI UK. Tazup is a peer-to-peer sharing protocol which we tried to introduce. After we thought about theory an">
+  <link rel="canonical" href="https://www.petercsiba.com/projekty/tazup-file-sharing-protocol-with-client-application/">
+  <link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/#year-2011">2011</a><span>›</span><span>Project</span>
+    </nav>
+    <div class="article-layout">
+      <article class="article-main">
+        <header class="entry-header">
+          <p class="entry-meta"><span class="kind-label">Project</span> · <time>2011</time></p>
+          <h1>Tazup – File sharing protocol with client application</h1>
+        </header>
+        <div class="entry-content">
+
+
+<h3>Introduction</h3>
+
+
+<p>On some subjects the output is a project. Specially, Tazup is the output of the subject called Computer Networks at FMFI UK.<br/>
+Tazup is a peer-to-peer sharing protocol which we tried to introduce. After we thought about theory and the main points of the protocol we started to write down some lines of a client which implemented the protocol.<br/>
+Our developer team had three members:<br/>
+<a href="/">Peter Csiba</a>,<br/>
+<a href="http://people.ksp.sk/~imp/">Martin Šrámek</a> and<br/>
+<a href="https://www.st.fmph.uniba.sk/~vano4/">Jakub Vaňo</a>.</p>
+
+
+<h3>Intent</h3>
+
+
+<p>Develop a application which performs:</p>
+
+
+<ul>
+<li>Sharing files through the network</li>
+<li>Adding peers-friends from which you can share</li>
+<li>Searching the network with file keywords</li>
+<li>Downloading the file parallely from peers which have it</li>
+</ul>
+
+
+<h3>Links &amp; Downloads</h3>
+
+
+<ul>
+<li><a href="http://tazup.csip.sk/">Tazup home page</a></li>
+<li>Download: Tazup file sharing – source code</li>
+<li><a href="http://people.ksp.sk/~imp/projects/tazup/">What Martin Šrámek wrote about TazUp</a></li>
+<li><a href="https://www.st.fmph.uniba.sk/~vano4/projects.php#tzp">What Jakub Vaňo wrote about TazUp</a></li>
+</ul>
+
+
+<h3>Implementation</h3>
+
+
+<p>For the ease of the development we choosed Java as the main programming language. Also we used SVN for manageing the last versions of the project.<br/>
+We divided our work:</p>
+
+
+<ul>
+<li>Peter Csiba – Implemented downloading modul and a part of gui.</li>
+<li>Martin Šrámek – Implemented peer management and a bigger part of gui. </li>
+<li>Jakub Vaňo – Implemented network communication, console interface and search modul. </li>
+</ul>
+
+
+<p>In the release version we have 73 class files.<br/>
+The application runs in many threads so we had to resolve many concurrency issues. For example, each of modules and each of file download or upload runs in a different thread. Because the code is relatively large, we will just describe what is executed in the next two examples.</p>
+
+
+<p>UDP is used in the most of the communication. TCP is used only when downloading / uploading.  </p>
+
+
+<h4>Run app, search file and download it</h4>
+
+
+<p>When application is started, the thread of each module is started also. Then the .ini files where peers, shared and downloaded files from the last run of the program are loaded.<br/>
+After the app is initiated it is checked if the peers are online (and that check is repeated often). Also a broadcast is sent to discover other local peers.<br/>
+The user can search file by keywords or hash. More results can be returned and all are stored in the search results database.<br/>
+If the user wants to download the searched result (possibly from several peers) then which each peer a new communication in a new thread is initiated. After the initial handshake the download per file parts runs. It is often backuped – so if the program crashes or user pauses the download progress can be resumed later. The progress of all downloaded files can be viewed in the terminal interface. </p>
+
+
+<h4>Share file and upload it</h4>
+
+
+<p>The user adds the target file into your database and compute a sha1 hash of it (it will be the unique identifier of that file).<br/>
+When it is shared and some other user requests it for download, then after the initial handshake the requested parts are sent. </p>
+
+
+<h3>Applicability &amp; Examples</h3>
+
+
+<p>We hope that our application will be used for very easy file sharing in our campus. For public release we need an even easier to use version on windows. </p>
+
+
+<p>Example will come soon.<br/>
+Typing help in the application will output the available oppurtunities.  </p>
+
+
+<h3>Hot spots</h3>
+
+
+<h4>Multithreaded application</h4>
+
+
+<p>We mainly use synchronized keyword to lock parts of the program and achieve atomicity. The threads are usually decoupled and if they want to interact they use BlockingQueues. Messages from the network are stored and are ready to be taken by the corresponding modules. </p>
+
+
+<h4>Local peer discovery</h4>
+
+
+<p>Implemented with a broadcast ping. </p>
+
+
+<h4>Parallel downloading</h4>
+
+
+<p>Because the files are downloaded by parts it is enough to add a new thread to download that file from other peer. </p>
+
+
+<h3>Conclusion</h3>
+
+
+<p>It was a remarkable project from my point of view.<br/>
+First, because I coded in a team and resolved bigger issues with my teamates. Also it involved to think about shared bugs, notes and todolists which was sometimes even fun 🙂<br/>
+Second, we used threads and so I get the look and feel of multithreaded systems. After I though about them a bit I have seen them also everywhere in the real world.<br/>
+For me it was a great experience and I hope that my team mates see it similiary 🙂</p>
+
+
+<h3>Screenshots</h3>
+
+
+<p>Comming soon! </p>
+
+
+        </div>
+        <div class="article-end">
+          <span></span>
+          <p>Thanks for reading.</p>
+        </div>
+      </article>
+      <aside class="article-aside" aria-label="Related information">
+        <div class="aside-card author-card">
+          <img src="../../images/peter-profile.webp" alt="Peter Csiba">
+          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+        </div>
+        <div class="aside-card">
+          <h2>From 2011</h2>
+          <ul>
+          <li><a href="/2011/11/03/medzinarodna-vikendovka-veducich-matematickych-seminarov/">Medzinárodná víkendovka vedúcich matematických seminárov</a></li>
+          <li><a href="/2011/10/22/zaciatok-mojho-tretieho-rocnika-pozor-obcas-som-to-prehnal-s-filozofiou/">Začiatok môjho tretieho ročníka – pozor, občas som to prehnal s filozofiou.</a></li>
+          <li><a href="/2011/09/20/viliam-bur-o-skolstve-a-o-vselicom-2-at-bur-blog-sme-sk/">Viliam Búr: O školstve a o všeličom (2) at bur.blog.sme.sk</a></li>
+          <li><a href="/2011/09/20/php-blank-page-and-no-error/">PHP blank page and no error.</a></li>
+          <li><a href="/2011/08/14/slovensky-raj-2011-dovolenka/">Slovenský raj 2011 – Dovolenka</a></li>
+          </ul>
+        </div>
+        <div class="aside-card archive-links">
+          <h2>Archive years</h2>
+          <p><a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

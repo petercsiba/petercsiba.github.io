@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="sk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Particle System | Peter Csiba</title>
+  <meta name="description" content="Download source code with .exe file for Lazarus project Komentár Ja len pár slov o tomto mojom časticovom systéme. Keby mal niekto záujem, tak kľudne o tom napíšem viac. V zdrojových kódoch je pomerne veľa komentárov, ktoré popisujú význam ">
+  <link rel="canonical" href="https://www.petercsiba.com/projekty/particle-system/">
+  <link rel="icon" type="image/x-icon" href="../../images/favicon.ico">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/#year-2009">2009</a><span>›</span><span>Project</span>
+    </nav>
+    <div class="article-layout">
+      <article class="article-main">
+        <header class="entry-header">
+          <p class="entry-meta"><span class="kind-label">Project</span> · <time>2009</time></p>
+          <h1>Particle System</h1>
+        </header>
+        <div class="entry-content">
+
+
+<p>Download source code with .exe file for Lazarus project</p>
+
+
+<h4>Komentár</h4>
+
+
+<p>Ja len pár slov o tomto mojom časticovom systéme. Keby mal niekto záujem, tak kľudne o tom napíšem viac. V zdrojových kódoch je pomerne veľa komentárov, ktoré popisujú význam jednotlivých tried. Pre neznalých, <strong>časticový systém</strong> sa skladá z množstva (tisíc až milión väčšinou) častíc. Každá z nich má nejaké atribúty (väčšinou pozícia, smer a rýchlosť (v jednom), farba… ). Najdôležitejšou časťou je, že ich môžem ovplyvňovať (alternation). To znamená, že jednej častici napríklad poviem, že nech priťahuje ostatné, alebo nech sa odráža od iných, alebo po 5 sekundách zomri. Podobne silnejšie konštrukcie, ako: poslednú sekundu si nič nerobil a som zelený, tak sa posuň a zmeň sa na modrého.</p>
+
+
+<h3>Úvod</h3>
+
+
+<p>V prvom rade som sa žiadnym iným neinšpiroval systémom. Za najdôležitejšie som považoval to, že nech je systém veľmi variabilný (flexibilný). To vyžadovalo niekoľko hodinový návrh predtým, ako som napísal prvé riadky kódu (aj tak sa tam našlo zopár chýb). Základom môjho systému je asi šesť tried: </p>
+
+
+<ul>
+<li><strong>TParticle</strong> obsahuje údaje (pozícia, rýchlosť (vektor), váha, farba, tvar), plus zoznam TAlternation (veci, ktoré ho ovplyvňujú)</li>
+<li><strong>TGroup</strong> je zoznam TParticlov. Hlavnou TGroup je PS (ParticleSystem). PS je špeciálna trieda, automaticky sa tam pridavajú všetky nové TParticle. TGroupe je možné povedať, nech sa modifikujú (Za pomoci TAlternation) všetky Particle v nej. Pokiaľ si dobre pamätám, tak TGroup musia spĺňať stromovú štruktúru.</li>
+<li><strong>TAlternation</strong> je základ všetkého. Spôsobuje ľubovolnú zmenu na TParticle, alebo na všetkých TParticle v nejakej TGroup. Skladá sa z nasledujúcich troch virtuálnych tried (ktoré majú mnoho modifikácií).</li>
+<li><strong>TBoolFunction</strong> je trieda na vyhodnocovanie logických (booleovských) výrazov. Je to trieda preto, aby si mohla pamätať nejaké informácie. Jediná dôležitá metóda objektu je Evaluate. V TAlternation slúži nato, aby keď nastane nejaký stav (Evaluate vráti true) tak sa mohol vykonať zvyšok TAlternation. Triedy TBoolAnd, TBoolOr umožňujú skladať podmienky. Keďže každá funkcia sa dá rozložiť na DNF (disjunktívna normálna forma), tak mi tieto dve skladacie funkcie stačia.</li>
+<li><strong>TParticleSelector</strong> popisuje, aké TParticle majú byť ovplyvnené zmenou. Špeciálne TSelectorStaticBoolFn vie získavať TParticle podľa toho, či spĺňajú podmienku nejakej TBoolFunction. Static v mene triedy znamená, že v jednom frame-e sa už nevyhodnocuje znova (pamätá si získané TParticle). </li>
+<li><strong>TChange</strong> je hlavnou triedou systému. Bez nej by sa prakticky nič nedialo. Popisuje zmenu, ktorá sa má vykonať. Hlavnou metódou je Apply, ktorá má za parametre, že kto tú zmenu vyvolal a na koho sa má aplikovať. Plus čas (sila) tej aplikácie. Tj. koľko času uplynulo od posledného vyhodnocovania.</li>
+</ul>
+
+
+<h3>Ako ho využívať</h3>
+
+
+<p>Možno vás predošlí pokec trocha odradil, aby som demonštroval silu systému (modifikovateľnosť) tak opíšem nasledujúci kód:<br/>
+<code><br/>
+  g_exp.AddAlternation(TAlternation.Create(<br/>
+    TBoolTrue.Create,<br/>
+    TSelectorStaticBoolFn.Create(TBoolColIndex.Create(1), TBoolCollision.Create),<br/>
+    TChangeDamage.Create(1, true, false),<br/>
+    TChangeEmit.Create(TParticleEmitorBlood.Create(g_killing)),<br/>
+    TChangeKill.Create(false, true)<br/>
+  ));<br/>
+</code></p>
+
+
+<p>Do TGroup g_exp pridaj nasledujúcu zmenu:<br/>
+-ak je pravda (takže vždy)<br/>
+-tak vyber také dvojice partiklov, že jeden má odrazový index 1 (tj. sa odráža) a tá dvojica navzájom koliduje (tj. prvý parameter je čo musí spĺňať jeden z nich a druhý čo obaja).<br/>
+–tak uber prvému jeden život<br/>
+–pridaj krv do TGroup takej, čo uberá každému život (tj. po čase krv automaticky zanikne)<br/>
+–zabi druhý partikel</p>
+
+
+<p>Kód je vystrihnutý z hry Particle Wars, ktorú som programoval do školy ako semestrálny projekt.</p>
+
+
+
+
+<div></div>
+
+
+        </div>
+        <div class="article-end">
+          <span></span>
+          <p>Thanks for reading.</p>
+        </div>
+      </article>
+      <aside class="article-aside" aria-label="Related information">
+        <div class="aside-card author-card">
+          <img src="../../images/peter-profile.webp" alt="Peter Csiba">
+          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+        </div>
+        <div class="aside-card">
+          <h2>From 2009</h2>
+          <ul>
+          <li><a href="/studium/fmfi-uk-1-semester/">FMFI UK – 1. semester – Predmety</a></li>
+          <li><a href="/2009/07/22/50th-imo-2009-nemecko-bremy/">50th International Mathematical Olympiad 2009, Germany, Bremen</a></li>
+          <li><a href="/projekty/particle-wars/">Particle Wars</a></li>
+          </ul>
+        </div>
+        <div class="aside-card archive-links">
+          <h2>Archive years</h2>
+          <p><a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

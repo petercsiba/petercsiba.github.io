@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fly.io registry for custom base Dockerfiles | Peter Csiba</title>
+  <meta name="description" content="Intro From the moment my friend Tomas recommended me Fly.io, I just in love with it for my side projects. Dubbed as the Repacked Spirit of OG Heroku - and from the past 6 months using I can testify to the truth of the statement!">
+  <link rel="canonical" href="https://www.petercsiba.com/2024/09/06/re-using-dockerfilebase-with-your-flyio-deployments/">
+  <link rel="icon" type="image/x-icon" href="../../../../images/favicon.ico">
+  <link rel="stylesheet" href="../../../../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell-wide header-row">
+      <a class="site-name" href="/">Peter Csiba</a>
+      <nav aria-label="Main navigation">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="/#about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell-wide page-main">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span><a href="/#year-2024">2024</a><span>›</span><span>Writing</span>
+    </nav>
+    <div class="article-layout">
+      <article class="article-main">
+        <header class="entry-header">
+          <p class="entry-meta"><span class="kind-label">Writing</span> · <time>Sep 6, 2024</time> · <a href="https://dev.to/petercsiba/re-using-dockerfilebase-with-your-flyio-deployments-20fj">dev.to ↗</a></p>
+          <h1>Fly.io registry for custom base Dockerfiles</h1>
+        </header>
+        <div class="entry-content">
+
+<p class="original-source"><strong>Original source:</strong> This article was first published on <a href="https://dev.to/petercsiba/re-using-dockerfilebase-with-your-flyio-deployments-20fj">dev.to</a>.</p>
+<figure>
+  <img src="../../../../images/2024/re-using-dockerfilebase-with-your-flyio-deployments/cover.webp" alt="Fly.io registry for custom base Dockerfiles — cover" loading="lazy">
+</figure>
+
+<h2>Intro</h2>
+<p>From the moment my friend Tomas recommended me <a href="https://fly.io/">Fly.io</a>, I just in love with it for my side projects. Dubbed as the “<a href="https://www.indiehackers.com/post/is-flyio-the-new-heroku-for-indie-founders-4c39c8e1ad">Repacked Spirit of OG Heroku</a>” — and from the past 6 months using I can testify to the truth of the statement!</p>
+
+<h3>Copy-pasted Dockerfiles taking over my project</h3>
+<p>This article focuses on how to re-use your custom Docker base across multiple Fly.io apps. My personal use case were deploying multiple batch jobs each having the same Python base but a few tweaks in the end for the entrypoint or config values. Making sure all 4 of those Dockerifles are the same was somewhat annoying to me so first I was like</p>
+<pre><code>TODO(P1, devx): Have a common Docker base image.
+FROM python:3.12-slim
+
+WORKDIR /app/backend
+
+# `git` is required by python package `supawee`
+# `postgresql-dev` and `libffi-dev` are for psycopg[binary,pool] (this is always such a pain to install)
+RUN apt-get update &amp;&amp; apt-get install -y \
+    git \
+    libpq-dev \
+# ... blah blah blah</code></pre>
+
+<h3>The moment</h3>
+<p>But then a sub-package wanted to install <code>tiktoken</code> which for performance reasons requires <code>rustup</code> so now I had to copy-past that snippet to all my Dockerfiles and it takes like 1-2 mins to build I was aaargh if I only had one base image for my project I only have to build it once! So that's how it started.</p>
+
+<h2>Result</h2>
+<p>Pasting two of my <code>Dockerfile</code>s to get you an idea of how re-using the common <code>Dockerfile.base</code> can help you manage your deployment easier:</p>
+<pre><code>FROM registry.fly.io/web-scraping-batch-jobs-base-registry:latest
+
+CMD ["python", "-m", "batch_jobs.scraper.daily_scrape"]</code></pre>
+<p>and second</p>
+<pre><code>FROM registry.fly.io/web-scraping-batch-jobs-base-registry:latest
+ENV YOLO=true
+CMD ["python", "-m", "batch_jobs.upsert_plugins"]</code></pre>
+
+<h2>Solution</h2>
+<p>Well it took me a few hours to figure this out! :face-palm:</p>
+<p>At the high level:</p>
+<ul>
+  <li>build the base image locally</li>
+  <li>push it to fly.io registry</li>
+  <li>fly deploy with app-specific Dockerfile referencing FROM:&lt;your base image&gt;</li>
+</ul>
+
+<h3>Resulting script</h3>
+<p>Here I employ a new style of blog writing, context-based explaining of each (hopefully) self-describing command.</p>
+<pre><code>#!/bin/bash
+# TODO(P1, blog): Write down my experience building this for fly.io
+
+# Usage deploy_batch_job.sh scraper/fly.toml
+FLY_CONFIG_PATH=$1
+
+# Set variables
+BASE_DOCKERFILE="&lt;your-path-to&gt;/Dockerfile.base"
+# Here `&lt;my-project&gt;-base-registry` is a dummy app on fly.io which is just used for storing base docker images.
+# You can create such a dummy app by `fly apps create $REGISTRY_DUMMY_APP_NAME`
+REGISTRY_DUMMY_APP_NAME="&lt;my-project&gt;-base-registry"
+IMAGE_NAME="registry.fly.io/$REGISTRY_DUMMY_APP_NAME"
+# we do --platform linux/amd64 to match the one fly.io builders have
+#   https://github.com/superfly/rchab/blob/8d37d90dc7d418660b50a10f288715fda4a00b5d/build.sh#L7
+PLATFORM="linux/amd64"
+
+echo "Logging into fly.io registry"
+# Authentication successful. You can now tag and push images to registry.fly.io/{your-app}
+fly auth docker
+
+echo "Building batch jobs base image $DOCKERFILE ($PLATFORM) to {$IMAGE_NAME}"
+
+# Build the image locally
+docker build --platform $PLATFORM -t $IMAGE_NAME:latest -f $DOCKERFILE .
+
+# Get the image ID (content hash), removing the "sha256:" prefix as a
+IMAGE_ID=$(docker inspect --format='{{.Id}}' $IMAGE_NAME:latest | cut -d: -f2)
+echo "Image ID: $IMAGE_ID (content hash)"
+FULL_IMAGE_NAME="$IMAGE_NAME:$IMAGE_ID"
+
+# Tag the image with its content hash
+docker tag $IMAGE_NAME:latest $FULL_IMAGE_NAME
+
+# Check if the image already exists in the registry
+if docker manifest inspect $FULL_IMAGE_NAME &gt; /dev/null 2&gt;&amp;1; then
+    echo "Image $FULL_IMAGE_NAME"
+    echo " -- already exists in the registry."
+    echo " -- Skipping push."
+else
+    echo "Pushing new image $FULL_IMAGE_NAME to the registry."
+    docker push $IMAGE_NAME:$IMAGE_ID
+    docker push $IMAGE_NAME:latest
+fi
+
+echo "Deploying the batch job $FLY_CONFIG_PATH"
+# To debug problems with Fly.io app builders you can find them at https://fly.io/dashboard/&lt;your-organization-snake-case&gt;/builders
+# or with CLI fly logs -a fly-builder-&lt;assigned-builder-name&gt; (get it from logs)
+fly deploy --config $FLY_CONFIG_PATH</code></pre>
+
+<h2>Discussion</h2>
+<h3>Was it worth it?</h3>
+<p>Well, I conclude that this effort to be net positive for humanity I had to share it! Cause truth to be told, continuing doing <strong>careful copy-pasting</strong> (a synonym to <code>devops</code> from a devops person I really appreciate) would been more effective for me. But hey, we lazy engineers who want to automate our job right?</p>
+<p>Also <code>#lesscodelessbugs</code></p>
+
+<h3>Feature: If the image is same, do not push it</h3>
+<p>It took a few Claude Sonet (I am sick of ChatGPT for programming) I managed to setup a content-hash based push if doesn't yet exist approach to save some deploy time. Cause you know, if deploy takes over 30 seconds you tab-out to some stupid YouTube video or visit MK and then it takes 5mins to deploy.</p>
+
+<h3>Some gotchas</h3>
+<ul>
+  <li>There is the <code>--platform</code> flag to match your local build with the <code>fly.io</code> build. Some versions of Docker Client (like Docker Desktop) had problems with that. I personally use <code>colima</code> which is also much more battery efficient.</li>
+</ul>
+
+<h3>Possible improvements</h3>
+<ul>
+  <li>Would be nice to build the <code>Dockerfile.base</code> using the fly.io workers; certainly possible with I guess <code>fly.toml</code>.</li>
+  <li><code>FROM &lt;your-base-image&gt;</code> takes some while even when both image…</li>
+</ul>
+
+<h2>Appendix</h2>
+<p>The full git commit setting this up in my side-project to see a “production” version <a href="https://github.com/petercsiba/plugin-intelligence/commit/5d508475d4cc0a907a788fa1942a1a9983585eb7">linked here on my github</a>.</p>
+
+        </div>
+        <div class="article-end">
+          <span></span>
+          <p>Thanks for reading. Originally published on <a href="https://dev.to/petercsiba/re-using-dockerfilebase-with-your-flyio-deployments-20fj">dev.to</a>.</p>
+        </div>
+      </article>
+      <aside class="article-aside" aria-label="Related information">
+        <div class="aside-card">
+          <h2>Original source</h2>
+          <p><a href="https://dev.to/petercsiba/re-using-dockerfilebase-with-your-flyio-deployments-20fj">dev.to — Fly.io registry for custom base Dockerfiles ↗</a></p>
+          <p>Published Sep 6, 2024 · 4 min read</p>
+        </div>
+        <div class="aside-card author-card">
+          <img src="../../../../images/peter-profile.webp" alt="Peter Csiba">
+          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+        </div>
+        <div class="aside-card">
+          <h2>From 2024</h2>
+          <ul>
+          <li><a href="/2024/11/26/wtf-health-insurance-cost-in-usa/">The Health Insurance Tax</a></li>
+          <li><a href="/2024/09/20/coding-with-speed-of-ai-if-you-build-it-they-will-come/">Coding with Speed of AI: If you build it, they will come</a></li>
+          <li><a href="/2024/08/23/appealing-property-taxes-in-sf-a-homeowners-guide/">Appealing Property Taxes in SF — a homeowners playbook.</a></li>
+          <li><a href="/2024/05/10/hello/">Hello!</a></li>
+          </ul>
+        </div>
+        <div class="aside-card archive-links">
+          <h2>Archive years</h2>
+          <p><a href="/#year-2024">2024</a> · <a href="/#year-2023">2023</a> · <a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="shell-wide footer-inner">
+      <span>© Peter Csiba</span>
+      <div class="footer-links">
+        <a href="/#archive">Archive</a>
+        <a href="https://blog.petercsiba.com/">Current writing</a>
+        <a href="https://github.com/petercsiba">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

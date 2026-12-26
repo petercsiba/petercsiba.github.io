@@ -89,7 +89,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .entry-content th, .entry-content td { padding: 8px 12px; border: 1px solid var(--line); vertical-align: top; text-align: left; }
 .entry-content th { background: var(--soft); font-weight: 600; }
 .entry-content hr { border: 0; height: 1px; margin: 40px 0; background: linear-gradient(to right, transparent, #ccc, transparent); }
-.missing-media, .archive-note, .media-note { padding: 14px 16px; margin: 24px 0; color: #6b5b45; background: #fffaf2; border-left: 3px solid var(--accent); border-radius: 4px; font-family: var(--font-sans); font-size: 14px; line-height: 1.5; }
+.missing-media, .archive-note, .media-note, .original-source { padding: 14px 16px; margin: 24px 0; color: #6b5b45; background: #fffaf2; border-left: 3px solid var(--accent); border-radius: 4px; font-family: var(--font-sans); font-size: 14px; line-height: 1.5; }
 .article-end { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 .article-end span { display: block; width: 44px; height: 3px; margin-bottom: 12px; background: var(--link); }
 .article-end p { margin: 0; }

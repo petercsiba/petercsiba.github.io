@@ -1,0 +1,37 @@
+{
+  "profile": "https://www.linkedin.com/in/peter-csiba/",
+  "actor": "harvestapi/linkedin-profile-posts",
+  "actorId": "A3cAPGpwBEG8RJwse",
+  "lastRunId": "uZY8vLVbP5a1f1rB5",
+  "lastDatasetId": "ZfNcPqV42YzUEyWqb",
+  "lastSyncedAt": "2026-12-26T20:42:29Z",
+  "input": {
+    "targetUrls": ["https://www.linkedin.com/in/peter-csiba/"],
+    "maxPosts": 0,
+    "postedLimit": "any",
+    "includeQuotePosts": true,
+    "includeReposts": true,
+    "scrapeReactions": false,
+    "scrapeComments": true,
+    "maxComments": 1000,
+    "commentsPostedLimit": "any"
+  },
+  "counts": {
+    "posts": 29,
+    "comments": 123,
+    "earliestPost": "2017-11-01T15:59:23.378Z",
+    "latestPost": "2026-12-26T18:16:32.478Z"
+  },
+  "pricingUsdPerEvent": {
+    "post": 0.002,
+    "comment": 0.002,
+    "note": "FREE tier at sync time; full re-scrape of 29 posts + 123 comments ~= $0.30 plus actor-start/compute"
+  },
+  "files": {
+    "posts.json": "normalized ledger (posts with nested comments, newest first)",
+    "posts.md": "human-readable rendering, regenerate with generate-md.py",
+    "generate-md.py": "python3 generate-md.py  (posts.json -> posts.md)",
+    "sync.mjs": "standalone re-sync via Apify API (needs APIFY_TOKEN env, never commit it)"
+  },
+  "supersedes": "LinkedIn data export (failing at sync time); covers public posts/reposts/quotes + their comments only — not drafts, DMs, or comments you left on other people's posts"
+}

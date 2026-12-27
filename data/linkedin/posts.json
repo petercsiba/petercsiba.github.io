@@ -1,0 +1,2112 @@
+{
+ "profile": "https://www.linkedin.com/in/peter-csiba/",
+ "actor": "harvestapi/linkedin-profile-posts",
+ "runId": "uZY8vLVbP5a1f1rB5",
+ "datasetId": "ZfNcPqV42YzUEyWqb",
+ "syncedAt": "2026-12-26T20:42:29Z",
+ "input": {
+  "targetUrls": [
+   "https://www.linkedin.com/in/peter-csiba/"
+  ],
+  "maxPosts": 0,
+  "postedLimit": "any",
+  "includeQuotePosts": true,
+  "includeReposts": true,
+  "scrapeReactions": false,
+  "scrapeComments": true,
+  "maxComments": 1000,
+  "commentsPostedLimit": "any"
+ },
+ "counts": {
+  "items": 152,
+  "posts": 29,
+  "comments": 123,
+  "orphanComments": 0
+ },
+ "posts": [
+  {
+   "kind": "post",
+   "id": "7542654600387145730",
+   "url": "https://www.linkedin.com/posts/peter-csiba_big-thank-you-mario-michaels-for-grilling-activity-7542654600387145730-p7Uw",
+   "date": "2026-12-26T18:16:32.478Z",
+   "text": "BIG thank you Mario Michaels for grilling me in public on Season 3 - E2 of your Transformational Blueprints Podcast focusing on Modern Healthech Engineering - I had a blast!\n\nWe talked on 2 themes re-occurring in the season and the industry:\n\n1. What workflows AI enables and which still need human touch\n* [S3 | E7] Keshav Vasudevan Founder at Circle Health AI\n* [S3 | E9] @colin-g-mills Founder at Tenix Health\n\n2. That interoperability with systems of record is often and rightfully a people problem:\n*  [S3 | E8] Justin Ramsaran Founder at HealthMosaic™ (Techstars ‘26)\n*  [S3 | E5] David Mlčoch Founder at Asteroid\n\nKudos to Brendan Keeler for all his hard work on reporting on health-tech intel - which ultimate shaped many of my opinions in this podcast. \n\nGrateful for being part of the conversations!\n\np.s. teaser below, full podcast links in the comments",
+   "likes": 9,
+   "commentsCount": 3,
+   "shares": 1,
+   "images": [],
+   "videoUrl": "https://dms.licdn.com/playlist/vid/dynamic/D5605AQGFaICsZVFM1A/CeJxzMjVL9K7KDjPL9Cx3KdfVcQLzC8L98jwNHB2R-IVeoY6eMD5UfSgaPxKNn4zGz9cFAGzBIiE?e=1798923600&v=beta&t=5p-xhUhxG-HkaDSP-3FQW_IZ0p5GVylS1E-J26JWrog",
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7542655248734068736",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542654541369057280?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7542654541369057280%2C7542655248734068736%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287542655248734068736%2Curn%3Ali%3AugcPost%3A7542654541369057280%29",
+     "postId": "7542654600387145730",
+     "date": "2026-12-26T18:19:07.056Z",
+     "text": "Apple Podcasts - https://lnkd.in/gKZfjD_y\nSpotify - https://lnkd.in/gfuG25bQ\nYouTube - https://lnkd.in/gydGj4_Y\n\nFor AI Agents, full transcript + captions: https://share.descript.com/view/Ov1pTOWUzO7",
+     "likes": 1,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    },
+    {
+     "id": "7542660190333181952",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542654541369057280?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7542654541369057280%2C7542660190333181952%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287542660190333181952%2Curn%3Ali%3AugcPost%3A7542654541369057280%29",
+     "postId": "7542654600387145730",
+     "date": "2026-12-26T18:38:45.225Z",
+     "text": "Mario Michaels asks great questions!",
+     "likes": 0,
+     "actor": {
+      "name": "David Mlčoch",
+      "url": "https://www.linkedin.com/in/davidmlcoch",
+      "position": "Co-founder & CEO @ Asteroid / Automating every healthcare portal"
+     }
+    },
+    {
+     "id": "7542680388545134592",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7542654541369057280?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7542654541369057280%2C7542680388545134592%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287542680388545134592%2Curn%3Ali%3AugcPost%3A7542654541369057280%29",
+     "postId": "7542654600387145730",
+     "date": "2026-12-26T19:59:00.855Z",
+     "text": "Peter  🙌",
+     "likes": 1,
+     "actor": {
+      "name": "Grace Dorgan",
+      "url": "https://www.linkedin.com/in/gracedorgan",
+      "position": "Engineering @ Assort Health"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7539731730061070338",
+   "url": "https://www.linkedin.com/posts/peter-csiba_my-favorite-model-drop-yet-runs-in-activity-7539731730061070338-HHAD",
+   "date": "2026-12-18T16:42:05.888Z",
+   "text": "My favorite model drop yet 🧠\nruns in 🏙️🏡\nwith tokens from ☕️ 🛌 🤗🧑‍🧑‍🧒‍🧒",
+   "likes": 14,
+   "commentsCount": 1,
+   "shares": 0,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQF0LkxlTSp8Mg/feedshare-image-high-res/B56aKKCDQVKcAU-/0/1797612123392?e=1799884800&v=beta&t=f2QKMs3DUAlZxMl32EFiQdiZbijQb43LM9HEkgSNNWg"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7539731873724379136",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539731730061070338?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539731730061070338%2C7539731873724379136%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539731873724379136%2Curn%3Ali%3Aactivity%3A7539731730061070338%29",
+     "postId": "7539731730061070338",
+     "date": "2026-12-18T16:42:40.141Z",
+     "text": "Happy Friday!",
+     "likes": 0,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7539344158965215232",
+   "url": "https://www.linkedin.com/posts/peter-csiba_i-barely-slept-over-excitement-to-finally-activity-7539344158965215232-gp4_",
+   "date": "2026-12-17T15:02:01.738Z",
+   "text": "I barely slept over excitement to finally scale “real engineering craft”\n(AND using $65k in credits I got with filling 5 quick forms in 20mins)\n\nBut was it worth it? \n\nDevin Outcomes (AutoGPT of 2026), my quick take on the \"Software Factory\" trend\n\nThe Good\nI am excited\n\nFirst Impression - I got mildly amazed by the first PR, and so I am by about 5 out of 20 proposed changes for “well-defined metrics”. \n\nIt stops the slow bleeds in our systems; AND that goes beyond just patchwork as findings will be used by other agents & people as learnings to prevent regressions at CI time before hitting prod. \n\nYou can offload you driving Eng work for the \"oneday\" type of work, like \"one week during xmas break we should order pizza and do a busmash\".\n\nWhat works: Example\n\nGood metric: “drive down weighted count of API calls taking over 5sec”\n\nInstrumentation: we have full OTel traces setup for http, db, custom spans - so the Bot can easily see the larger context like a 10ms DB query is called 500 times etc. \n\nCoaching: focus on refactors, unit tests prove before and after gives the same result, focus on <50 LOC of changes. \n\nTLDR I have found that “well-defined metrics” also needs full instrumentation + ~1h of coaching work really well. \n\nWhat doesn’t work\n\nExpecting you can trust to deliver the outcome + budget end to end AND that you can forget about it - i.e. like hiring a Senior Eng. \n\nAs it is it still needs a LOT of babysitting - so best to pair with someone's “20%” time (on top of their 120% time). \n\nIts trigger happy to go on a spending spree - and general outcomes missing data like “make SDLC better” or \"put or docs together\" or \"address my backlog\" don't work. \n\nThe Bad\n\nStill unsure on ROI on the top-line business impact as it feels like an “atomic bomb for ants” (numbers game); i.e. so far 30% of the PRs are just complete trash, and another 20% feel “meh”. \n\nThis morning I ended up feeling like a Meta-style PR datalabeler for my 100PRs in my queue overnight.\n \nThe Ugly\n\nAI labs are incentivized to make us feel really good tokenmaxxing 💸💸💸\n(and admittedly, with free credits I really do feel good :D). \n\nWhere one lab gets money for bloating the codebase\nand another for conditioning it.\n\nQuick Fix in 15min: \n* Turn OFF super “thinking” models (in “Allowlisted Models”)\n* Turn ON adaptive model. \n* Put in spend controls",
+   "likes": 29,
+   "commentsCount": 1,
+   "shares": 0,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQGRzZZfm30nnQ/feedshare-image-high-res/B56aKEhjqGHQAU-/0/1797519719902?e=1799884800&v=beta&t=AyQ-XcfunmqIGt1tptDboXWc65m78dQP4BLvRRWkfjM"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7539344275914993665",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539344158965215232?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7539344158965215232%2C7539344275914993665%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287539344275914993665%2Curn%3Ali%3Aactivity%3A7539344158965215232%29",
+     "postId": "7539344158965215232",
+     "date": "2026-12-17T15:02:29.621Z",
+     "text": "TLDR; \nTry out this week, Cognition is giving out $15k credits for VC-funded Seed to Series C startups, it was 100% worth to drop my work to set it up yesterday\n\nhttps://devin.ai/startups?ref=dsr-b3qcd8jj4m  (yes, I get a referral bonus)",
+     "likes": 1,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7538248952425455616",
+   "url": "https://www.linkedin.com/posts/peter-csiba_2y-ago-on-my-day-13-i-put-on-my-office-activity-7538248952425455616-4oyi",
+   "date": "2026-12-14T14:30:04.151Z",
+   "text": "2y ago, on my day 13, I put on my “office dad” hat 🧢- and got us a xmas tree and taped string lights \n\nToday, we call that “answer the call” culture - when you see sth, do sth\n\nI am grateful to work alongside such a talented crew!",
+   "likes": 112,
+   "commentsCount": 3,
+   "shares": 0,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQEzUj5Ng6A2lg/feedshare-shrink_1280/B56aJy_7KcIsAI-/0/1797225689983?e=1799884800&v=beta&t=MT1JVNWM2QxeBC1lDYgISdvBU4zQdMh7S4I8-DVRFjY"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7538263972949618688",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538248952425455616?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538248952425455616%2C7538263972949618688%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538263972949618688%2Curn%3Ali%3Aactivity%3A7538248952425455616%29",
+     "postId": "7538248952425455616",
+     "date": "2026-12-14T15:29:45.323Z",
+     "text": "huge congrats peter!  🌟",
+     "likes": 0,
+     "actor": {
+      "name": "Nam Doan",
+      "url": "https://www.linkedin.com/in/nam-doan98",
+      "position": "Workplace Ops @ Assort Health"
+     }
+    },
+    {
+     "id": "7538303417711017984",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538248952425455616?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7538248952425455616%2C7538303417711017984%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287538303417711017984%2Curn%3Ali%3Aactivity%3A7538248952425455616%29",
+     "postId": "7538248952425455616",
+     "date": "2026-12-14T18:06:29.687Z",
+     "text": "Peter youre a legend.  Still remember that speech you gave at the offsite back in July 25.",
+     "likes": 1,
+     "actor": {
+      "name": "Ray Mathew",
+      "url": "https://www.linkedin.com/in/ray-mathew",
+      "position": "VP of Provider Group Solutions"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7527960224171806721",
+   "url": "https://www.linkedin.com/posts/peter-csiba_%F0%9D%97%95%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%B8-%F0%9D%97%AF%F0%9D%97%BC%F0%9D%98%85-%F0%9D%97%B0%F0%9D%97%BC%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%AF%F0%9D%97%AE%F0%9D%98%80%F0%9D%97%B2%F0%9D%98%80-are-activity-7527960224171806721-qg-9",
+   "date": "2026-11-16T05:06:20.180Z",
+   "text": "“𝗕𝗹𝗮𝗰𝗸-𝗯𝗼𝘅 𝗰𝗼𝗱𝗲𝗯𝗮𝘀𝗲𝘀” are here to stay, so when is it best to embrace them? \n\nEngineering is an art of trade-offs, so I had to set aside my initial frustrations, \nand embark to understand how to best tame the power-tool of 2026.\n\nTalking to TLs across growth stage startups the pattern of “quick feedback loops” between prod and dev was a clear trend to tame the 10-100x LOC output. \n\nThink feeding back customer feedback, prod errors, changing requirements back to coding agent and verifying through tests + CI/CD shenanigans.\n\nPressure for “𝘴𝘱𝘦𝘦𝘥 𝘪𝘴 𝘵𝘩𝘦 𝘯𝘦𝘸 𝘮𝘰𝘢𝘵”, when leadership vibes their cool demos demonstrating we can move faster, or just good old FOMO, forces us devs to speed up that loop. \n\nSo how to handle a “𝗯𝗹𝗮𝗰𝗸-𝗯𝗼𝘅 𝗰𝗼𝗱𝗲𝗯𝗮𝘀𝗲”? \n\nTo prevent reinventing the wheel, us SWEs, great artists, can steal from others.\n\nYes, you, MLOps 👀 - you have been living with black boxes for decades! \n\nSo in our 𝘱𝘰𝘴𝘵-𝘊𝘭𝘢𝘶𝘥𝘦-𝘊𝘭𝘢𝘶𝘥𝘦 𝘖𝘱𝘶𝘴 4.5-𝘞𝘰𝘳𝘭𝘥: \n* the 𝘁𝗲𝘀𝘁 𝗱𝗮𝘁𝗮𝘀𝗲𝘁 is the 𝗰𝗼𝗻𝘁𝗿𝗮𝗰𝘁 \n* and 𝗰𝗼𝗱𝗲 is the 𝗺𝗼𝗱𝗲𝗹.\n\nThe new development loop\n 𝟭. Observe a failure or pattern in production\n 𝟮. Human-label the desired outcome (user flag, crash report, QA tweak)\n 𝟯. Feed the scenario to a coding agent\n 𝟰. Backtest: regression, integration, and unit tests are your “evals”\n 𝟱. Ship, then repeat\n\nHonestly, sometimes it indeed feels like our jobs are turning into \"data labelers with business domain expertise.\" \n\nAND we’re already running into classic ML problems: overfitting to tests, curating golden datasets, running backtests, and hiding behind excuses like, \"𝘶𝘩 𝘰𝘩, 𝘵𝘩𝘦 𝘮𝘰𝘥𝘦𝘭 𝘢𝘤𝘵𝘦𝘥 𝘶𝘱.\"\n\nEngineering is the art of trade-offs. We’re paid to use our judgment - which means our new job is knowing where to draw the line.\n\n𝗦𝗨𝗥𝗩𝗘𝗬: How do YOU decide which parts of your codebase get to be a 𝗯𝗹𝗮𝗰𝗸 𝗯𝗼𝘅?",
+   "likes": 23,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQHmvCtdjsp9uQ/feedshare-image-high-res/B56aHiv7pjI8AQ-/0/1794805578609?e=1799884800&v=beta&t=elfdXzB_GPJcNjx0clpuVeHyypzA2m3i7DvbkwSXzYk"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "7475922089804283904",
+   "url": "https://www.linkedin.com/posts/peter-csiba_gosh-i-missed-out-on-assort-health-activity-7475922089804283904-n3Y4",
+   "date": "2026-06-25T14:45:22.125Z",
+   "text": "\"Gosh, I missed out on Assort Health!\" - fomo kicks in as the Series C announcement floods everybody's feed. Well, no need to worry, cowboy friend\n\nI joined Robinhood in 2017, 4 years since its founding, 4 years before its IPO. \n\nEverybody calls me \"early\" HOOD employee, I am part of the OG crew that went on to do great things - plus I was able to buy a house in SF later on. \n\nThere is a long path to pave for patients to access their doctors with ease - the same way as you now trade stocks with your thumb - it's a great mission which needs the best hands on deck. \n\nLets talk!",
+   "likes": 95,
+   "commentsCount": 12,
+   "shares": 1,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQGsuXrEO_ZDPQ/feedshare-shrink_1280/B56Z76KmTVG4AY-/0/1782313543384?e=1799884800&v=beta&t=UlGLkyeowuGcSgytl5JMLVLdvMYn92XOr2sG5E2xVgY"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7475923687121055744",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475922089804283904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7475922089804283904%2C7475923687121055744%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475923687121055744%2Curn%3Ali%3Aactivity%3A7475922089804283904%29",
+     "postId": "7475922089804283904",
+     "date": "2026-06-25T14:51:42.955Z",
+     "text": "Ok ok you were right back in Nov 2024 - Assort was really something you couldn’t pass up on. \n\nIf the next 18 months will be anything like the past 18 ones - then wow & buckle up",
+     "likes": 1,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    },
+    {
+     "id": "7475926613696888832",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475922089804283904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7475922089804283904%2C7475926613696888832%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475926613696888832%2Curn%3Ali%3Aactivity%3A7475922089804283904%29",
+     "postId": "7475922089804283904",
+     "date": "2026-06-25T15:03:20.706Z",
+     "text": "Exciting times to be building, Peter!!",
+     "likes": 1,
+     "actor": {
+      "name": "Caitlin O. Bigelow",
+      "url": "https://www.linkedin.com/in/caitlinbigelow",
+      "position": "CMO at Blazel. Make it fun."
+     }
+    },
+    {
+     "id": "7475927871425957890",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475922089804283904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7475922089804283904%2C7475927871425957890%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475927871425957890%2Curn%3Ali%3Aactivity%3A7475922089804283904%29",
+     "postId": "7475922089804283904",
+     "date": "2026-06-25T15:08:20.572Z",
+     "text": "Thanks for sharing, Peter! Love this!\n\nSo much more still ahead of us ... what a time to come onboard!",
+     "likes": 2,
+     "actor": {
+      "name": "Michael Guercio",
+      "url": "https://www.linkedin.com/in/mguercio",
+      "position": "Recruiting @ Assort Health | AI Agents for the Patient Journey"
+     }
+    },
+    {
+     "id": "7475957300965515266",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475922089804283904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7475922089804283904%2C7475957300965515266%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475957300965515266%2Curn%3Ali%3Aactivity%3A7475922089804283904%29",
+     "postId": "7475922089804283904",
+     "date": "2026-06-25T17:05:17.121Z",
+     "text": "🤠 ",
+     "likes": 1,
+     "actor": {
+      "name": "Bear Barnes",
+      "url": "https://www.linkedin.com/in/barrett-barnes",
+      "position": "AI Solutions Director @ Assort Health"
+     }
+    },
+    {
+     "id": "7475959572436996096",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475922089804283904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7475922089804283904%2C7475959572436996096%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475959572436996096%2Curn%3Ali%3Aactivity%3A7475922089804283904%29",
+     "postId": "7475922089804283904",
+     "date": "2026-06-25T17:14:18.681Z",
+     "text": "With you there I have no doubt it will hockey stick like Robinhood did back in the day. Was such a great time. ",
+     "likes": 0,
+     "actor": {
+      "name": "Britt Clark",
+      "url": "https://www.linkedin.com/in/britt-clark-fintech",
+      "position": "Product Management 0-1 | Startups Seed to IPO | FinTech | Analyst | Brokerage | Ex-Robinhood"
+     }
+    },
+    {
+     "id": "7475979657696133120",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7475922089804283904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7475922089804283904%2C7475979657696133120%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475979657696133120%2Curn%3Ali%3Aactivity%3A7475922089804283904%29",
+     "postId": "7475922089804283904",
+     "date": "2026-06-25T18:34:07.381Z",
+     "text": "We love graphs",
+     "likes": 2,
+     "actor": {
+      "name": "Vincent Yeh",
+      "url": "https://www.linkedin.com/in/vincentjyeh",
+      "position": "Product @ Assort Health, ex-Amazon | building AI agents for healthcare"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7475565260398088193",
+   "url": "https://www.linkedin.com/posts/peter-csiba_today-we-raised-a-120m-series-c-at-a-12b-activity-7475565260398088193-xIo9",
+   "date": "2026-06-24T15:07:27.365Z",
+   "text": "Lets go space cowboys! 🤠 🚀",
+   "likes": 20,
+   "commentsCount": 3,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Jon Wang",
+    "username": "jonxwang",
+    "url": "https://www.linkedin.com/posts/jonxwang_today-we-raised-a-120m-series-c-at-a-12b-activity-7475562990616924160-vmLu",
+    "text": "Today we raised a $120M Series C at a $1.2B valuation, led by Menlo Ventures.\n\nWe now have over $220M to become the standard for how healthcare providers transform the patient journey with AI.\n\nAs a medical student at UCSF, I watched patients fall through the cracks for reasons that had nothing to do with medicine.\n\nHealthcare has spent decades improving clinical outcomes, yet patients were still repeating their story, navigating disconnected systems, and too often giving up before they got the care they needed.\n\nI couldn't accept that patients spent more time on hold than with their doctors. It felt like one of the biggest unsolved problems in healthcare.\n\nSo I left to build Assort Health.\n\nOur first chapter was learning how complex each practice's care protocols really are. It took us months to build a single agent.\n\nThat's why we built Synapse, our agentic model. It gets sharper with every edge case it sees, and with 190M+ patient interactions behind it, no one's model has seen more. That's what lets non-technical people build agents in weeks, even for the most complex workflows, with industry-leading automation rates.\n\nThis is how we grew revenue 20x in 15 months, as leading providers chose the one platform proven to handle the complexity of healthcare workflows at scale.\n\nBut this was always meant to be just the first chapter.\n\nThe first interaction isn't only where care begins. It's where patient context is created. Get that right, and every step after becomes easier.\n\nToday we're a platform for the whole journey. Our AI agents answer calls, schedule appointments, manage referrals, complete intake, refill medications, reach patients proactively, and collect payments, all personalized to each patient.\n\nGrateful to Jean-Paul (J.P.) Sanday, Matt Murphy and the team at Menlo Ventures for leading, and to Lightspeed, Felicis, First Round Capital, Chemistry, Quiet Capital, and Joe Montana for backing us again.\n\nTo the Assort team and my co-founder Jeffery L.: none of this happens without your relentless focus and care. Fired up to build Healthcare that Remembers alongside you. Still Day One."
+   },
+   "comments": [
+    {
+     "id": "7475595531378163712",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7475565259739668481?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7475565259739668481%2C7475595531378163712%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287475595531378163712%2Curn%3Ali%3AugcPost%3A7475565259739668481%29",
+     "postId": "7475565260398088193",
+     "date": "2026-06-24T17:07:44.530Z",
+     "text": "Seed to C, Peter has seen it all! ",
+     "likes": 0,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7463627421993316352",
+   "url": "https://www.linkedin.com/posts/peter-csiba_i-dont-have-to-work-for-anthropic-to-do-activity-7463627421993316352-ZdXK",
+   "date": "2026-05-22T16:30:44.895Z",
+   "text": "I don't have to work for @anthropic to do my part to reach AGI. \n\nMy bathroom habits do: \n\nReaching AGI takes two key trends to intersect:\n1. AI models improving get all the spotlight, big bucks and glory\n2. GI - general intelligence - is secretly getting lower\n\nWe all accelerate AGI in dim lights of bathroom stalls, one scroll at a time.\n\nHappy doom-scrolling Friday!",
+   "likes": 10,
+   "commentsCount": 4,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7463627780270751745",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463627421993316352?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7463627421993316352%2C7463627780270751745%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287463627780270751745%2Curn%3Ali%3Aactivity%3A7463627421993316352%29",
+     "postId": "7463627421993316352",
+     "date": "2026-05-22T16:32:10.316Z",
+     "text": "Sometimes referred to as Reverse Flynn Effect - which is questioned by academia and debated: https://en.wikipedia.org/wiki/Flynn_effect ",
+     "likes": 0,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    },
+    {
+     "id": "7463636322256113664",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463627421993316352?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7463627421993316352%2C7463636322256113664%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287463636322256113664%2Curn%3Ali%3Aactivity%3A7463627421993316352%29",
+     "postId": "7463627421993316352",
+     "date": "2026-05-22T17:06:06.883Z",
+     "text": "Peter Csiba \n\nStop the doom scroll and you achieve two things: one, negating general intelligence downturn potential in your own neurology, and two, you give AI models less “free” data to learn from your primal doom scroll habits. \n\nFree yourself from the prison.  Use the bathroom for its primary function and if that is too boring, do what we did back in the day - bring a book, a real paper book 👌",
+     "likes": 1,
+     "actor": {
+      "name": "Shaun McTaggart",
+      "url": "https://www.linkedin.com/in/shaun-mctaggart",
+      "position": "Product Management at Apple"
+     }
+    },
+    {
+     "id": "7463669688657625089",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463627421993316352?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7463627421993316352%2C7463669688657625089%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287463669688657625089%2Curn%3Ali%3Aactivity%3A7463627421993316352%29",
+     "postId": "7463627421993316352",
+     "date": "2026-05-22T19:18:42.054Z",
+     "text": "wasn't it in the news lately that the average intelligence measured by IQ scores didn't go up at the recent testing first time ever? But who needs to be intelligent if we have machines for that ",
+     "likes": 0,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    },
+    {
+     "id": "7463671166793134081",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7463627421993316352?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7463627421993316352%2C7463671166793134081%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287463671166793134081%2Curn%3Ali%3Aactivity%3A7463627421993316352%29",
+     "postId": "7463627421993316352",
+     "date": "2026-05-22T19:24:34.468Z",
+     "text": "if you arent talking to chatgpt in voice mode while you are commuting to work you will surely become obsolete! ",
+     "likes": 2,
+     "actor": {
+      "name": "Eilam Levitov",
+      "url": "https://www.linkedin.com/in/eilaml",
+      "position": "CTO @ Stream | Building the future of claims adjudication"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7453861147650310144",
+   "url": "https://www.linkedin.com/posts/peter-csiba_what-advice-would-you-give-a-team-in-exponential-activity-7453861147650310144-yuPL",
+   "date": "2026-04-25T17:43:03.643Z",
+   "text": "What advice would you give a team in exponential headcount growth? \n\nI’ve experienced 60 grow to 4,000 within 4 years, and as Assort just grew 20-to-120 within a year, it naturally triggers pattern search in my brain. \n\nMy 3 thoughts below\n\n𝟭. 𝗪𝗶𝗻𝗻𝗲𝗿𝘀 𝗷𝗼𝗶𝗻 𝘄𝗶𝗻𝗻𝗲𝗿𝘀.\nWe have tremendous talent, and the bar is only getting higher; you will feel privileged and humbled to work with such a team.\n\n𝟮. 𝗘𝘃𝗲𝗿𝘆 𝟱 𝗺𝗼𝗻𝘁𝗵𝘀, 𝗶𝘁’𝘀 𝗮𝗻 𝗲𝗻𝘁𝗶𝗿𝗲𝗹𝘆 𝗻𝗲𝘄 𝗰𝗼𝗺𝗽𝗮𝗻𝘆.\nThis is my favorite way to frame how to handles stress from the unnatural tension between:\n • human brains being hard-wired for linear thinking  \n • VS realities of exponential growth \n\nBonus: if someone on the team feels like looking around, you can tell them to wait just a few months and they will be at a new company. Same, but different.  \n\n𝟯. 𝗔𝗰𝗰𝗲𝗹𝗲𝗿𝗮𝘁𝗲𝗱 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 = 𝗔𝗰𝗰𝗲𝗹𝗲𝗿𝗮𝘁𝗲𝗱 𝗮𝗴𝗶𝗻𝗴.\n\"Oh, I been here 7 months but it feels like a year\"! - a daily quote from the office. \n\nAssuming “there is no learning w/o friction” - to quote our schools headmaster - it yields the following implications:\n • accelerated 𝗴𝗿𝗼𝘄𝘁𝗵 => \n • accelerated 𝗹𝗲𝗮𝗿𝗻𝗶𝗻𝗴 => \n • accelerated 𝗮𝗴𝗶𝗻𝗴 (as my white hair suggests)\n • accelerated 𝗿𝗲𝘁𝗶𝗿𝗲𝗺𝗲𝗻𝘁 (the least the hopes of) \n\n𝗖𝗼𝗻𝗰𝗹𝘂𝘀𝗶𝗼𝗻\nAnyone who goes through such a ride, gains skills, network and the position to pursue their passions - as I see it in many of my Robinhood peers.\n\nBut for many of us, our true passion is the journey itself, so we just keep lining up to get back to the thrill of it. Buckle up haha!",
+   "likes": 64,
+   "commentsCount": 4,
+   "shares": 0,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQHIhxsZzSte6Q/feedshare-image-high-res/B56Z3FvNwFH4AU-/0/1777138982642?e=1799884800&v=beta&t=ETCU3Mnmh1fob1bV-7m-5AREw8RM4Y1P013x_Bt_l4c"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7453863899923156992",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7453861147650310144?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7453861147650310144%2C7453863899923156992%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287453863899923156992%2Curn%3Ali%3Aactivity%3A7453861147650310144%29",
+     "postId": "7453861147650310144",
+     "date": "2026-04-25T17:53:59.836Z",
+     "text": "Went onto research to complement my thoughts; one large part of the journey is the evolution of culture\n\n\n\"You don't build a business, you build people, then people build the business.\" -- Zig Ziglar (Author and Speaker)\n\n\n\"You do not want to preserve culture; you want to collectively steer the right evolution of the culture.\" -- Patrick Collison (CEO of Stripe)\n\n\n\"Great teams are less like 'awesome machines' than awesome organisms... the larger an organism gets, the harder it is for it to think and act as one.\" -- General Stanley McChrystal (Author of Team of Teams)",
+     "likes": 0,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    },
+    {
+     "id": "7453864209936961536",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7453861147650310144?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7453861147650310144%2C7453864209936961536%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287453864209936961536%2Curn%3Ali%3Aactivity%3A7453861147650310144%29",
+     "postId": "7453861147650310144",
+     "date": "2026-04-25T17:55:13.750Z",
+     "text": "#3 - can that be presented more as accelerated “wisdom” or “know how” or “life experience”?\n\nAccelerated aging implies you are speeding up your arrival to the “end destination” that typically is 6 feet under 😅",
+     "likes": 1,
+     "actor": {
+      "name": "Shaun McTaggart",
+      "url": "https://www.linkedin.com/in/shaun-mctaggart",
+      "position": "Product Management at Apple"
+     }
+    },
+    {
+     "id": "7454297470181957632",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7453861147650310144?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7453861147650310144%2C7454297470181957632%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287454297470181957632%2Curn%3Ali%3Aactivity%3A7453861147650310144%29",
+     "postId": "7453861147650310144",
+     "date": "2026-04-26T22:36:51.042Z",
+     "text": "wise words Peter :) BUCKLE UP",
+     "likes": 1,
+     "actor": {
+      "name": "Ray Mathew",
+      "url": "https://www.linkedin.com/in/ray-mathew",
+      "position": "VP of Provider Group Solutions"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7450311289928646658",
+   "url": "https://www.linkedin.com/posts/peter-csiba_founding-data-scientist-activity-7450311289928646658-1hB9",
+   "date": "2026-04-15T22:37:11.609Z",
+   "text": "Data Engineer excited to build greenfield state-of-art Data infra? \nYou like to figure out stuff on your own?\nI am hiring for our first Data hire!  \n\nThe primary requirement is that you can into my face that \"Peter, it's time to think about ETL beyond running SQL in Excel (yes you can) and cronjobs hitting your backend to postprocess your data\" \n\nMore in comments; \nhttps://lnkd.in/gRqy4XsJ\n\nor DM for specific questions",
+   "likes": 31,
+   "commentsCount": 2,
+   "shares": 4,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7450311844143218688",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450311289928646658?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7450311289928646658%2C7450311844143218688%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287450311844143218688%2Curn%3Ali%3Aactivity%3A7450311289928646658%29",
+     "postId": "7450311289928646658",
+     "date": "2026-04-15T22:39:23.745Z",
+     "text": "To get a sense: \n* 5+ years in analytics engineering, data science, or analytics-heavy roles\n* Strong SQL and Python — you write production-quality code\n* ETL experience — you've built and maintained data pipelines\n* Track record of shipping data products: dashboards, alerting, reporting systems\n* Comfortable with ambiguity and moving fast at a startup\n* Strong x-functional collaboration and decision making\n* Experience deploying internal AI Agents to uplevel the broader team\n* Bias toward pragmatic solutions\n* [Nice to have] Healthcare / EHR experience, HIPAA familiarity",
+     "likes": 1,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7437512248996036608",
+   "url": "https://www.linkedin.com/posts/peter-csiba_which-engineer-should-i-promote-both-had-activity-7437512248996036608-MTbM",
+   "date": "2026-03-11T14:58:22.456Z",
+   "text": "Which engineer should I promote? Both had solved the same business need, each one differently: \n#1 Spends 1,000,000,000 tokens/ $2000 producing a system which mirrors an entire vendor, works ~90% time and requires ongoing maintenance. \n\n#2 Spends $12 on company credit card for coffee & croissant to produce an one-liner PR, moves onto the next problem before lunch\n\nThe sad reality of splash-driven promotions would get #1 one promoted, while my engineering heart cries. \n\nThe reasons are clear - let’s read the performance reviews - #1: \n • “Consistently acts as the owner, and go-to person of a company critical system. Clearly next level.” \n • “Showed initiative investing $2,000 into a $100,000 gain, instant profits from AI”\n\n+ Top leadership notices, gets high that their company is AI native and makes a LinkedIN post with 723 likes. They feel awesome. \n\nLet’s check out #2’s perf: \n • “We see them come in late w/ a company paid for coffee”, \n • “sits all day long reading code, logs, docs and talking to people”\n\nand for what? One line change!?\n\nWe are paying them for that? Anyone can do that!\n\nSo, what can we do about it? \n\n- - \n𝘚𝘪𝘮𝘱𝘭𝘪𝘤𝘪𝘵𝘺 𝘪𝘴 𝘢 𝘨𝘳𝘦𝘢𝘵 𝘷𝘪𝘳𝘵𝘶𝘦, 𝘣𝘶𝘵 𝘪𝘵 𝘳𝘦𝘲𝘶𝘪𝘳𝘦𝘴 𝘩𝘢𝘳𝘥 𝘸𝘰𝘳𝘬 𝘵𝘰 𝘢𝘤𝘩𝘪𝘦𝘷𝘦 𝘢𝘯𝘥 𝘦𝘥𝘶𝘤𝘢𝘵𝘪𝘰𝘯 𝘵𝘰 𝘢𝘱𝘱𝘳𝘦𝘤𝘪𝘢𝘵𝘦. 𝘈𝘯𝘥 𝘵𝘰 𝘮𝘢𝘬𝘦 𝘮𝘢𝘵𝘵𝘦𝘳𝘴 𝘸𝘰𝘳𝘴𝘦, 𝘤𝘰𝘮𝘱𝘭𝘦𝘹𝘪𝘵𝘺 𝘴𝘦𝘭𝘭𝘴 𝘣𝘦𝘵𝘵𝘦𝘳. – 𝘌𝘥𝘴𝘨𝘦𝘳 𝘋𝘪𝘫𝘬𝘴𝘵𝘳𝘢",
+   "likes": 69,
+   "commentsCount": 28,
+   "shares": 1,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7437526383574249472",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437526383574249472%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437526383574249472%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-11T15:54:32.402Z",
+     "text": "Both",
+     "likes": 4,
+     "actor": {
+      "name": "Samuel B.",
+      "url": "https://www.linkedin.com/in/sam-pls",
+      "position": "Forward Deployed Engineer at Google | Previously Founding Engineer at Assort Health"
+     }
+    },
+    {
+     "id": "7437526883128455169",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437526883128455169%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437526883128455169%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-11T15:56:31.505Z",
+     "text": "Promote me please",
+     "likes": 1,
+     "actor": {
+      "name": "Samuel B.",
+      "url": "https://www.linkedin.com/in/sam-pls",
+      "position": "Forward Deployed Engineer at Google | Previously Founding Engineer at Assort Health"
+     }
+    },
+    {
+     "id": "7437534563352010752",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437534563352010752%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437534563352010752%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-11T16:27:02.614Z",
+     "text": "Wait I am confused, which one do you actually like better?",
+     "likes": 2,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    },
+    {
+     "id": "7437549483669782528",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437549483669782528%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437549483669782528%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-11T17:26:19.895Z",
+     "text": "IMHO promotion requires a sustained (e.g. 1-2 years or more) performance at the next level. So I'd look at whether there's a repeated pattern of success beyond a few data points.",
+     "likes": 2,
+     "actor": {
+      "name": "Sandor Nyako",
+      "url": "https://www.linkedin.com/in/sandor-nyako-04174a",
+      "position": "Director of Software Engineering | Builder | Operator | Problem solver"
+     }
+    },
+    {
+     "id": "7437601855448301568",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437601855448301568%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437601855448301568%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-11T20:54:26.300Z",
+     "text": "Why do you want to promote them? To fill a more senior role with more responsibilities? To motivate them? To prevent them from taking a better offer elsewhere? What's the objective?",
+     "likes": 1,
+     "actor": {
+      "name": "Janos Sallai",
+      "url": "https://www.linkedin.com/in/jsallai",
+      "position": "VP of Engineering | Turning Deep-Tech Research into Products | RF, AI & Distributed Systems"
+     }
+    },
+    {
+     "id": "7437663409514631168",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437663409514631168%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437663409514631168%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-12T00:59:01.932Z",
+     "text": "Comparing the ROIs here with same returns and different investment (12$ & few hrs vs thousands and future maintenance) - demote manager who promoted #1 since he can’t do simple math",
+     "likes": 3,
+     "actor": {
+      "name": "Sergey Goruk",
+      "url": "https://www.linkedin.com/in/sergeygoruk",
+      "position": "Software Engineer"
+     }
+    },
+    {
+     "id": "7437854510129106945",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437854510129106945%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437854510129106945%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-12T13:38:23.870Z",
+     "text": "This is a false dichotomy.  The excellent engineer who loves simplicity is already using AI to find those simplifications, just at a much faster pace.",
+     "likes": 1,
+     "actor": {
+      "name": "Ian Howard",
+      "url": "https://www.linkedin.com/in/ian-howard-london",
+      "position": "Technology Leader"
+     }
+    },
+    {
+     "id": "7437881465683476481",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7437881465683476481%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287437881465683476481%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-12T15:25:30.574Z",
+     "text": "I've been engineer #2 more times than I can count. Once spent weeks reading VC++ threading code I barely understood to find a session bleed bug in a banking system. The fix was synchronizing one shared object. One change. If you watched me work, it looked like I was doing nothing for weeks and then typed four lines. The diagnosis was the work. The fix was just the receipt.",
+     "likes": 8,
+     "actor": {
+      "name": "Ranjan Soni",
+      "url": "https://www.linkedin.com/in/ranjansoni",
+      "position": "Coding since 1996"
+     }
+    },
+    {
+     "id": "7438027954313568257",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438027954313568257%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438027954313568257%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-13T01:07:36.186Z",
+     "text": "There is missing information for #2 about his value of that code for solving a problem. In this scenario it can be the same issue which was introduced by #1. \n\nIn my opinion, you need to find value for Apple to Apple comparison before promotion.",
+     "likes": 0,
+     "actor": {
+      "name": "Ajay Nb P.",
+      "url": "https://www.linkedin.com/in/ajaynbparsana",
+      "position": "Sustainable AI & IT, Forward Deployment, Team Leadership"
+     }
+    },
+    {
+     "id": "7438034038872854528",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438034038872854528%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438034038872854528%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-13T01:31:46.858Z",
+     "text": "A month later option 1 deletes your enterprise server database and then leaks all your passwords on twitter.",
+     "likes": 3,
+     "actor": {
+      "name": "Jonathan Edmondson",
+      "url": "https://www.linkedin.com/in/jonathanedmondson1",
+      "position": "CEO | Humanist | Building On-Prem AI for Real-Time Video Intelligence | Enterprise Security, Custom Detection & Operational Awareness"
+     }
+    },
+    {
+     "id": "7438056480160845824",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438056480160845824%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438056480160845824%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-13T03:00:57.278Z",
+     "text": "Reimbursement increases should be separated from role promotion, otherwise you're going to run into the Peter Principle.\n\nThe people who should actually be at the top of any complex organization are those that understand that there is always a gap between problem definition, solution quality, & existing metrics.\n\nI'm pretty sure that the Peter Principle means that most people understand this fact, but only for their specific field of knowledge, but don't think to apply it to more abstract systems.\n\nExample: A software engineer likely realizes that there is a gap between perfect quality & existing tests when it comes to software, yet may not realize that there is also a gap between perfect performance & existing metrics when it comes to software engineers.",
+     "likes": 1,
+     "actor": {
+      "name": "Judah Meek",
+      "url": "https://www.linkedin.com/in/judahmeek",
+      "position": "Fullstack engineer with 9 years of experience for multiple high-growth startups"
+     }
+    },
+    {
+     "id": "7438060243114405888",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438060243114405888%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438060243114405888%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-13T03:15:54.436Z",
+     "text": "Let’s send all the fluffy AI coders to the startups, and put the one-liners in enterprise SAAS",
+     "likes": 1,
+     "actor": {
+      "name": "Cynthia J.",
+      "url": "https://www.linkedin.com/in/cynthia-j-b7786b1b2",
+      "position": "Fractional Troll, Full time Engineer"
+     }
+    },
+    {
+     "id": "7438317048411213824",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438317048411213824%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438317048411213824%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-13T20:16:21.589Z",
+     "text": "#1 sounds like a junior engineer who doesn’t know the codebase well enough to see the simple solution that #2 sees. #2 has likely been around longer and knows the codebase inside and out. While their optics could be better, #2 is the one you want managing things on a technical level, so they should be the one you promote.\n\n#1 needs more time to prove that they can use AI as a tool and not a crutch.",
+     "likes": 2,
+     "actor": {
+      "name": "Matthew Girard",
+      "url": "https://www.linkedin.com/in/matthew-girard",
+      "position": "Team Lead & Principal Engineer at Tufts University"
+     }
+    },
+    {
+     "id": "7438326368205115392",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438326368205115392%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438326368205115392%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-13T20:53:23.609Z",
+     "text": "Promotion is 95% direct manager’s opinion and impression (both in good way and in bad way) and how the achievements represented to leadership.\n\nIf the promo packet written the way you presented it then yes - the outcome is not really what you intended\n\nBut presentation could be different: #1 spent $2K, forked a ton of code no one understands, committed company to a long term technical debt while addressing the issue and is there for the buzzwords then the optics of it is different \n\n",
+     "likes": 0,
+     "actor": {
+      "name": "Pavel P.",
+      "url": "https://www.linkedin.com/in/pavelpunsky",
+      "position": "Doing RTC things"
+     }
+    },
+    {
+     "id": "7438377496708009984",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438377496708009984%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438377496708009984%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-14T00:16:33.587Z",
+     "text": "I'm curious about that one liner. Was it something that fixed the problem with the vendor's code? Was it pushed upstream? ",
+     "likes": 0,
+     "actor": {
+      "name": "Joseph P.",
+      "url": "https://www.linkedin.com/in/jpresley23",
+      "position": "Forward Deployed Engineer at Ciroos"
+     }
+    },
+    {
+     "id": "7438746620545896449",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437512248996036608?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7437512248996036608%2C7438746620545896449%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287438746620545896449%2Curn%3Ali%3Aactivity%3A7437512248996036608%29",
+     "postId": "7437512248996036608",
+     "date": "2026-03-15T00:43:19.568Z",
+     "text": "Are they both chasing the promotion? What are the points that indicate each would do better in a new position?",
+     "likes": 0,
+     "actor": {
+      "name": "Richard Wheeler",
+      "url": "https://www.linkedin.com/in/richard-wheeler-4380aa4a",
+      "position": "Independent Business Solutions Broker & B2B Field Partner | Helping Local Dealers & Service Shops Grow with Capital, Equipment & Practical Tools"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7429921403568803840",
+   "url": "https://www.linkedin.com/posts/peter-csiba_i-will-only-read-it-if-you-have-read-it-activity-7429921403568803840-nmdO",
+   "date": "2026-02-18T16:15:03.875Z",
+   "text": "“I will only read it, if you have read it” - my #1 rule for code reviews in what I call the “Write-Only Code Era” aka the old way of Code Review has to go.\n\n\"I need to review a 6,000 line change request\" - my coworker complained to me yesterday.\n\nThe frustration is fair and clear, why should she do all the verification effort, a high-context grueling task for what could have been just a prompt with a coffee break. \n\nWhy the tension? \n\nIn 2019 this is how a Software Engineer spent their day [1]:\n • 25% alignment & scoping\n • 𝟭𝟱% 𝗰𝗼𝗱𝗶𝗻𝗴\n • 5% reviewing code\n • 10% verifying output\n • 15% debugging \n • 25% misc\n\nNow, with AI, we can pour 10x output into the “coding” bucket. Obviously we just get our coding job done in 1/10 of time:\n • 30% alignment and scoping [+5%]\n • 𝟭% 𝗰𝗼𝗱𝗶𝗻𝗴 [-𝟭𝟰%] \n • 5% reviewing code\n • 14% verifying output [%4]\n • 20% debugging [%5] - more code, more bugs\n • 25% misc\n\n1% coding - YEAH SURE PETER. \n\nNOPE\n\nTLDR we just drop % lines of codes reviewed to near zero as we love building, and business needs us to build.\n\nHow to best spent the 5% on Code Reviews now that clearly no human can keep up reading? \n\nProposal: \n\nForget “Code Reviews” - 𝗶𝗻𝘁𝗿𝗼𝗱𝘂𝗰e “𝗣𝗿𝗼𝗺𝗽𝘁 𝗥𝗲𝘃𝗶𝗲𝘄𝘀” - in which humans review the original human written prompt and leave the code to be reviewed by agents and feedback loops of tests and monitoring.\n\nThoughts? Your experience?",
+   "likes": 24,
+   "commentsCount": 26,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7429926506946039808",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7429926506946039808%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287429926506946039808%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T16:35:20.616Z",
+     "text": "I think this applies broader to any AI generated documentation. \n\nIf there’s decent evidence that given AI does decent job in turning prompt—> desired output, I care first about the prompt (the intent) and the output only after, when reviewing the overall work.",
+     "likes": 2,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    },
+    {
+     "id": "7429929016893050880",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7429929016893050880%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287429929016893050880%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T16:45:19.034Z",
+     "text": "yup i think a lot of folks are checking in their specs / plan docs as part of PRs - those specs are effectively the prompts and much more human readable - somebody mentioned that they were using openspec for this",
+     "likes": 3,
+     "actor": {
+      "name": "Abhishek Ray",
+      "url": "https://www.linkedin.com/in/abhishekray00",
+      "position": "Founder @ Macbox (YC S24) | Give your agent a Mac | Ex-Robinhood, Quora"
+     }
+    },
+    {
+     "id": "7429952171049123856",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7429952171049123856%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287429952171049123856%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T18:17:19.415Z",
+     "text": "Any merge request that is not understood by the submitter should not be reviewed by anyone. If quality is too low then return to sender. It is still the task of the (junior) engineer to do a good enough job",
+     "likes": 2,
+     "actor": {
+      "name": "Pepijn Kramer",
+      "url": "https://www.linkedin.com/in/pepijn-kramer-7451222",
+      "position": "Software architect"
+     }
+    },
+    {
+     "id": "7429956461805408257",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7429956461805408257%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287429956461805408257%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T18:34:22.411Z",
+     "text": "I like the “Prompt Reviews” framing.\n\nI’d still want some additional human review, but maybe at the architecture/risk level instead of line-by-line?\n\nI’m also curious to what degree different models should play different roles in the same team. For instance, I’ve heard Codex is often better at reviewing code than generating code. Others would be better at generating the code. That suggests we may need model specialization in the review loop. Kind of like how traditionally we would say developers cannot pass their own code through QA or approve their own pull requests.",
+     "likes": 1,
+     "actor": {
+      "name": "Arin Sime",
+      "url": "https://www.linkedin.com/in/arinsime",
+      "position": "CEO/Founder at AgilityFeat and WebRTC.ventures | Host of the Scaling Tech Podcast | Host of WebRTC Live"
+     }
+    },
+    {
+     "id": "7429964652714835968",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7429964652714835968%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287429964652714835968%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T19:06:55.276Z",
+     "text": "YES! And then abstract away and treat some of those prompts like code. Iterate on them. Version control them. Build in that feedback loop. Similar to skills for Claude code ",
+     "likes": 1,
+     "actor": {
+      "name": "Meyhaa Buvanesh",
+      "url": "https://www.linkedin.com/in/meyhaabuvanesh",
+      "position": "Building Emotional Intelligence | ex-Hippocratic AI & Assort"
+     }
+    },
+    {
+     "id": "7429971225935884288",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7429971225935884288%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287429971225935884288%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T19:33:02.453Z",
+     "text": "Thats 6,000 lines of code that no human has ever took the time to understand. 6,000 lines where something can go wrong.\n\n We are entering an era of code without clear ownership. That should be unsettling. If you ship it, you should own it.\n\nPrompt reviews arent predictable nor precise. The same prompt will create 10 different solutions if its ran 10 different times. Every code change would inevitably be a gamble without proper review.",
+     "likes": 1,
+     "actor": {
+      "name": "David Russ",
+      "url": "https://www.linkedin.com/in/david-russ-137400a9",
+      "position": "DevOps Engineer | AWS • Kubernetes (EKS) • Go • Python • Node.js • React • MCP Tooling"
+     }
+    },
+    {
+     "id": "7430008678457679872",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7430008678457679872%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287430008678457679872%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-18T22:01:51.830Z",
+     "text": "Prompt review is a great way to put it Peter! I put together a tool to serve as a rubber duck with me so I can prompt solutions and not have it just output code but give me options and review pros and cons and whether it fits in with my stack. From there, it forces me to refine my task with my intent to create a plan that lives to my expectation, not just fall flat based on the input. I’d love your feedback if you’d like to try :)",
+     "likes": 1,
+     "actor": {
+      "name": "Luv Jain",
+      "url": "https://www.linkedin.com/in/jainluv",
+      "position": "founder @ Code Poet - builder, dreamer, poet"
+     }
+    },
+    {
+     "id": "7430060411460284417",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7430060411460284417%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287430060411460284417%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-19T01:27:25.940Z",
+     "text": "If someone says, “I generated 6k lines of code. It was super easy,” my response is, “Yeah and it’s also super easy to generate 1000s of lines of tests to prove your code works.”\n\nAI-generate tests are imperfect but still a big improvement over YOLO",
+     "likes": 2,
+     "actor": {
+      "name": "Michael Herrera",
+      "url": "https://www.linkedin.com/in/michaelmherrera",
+      "position": "Software Engineering @ Assort Health | AI Agents for the Patient Journey"
+     }
+    },
+    {
+     "id": "7430323427657285632",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7430323427657285632%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287430323427657285632%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-19T18:52:33.887Z",
+     "text": "Code reviews weren't too useful in the pre AI era anyway. Just ask Claude to review it.",
+     "likes": 1,
+     "actor": {
+      "name": "Sergey S.",
+      "url": "https://www.linkedin.com/in/10010001",
+      "position": "Software Engineer"
+     }
+    },
+    {
+     "id": "7430805032079491072",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7430805032079491072%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287430805032079491072%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-02-21T02:46:17.329Z",
+     "text": "100%. FWIW, this is why built Delegate in a way that agents review each other's code first. And I can see all the communication between them (messages, task comments etc). Makes it much easier for me to just approve the final code without deep inspection. Though I also agree that we as an industry need maybe a higher level language to encode program specs/invriants and then have humans spend time reviewing/reading/writing that (still with AI assistance) while the non-spec code becomes what \"generated\" code is today.\n\nhttps://github.com/nikhilgarg28/delegate\n\nPS: If interested, you can try it out with a single command `pip install -U delegate-ai && delegate start`",
+     "likes": 0,
+     "actor": {
+      "name": "Nikhil Garg",
+      "url": "https://www.linkedin.com/in/nikhilgarg28",
+      "position": "Eng Director at Meta, ex-startup founder"
+     }
+    },
+    {
+     "id": "7434131904099999744",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7429921403568803840?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7429921403568803840%2C7434131904099999744%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287434131904099999744%2Curn%3Ali%3Aactivity%3A7429921403568803840%29",
+     "postId": "7429921403568803840",
+     "date": "2026-03-02T07:06:05.430Z",
+     "text": "I spend most of my time now generating and refining PRDs/TRDs before sending off my agents to work on them. I ensure they comply with existing codebase rules like security or best practices. These markdown files then get committed and included in the PRs, which makes it easy for the reviewer to get an idea of what the changes are about. Also it gives the agents more context in the future when they need to quickly understand why something was built the way it was built. Reviewing these docs seems like the equivalent of your “prompt review”. If the product and technical requirements cover all the necessary context and are aligned with business needs, that should be all you need right?",
+     "likes": 0,
+     "actor": {
+      "name": "Gregory Fong",
+      "url": "https://www.linkedin.com/in/devgregoryfong",
+      "position": "Staff Software Engineer at Immortals"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7388571447927009280",
+   "url": "https://www.linkedin.com/posts/peter-csiba_healthtech-2025-where-fax-machines-meet-activity-7388571447927009280-PUZ_",
+   "date": "2025-10-27T13:45:06.205Z",
+   "text": "HealthTech 2025: Where Fax Machines Meet Voice AI Agents - this Wednesday we'll be doing unplugged meetup in our office + we'll demoing some of unreleased features going to production very soon. \n\nPing me if you are interested in this space or just wanna come for an evening with some food & drinks on me.  \n\n--> 📍 655 Montgomery St. || 🕕 Oct 29 | 6–8 PM",
+   "likes": 17,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "7378818297284190208",
+   "url": "https://www.linkedin.com/posts/peter-csiba_when-i-joined-a-little-known-10-person-healthtech-activity-7378818297284190208-kLNT",
+   "date": "2025-09-30T15:49:33.887Z",
+   "text": "When I joined a little known 10 person healthtech seed stage startup on Dec 2024, I got a lot of odd questions.\n\nThe chart on my monitor depicts the number of patient interactions, and a good eye recognizes the hockey stick pattern. As it turns out, VCs also really like hockey sticks - and that's why they decided to invest $76M in a Series B led by Lightspeed, bringing Assort Health’s total funding to $102M—as featured in Fortune.\n\nIf you have 3 out 4 of:\n* you care about accessible healthcare,\n* you are a focused individual, \n* you like to chart uncharted territories of that chart, \n* you just want to sit at the desk next to me, \n\nDM me or apply for our rocket ship at https://lnkd.in/ghfGniHa! \n-- And yes, our headcount targets follow the same pattern!\n\nP.S. I just earned the “Messiest Desk 🏆” award. What do you think is lurking behind me that made it award-worthy?",
+   "likes": 176,
+   "commentsCount": 48,
+   "shares": 2,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQHM4WmxgQnEfA/feedshare-image-high-res/B56ZmbUHxwJwAo-/0/1759247372957?e=1799884800&v=beta&t=jZ9JhnnQ1Q70F0lHiGSEynopcP4IDvhpDrxuO0BwadM"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7378818353391595520",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378818353391595520%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378818353391595520%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T15:49:47.265Z",
+     "text": "Full spiel in our founders announcement post:\nhttps://www.linkedin.com/feed/update/urn:li:activity:7378794549642633216/",
+     "likes": 3,
+     "actor": {
+      "name": "Peter Csiba",
+      "url": "https://www.linkedin.com/in/peter-csiba",
+      "position": "Engineer platforms - been cooking for companies from Seed to IPO 👨‍🍳🚀"
+     }
+    },
+    {
+     "id": "7378821369674784768",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378821369674784768%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378821369674784768%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:01:46.402Z",
+     "text": "Peter Csiba congratulates 🎉😂! The water jug? Is that tea?",
+     "likes": 1,
+     "actor": {
+      "name": "Jayvelle Castaneda",
+      "url": "https://www.linkedin.com/in/jayvelle-castaneda-34311a5",
+      "position": "Senior Technical Recruiter."
+     }
+    },
+    {
+     "id": "7378823884961341441",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378823884961341441%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378823884961341441%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:11:46.094Z",
+     "text": "📈 📈 ",
+     "likes": 2,
+     "actor": {
+      "name": "Abdul El-Saied",
+      "url": "https://www.linkedin.com/in/abdulelsaied",
+      "position": "Software Engineer @ Assort Health | EECS @ UC Berkeley"
+     }
+    },
+    {
+     "id": "7378825795168894976",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378825795168894976%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378825795168894976%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:19:21.522Z",
+     "text": "Peter ily",
+     "likes": 3,
+     "actor": {
+      "name": "Samuel B.",
+      "url": "https://www.linkedin.com/in/sam-pls",
+      "position": "Forward Deployed Engineer at Google | Previously Founding Engineer at Assort Health"
+     }
+    },
+    {
+     "id": "7378825918691074049",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378825918691074049%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378825918691074049%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:19:50.973Z",
+     "text": "True story: peter has 3-10 cups on his desk at any time",
+     "likes": 5,
+     "actor": {
+      "name": "Samuel B.",
+      "url": "https://www.linkedin.com/in/sam-pls",
+      "position": "Forward Deployed Engineer at Google | Previously Founding Engineer at Assort Health"
+     }
+    },
+    {
+     "id": "7378827984738111488",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378827984738111488%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378827984738111488%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:28:03.556Z",
+     "text": "Beverage KING! Go Assort!",
+     "likes": 1,
+     "actor": {
+      "name": "Alyssa Jerome",
+      "url": "https://www.linkedin.com/in/alyssa-jerome",
+      "position": "Agent Product Management Consultant"
+     }
+    },
+    {
+     "id": "7378832215104974848",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378832215104974848%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378832215104974848%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:44:52.154Z",
+     "text": "Congrats to you and the team!",
+     "likes": 1,
+     "actor": {
+      "name": "Adam Behun",
+      "url": "https://www.linkedin.com/in/adam-behun",
+      "position": "Solutions Engineer | Implementations for healthcare providers: payer data, claims, and AI agents"
+     }
+    },
+    {
+     "id": "7378832988005957632",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378832988005957632%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378832988005957632%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T16:47:56.429Z",
+     "text": "I’m curious about which lever bent the curve.\n\nP.S. my vote is the three beverage arbitrage model.",
+     "likes": 1,
+     "actor": {
+      "name": "Niko Doukas",
+      "url": "https://www.linkedin.com/in/niko-doukas-2056b3bb",
+      "position": "Building."
+     }
+    },
+    {
+     "id": "7378837094099505155",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378837094099505155%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378837094099505155%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T17:04:15.398Z",
+     "text": "You're the man, Peter! Huge congrats!",
+     "likes": 2,
+     "actor": {
+      "name": "Joe Werner",
+      "url": "https://www.linkedin.com/in/joewerneriii",
+      "position": "Senior Credit Officer at HSBC"
+     }
+    },
+    {
+     "id": "7378840629067382787",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378840629067382787%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378840629067382787%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T17:18:18.200Z",
+     "text": "I would like to sit at the desk next to you",
+     "likes": 3,
+     "actor": {
+      "name": "Kristin Choe",
+      "url": "https://www.linkedin.com/in/kristinchoe",
+      "position": "Agent PM Lead at Assort Health | HBS | Formerly Uber"
+     }
+    },
+    {
+     "id": "7378857106902466560",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378857106902466560%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378857106902466560%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T18:23:46.822Z",
+     "text": "Incredbile! Who doesn’t love some 🏒",
+     "likes": 1,
+     "actor": {
+      "name": "Eilam Levitov",
+      "url": "https://www.linkedin.com/in/eilaml",
+      "position": "CTO @ Stream | Building the future of claims adjudication"
+     }
+    },
+    {
+     "id": "7378861824982609920",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378861824982609920%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378861824982609920%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T18:42:31.700Z",
+     "text": "🔥🔥🔥",
+     "likes": 1,
+     "actor": {
+      "name": "Juraj Masar",
+      "url": "https://www.linkedin.com/in/jurajmasar",
+      "position": "Co-Founder & CEO at Better Stack"
+     }
+    },
+    {
+     "id": "7378863283132551168",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378863283132551168%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378863283132551168%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T18:48:19.349Z",
+     "text": "congrats on the hockey stick + messiest desk award 😆 ",
+     "likes": 1,
+     "actor": {
+      "name": "Adam Cesana",
+      "url": "https://www.linkedin.com/in/adam-cesana",
+      "position": "Account Executive"
+     }
+    },
+    {
+     "id": "7378868465761193985",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378868465761193985%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378868465761193985%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T19:08:54.985Z",
+     "text": "HUGE",
+     "likes": 1,
+     "actor": {
+      "name": "Ryan McCaffrey",
+      "url": "https://www.linkedin.com/in/rybaby",
+      "position": "Co-founder @ loyd | prev. WMG, Hebbia, Robinhood"
+     }
+    },
+    {
+     "id": "7378879446960885761",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378879446960885761%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378879446960885761%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T19:52:33.107Z",
+     "text": "Congrats Peter, glad it worked out well!",
+     "likes": 1,
+     "actor": {
+      "name": "Fabian F.",
+      "url": "https://www.linkedin.com/in/fabianfrank87",
+      "position": "Builder"
+     }
+    },
+    {
+     "id": "7378889574728777728",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378889574728777728%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378889574728777728%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T20:32:47.755Z",
+     "text": "your posts are so funny",
+     "likes": 2,
+     "actor": {
+      "name": "Manning Edson",
+      "url": "https://www.linkedin.com/in/manningedson",
+      "position": "AI Solutions Director @ Assort Health - Specialty-specific voice AI to answer patient calls"
+     }
+    },
+    {
+     "id": "7378897325924024321",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378897325924024321%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378897325924024321%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T21:03:35.784Z",
+     "text": "good things happen to good people",
+     "likes": 1,
+     "actor": {
+      "name": "Martin Slosarik",
+      "url": "https://www.linkedin.com/in/slosarik",
+      "position": "Co-Founder at Picogrid | GTM"
+     }
+    },
+    {
+     "id": "7378911108327264256",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378911108327264256%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378911108327264256%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-09-30T21:58:21.765Z",
+     "text": "Let’s go peter 💪",
+     "likes": 1,
+     "actor": {
+      "name": "Nick Humphries",
+      "url": "https://www.linkedin.com/in/nicholashumphries",
+      "position": "Founder, Train Effective ⚽️ | Giving parents a clear plan for their child’s football development"
+     }
+    },
+    {
+     "id": "7378977768719405056",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378977768719405056%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378977768719405056%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-01T02:23:14.841Z",
+     "text": "Go Peter!!! Congratulations Assort",
+     "likes": 1,
+     "actor": {
+      "name": "Nikita Singareddy",
+      "url": "https://www.linkedin.com/in/nikita-m-s",
+      "position": "CEO and Cofounder, Fortuna Health - We’re Hiring! | Forbes 30 Under 30"
+     }
+    },
+    {
+     "id": "7378977920633167872",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378977920633167872%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378977920633167872%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-01T02:23:51.060Z",
+     "text": "Congrats Peter and team! Sitting next to you is a dream to many...",
+     "likes": 1,
+     "actor": {
+      "name": "Daniel Havir",
+      "url": "https://www.linkedin.com/in/danielhavir",
+      "position": "Founder & CEO at Alquist"
+     }
+    },
+    {
+     "id": "7378978797074919424",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7378978797074919424%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287378978797074919424%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-01T02:27:20.020Z",
+     "text": "Congrats, you rock! 🤘 ",
+     "likes": 1,
+     "actor": {
+      "name": "Jennifer Ma",
+      "url": "https://www.linkedin.com/in/jennifer-ma-4386415",
+      "position": "Tax at Dragoneer Investment Group"
+     }
+    },
+    {
+     "id": "7379090755593707520",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7379090755593707520%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287379090755593707520%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-01T09:52:13.011Z",
+     "text": "Haha you are a natural content creator :)",
+     "likes": 0,
+     "actor": {
+      "name": "Tuongvan Le",
+      "url": "https://www.linkedin.com/in/tuongvanle",
+      "position": "Fractional Marketing and RevOps | ex-Rutter, Slack, Bain"
+     }
+    },
+    {
+     "id": "7379150301997707264",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7379150301997707264%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287379150301997707264%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-01T13:48:49.980Z",
+     "text": "Congrats Peter Csiba! Glad we’ve had a opportunity to partner.",
+     "likes": 0,
+     "actor": {
+      "name": "Mike Pack",
+      "url": "https://www.linkedin.com/in/mikepackdev",
+      "position": "CTO at Awell Health"
+     }
+    },
+    {
+     "id": "7379178505017815040",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7379178505017815040%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287379178505017815040%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-01T15:40:54.103Z",
+     "text": "Hockeysticking in health takes some extra grit, Peter Csiba. Congrats!",
+     "likes": 0,
+     "actor": {
+      "name": "Martin Bednar",
+      "url": "https://www.linkedin.com/in/mabednar",
+      "position": "Helping organizations to unleash the power of data to improve our and future lives."
+     }
+    },
+    {
+     "id": "7379781187869003776",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7378818297284190208?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7378818297284190208%2C7379781187869003776%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287379781187869003776%2Curn%3Ali%3Aactivity%3A7378818297284190208%29",
+     "postId": "7378818297284190208",
+     "date": "2025-10-03T07:35:44.893Z",
+     "text": "hi Peter, nice to see you ended up working for a Health Tech compagny, and congrets on the investments! Let me know if you get back to NL :-)",
+     "likes": 0,
+     "actor": {
+      "name": "Andrea Stavenuiter",
+      "url": "https://www.linkedin.com/in/andreastavenuiter",
+      "position": "Senior Innovation Coordinator at Health~Holland"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7364435884126949377",
+   "url": "https://www.linkedin.com/posts/peter-csiba_2-hours-at-assort-health-makes-it-clear-what-activity-7364435884126949377-nUnw",
+   "date": "2025-08-21T23:18:59.378Z",
+   "text": "Sneak peak into why I love coming to work everyday! Mission, people and good eork to be done. \n\nP.S. 1:40 - see my messiest desk 🏆",
+   "likes": 21,
+   "commentsCount": 3,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Founders You Should Know",
+    "username": null,
+    "url": "https://www.linkedin.com/posts/founders-you-should-know_2-hours-at-assort-health-makes-it-clear-what-activity-7364349322462720000-glMd",
+    "text": "2 hours at Assort Health makes it clear what 'mission-driven' really means. Lucky for you, they're hiring. Fast. \n\nLast week, we swung by Assort's office to see what the energy feels like up close at one of Forbes' Next Billion-Dollar Startups. If you think you'd thrive on their team, now's the time to apply to work alongside powerhouse co-CEOs Jon Wang and Jeffery L..\n\nShoutout to all the Assort team members who shared their experience: Ashley Whittaker Kristin Choe Alyssa Jerome Maddie Donovan Manning Edson Riley Katzen Samuel Bigio Connor Henderson Peter Csiba"
+   },
+   "comments": [
+    {
+     "id": "7364445984346566656",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7364435883464261632?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7364435883464261632%2C7364445984346566656%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287364445984346566656%2Curn%3Ali%3AugcPost%3A7364435883464261632%29",
+     "postId": "7364435884126949377",
+     "date": "2025-08-21T23:59:07.458Z",
+     "text": "good eork!",
+     "likes": 2,
+     "actor": {
+      "name": "Manning Edson",
+      "url": "https://www.linkedin.com/in/manningedson",
+      "position": "AI Solutions Director @ Assort Health - Specialty-specific voice AI to answer patient calls"
+     }
+    },
+    {
+     "id": "7364452554736353280",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7364435883464261632?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7364435883464261632%2C7364452554736353280%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287364452554736353280%2Curn%3Ali%3AugcPost%3A7364435883464261632%29",
+     "postId": "7364435884126949377",
+     "date": "2025-08-22T00:25:13.962Z",
+     "text": "“If they say it, it must be true” Peter Csiba 😂",
+     "likes": 0,
+     "actor": {
+      "name": "Jennifer Yip",
+      "url": "https://www.linkedin.com/in/niffer",
+      "position": "Building \"Founders You Should Know\""
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7318302356591239170",
+   "url": "https://www.linkedin.com/posts/peter-csiba_just-raised-26m-to-fix-the-most-broken-part-activity-7318302356591239170-wtbv",
+   "date": "2025-04-16T16:00:49.294Z",
+   "text": "\"Oh wow AI, I give 5/5\" - customer feedback from a 90yo great granpa.\nWe all tried to get the grandma to use Zoom, but hey …why don’t you call her landline since that’s what she likes to use for calling?\n\nFor me, the most rewarding part of working at Assort Health is bringing technology closer to humans in need, trying to make them use janky interfaces created with constraints of machines. \n\nYes, it's harder to make the engineering work. \nAnd that's exactly the reason why we love to do it. 🤙",
+   "likes": 15,
+   "commentsCount": 1,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Jeffery L.",
+    "username": "jefferyliu300",
+    "url": "https://www.linkedin.com/posts/jefferyliu300_just-raised-26m-to-fix-the-most-broken-part-activity-7318262446194900992-j-Q0",
+    "text": "Just raised $26M to fix the most broken part of healthcare: Getting someone to pick up the damn phone. ☎️🏥\n\nLast month, my mom needed an ortho appointment.\n\n35 minutes on hold.\n3 transfers.\nWrong specialist.\n\nThis isn't just annoying — it's dangerous.\n\n𝟮𝟬𝗠+ 𝗮𝗽𝗽𝗼𝗶𝗻𝘁𝗺𝗲𝗻𝘁𝘀 𝗮𝗿𝗲 𝗯𝗼𝗼𝗸𝗲𝗱 𝘄𝗶𝘁𝗵 𝘁𝗵𝗲 𝘄𝗿𝗼𝗻𝗴 𝗱𝗼𝗰𝘁𝗼𝗿 𝗲𝘃𝗲𝗿𝘆 𝘆𝗲𝗮𝗿.\n\nPatients give up. Care gets delayed. Outcomes suffer.\nIt's wild that in 2025, booking a medical appointment is harder than ordering pizza.\n\nWhat we've learned building AI for healthcare call centers:\n\n𝟭. 𝗜𝘁'𝘀 𝘄𝗼𝗿𝘀𝗲 𝘁𝗵𝗮𝗻 𝗽𝗲𝗼𝗽𝗹𝗲 𝘁𝗵𝗶𝗻𝗸\n- 88% of appointments are still booked by phone (yes, in 2025)\n- Call volumes spike 250% on busy days\n- Post-pandemic staff turnover > 45%\n- $1T+ spent on admin each year\n\n𝟮. 𝗠𝗼𝘀𝘁 \"𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻𝘀\" 𝗱𝗼𝗻'𝘁 𝘄𝗼𝗿𝗸\n- You can't throw tech at broken workflows\n- Healthcare is nuanced — context and expertise *matter*\n- Must integrate w/ existing systems\n- The experience has to feel human\n\n𝟯. 𝗪𝗵𝗮𝘁 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝘄𝗼𝗿𝗸𝘀\n- AI trained on specialty-specific medical knowledge\n- Direct integration with EHRs\n- Zero hold times\n\n𝗥𝗲𝘀𝘂𝗹𝘁𝘀 𝘀𝗶𝗻𝗰𝗲 𝗹𝗮𝘂𝗻𝗰𝗵:\n- 8x growth in 6 months\n- 10M+ patient interactions handled\n- Hundreds of practices across orthopedics, dermatology, and more\n\n𝗣𝗮𝘁𝗶𝗲𝗻𝘁 𝗿𝗲𝗮𝗰𝘁𝗶𝗼𝗻𝘀 𝘁𝗲𝗹𝗹 𝘁𝗵𝗲 𝘀𝘁𝗼𝗿𝘆 𝗯𝗲𝘀𝘁:\n- \"Ten out of five.\"\n- \"Thank you. Wow. AI.\"\n- \"It was very sweet when I told it I needed a minute to get my insurance card.\"\n\nWe get hundreds of comments like these—because when healthcare access is simple, fast, and human, patients notice and appreciate it.\n\nWe're not just building AI to answer phones. We're rebuilding the operating system for patient-centric care.\n\nProud to be on this journey unlocking 24/7 patient access.\n\nWe're hiring across engineering, ops, design, and sales — 𝗗𝗠 𝗺𝗲 𝗶𝗳 𝘆𝗼𝘂'𝗿𝗲 𝗿𝗲𝗮𝗱𝘆 𝘁𝗼 𝗳𝗶𝘅 𝗵𝗲𝗮𝗹𝘁𝗵𝗰𝗮𝗿𝗲 𝘄𝗶𝘁𝗵 𝘂𝘀. 🚀\n\nHuge thank you to all of the amazing investors and supporters along this journey! Bill Trenchard, Kristina Shen, Matt Humphrey, Mark Goldberg, Ethan Kurzweil, Ali Javid, Cameron Woodward, Allison Pickens, Jennifer Yip Aditya Khosla Jay Desai, Kais Khimji, Yury Yakubchyk, Ryan McCaffrey Kearney Shanahan, William Chmelar, Andrew Tan, Jenny Friedman, Amit Garg, Bobby Green, Immad Akhund, Trevor Martin, Brandon Hull, Ian Feeney, Kemuel Carey, Parinita Amin, Roy Rosin, Emery Rosansky and so so many more along the way!"
+   },
+   "comments": [
+    {
+     "id": "7318481935226261504",
+     "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7318302355223965696?commentUrn=urn%3Ali%3Acomment%3A%28ugcPost%3A7318302355223965696%2C7318481935226261504%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287318481935226261504%2Curn%3Ali%3AugcPost%3A7318302355223965696%29",
+     "postId": "7318302356591239170",
+     "date": "2025-04-17T03:54:24.178Z",
+     "text": "Really really great work Peter!",
+     "likes": 0,
+     "actor": {
+      "name": "Cody G.",
+      "url": "https://www.linkedin.com/in/hgxb3f9uynvrelv",
+      "position": "‎"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7316228250253344771",
+   "url": "https://www.linkedin.com/posts/peter-csiba_undertable-deals-which-landed-on-my-table-activity-7316228250253344771-__UA",
+   "date": "2025-04-10T22:39:03.808Z",
+   "text": "Undertable deals which landed on my table - sourced from friends:\n\n* for companies: my star recruiter friend looking for a role; remote/1 day in bay area\n* for buyers real estate: 2bed too floor condo near Dolores park\n* for frontend devs in Europe/Slovakia: 1M/day visitor website wants a remake/upgrade\n\nLMK if you looking for any and happy to connect. Thanks for your eyeballs",
+   "likes": 21,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "7315428313768894464",
+   "url": "https://www.linkedin.com/posts/peter-csiba_7-months-since-i-scribbled-on-a-post-it-activity-7315428313768894464-Z4xH",
+   "date": "2025-04-08T17:40:24.088Z",
+   "text": "On the stage it seems like just a  “two minute speaker reel” \nBUT it behind the curtains there is hard work and persistence over the past years - which I witnessed first hand. \n\nProud of my wife! ❤️ Excited where this journey will propel her.",
+   "likes": 15,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Katka Sabo",
+    "username": "katka-sabo",
+    "url": "https://www.linkedin.com/posts/katka-sabo_7-months-since-i-scribbled-on-a-post-it-activity-7315363965448962048-vKrS",
+    "text": "7 months since I scribbled on a Post-It: “Get a Speaker Reel.”\n5 months since my coach said, “Compiling what you have shouldn’t take longer than 2 hours.”\n3 months since I had my keynote speech professionally recorded.\n\nAnd since then, I’ve shared countless not-quite-there, “point zero” versions - v0.2, v0.5, v0.90, v0.95, v0.99, v0.999...\n...with close friends and prospective clients.\n\nBut today? I’m hitting Publish.\n\nMeet my v1: Speaker Reel 2025 featuring \n\n • Clips from my standup comedy times (Punchline SF & Alameda Comedy Club)\n • Testimonials (\"one of the best keynote speakers I've ever watched\")\n • A joke about my home country \"if Slovakia was an US state...\"\n\nCredits: Theo The Director (IG/web)& Clay from Bay Area Video Coalition\n\nLink to the full 2m45s below:"
+   },
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "7314866215833817089",
+   "url": "https://www.linkedin.com/posts/peter-csiba_work-trials-trend-for-senior-engineering-activity-7314866215833817089-yqAw",
+   "date": "2025-04-07T04:26:49.497Z",
+   "text": "Work trials trend for senior engineering roles in SF: Absolutely unacceptable or the best thing since the sliced (gluten free) bread? --> My take based doing 5 paid work trials within 1 month last year: \n\nBefore I decided to take my current job, I spent ~10 weeks in the fall intense recruiting. \n\nI had ~45 coffee chats, 10 serious processes, and in the end I was deciding in between a couple of offers. \n\nSince then a couple of friends (both hiring & recruiting) have reached out to hear about my experience and one of the things consistently standing out as a novelty has been the concept of a work trial. \n\nMy 5 insights from the 5 work trials I've done: \n\n1️⃣ The Ultimate Show Don’t Tell \n\nThere’s only so much you can learn about someone when looking at their resume or interviewing them. Meanwhile sometimes you can tell after a few hours, it’s; if it’s a match or not \n\n2️⃣ More Common & Critical for small companies\n\nThe cost of hiring a wrong person decreases substantially as you move from 5–> 50 —> 500 etc - if you want to join a pre-seed - Series A company in SF, 30-50% of engineering roles will have a work trial.\n\n3️⃣ There’s a limit on how senior hired you can get this way:\n\nIt screens for commitment: but you can also just get desperation, there are other ways how you can screen for that that do not require people with jobs sacrifices their vacation days \n\n4️⃣ Tech enablement AND smooth onboarding AND decent pay is critical for the candidate experience\n\nSetting up my profile in Rippling was pretty standard, it compressed the onboarding time and I quite enjoyed most of the work I did during those trials. But it was work and it was paid (for Sr Engineering roles $100-150/ hour; = ~pro-rated an acceptable base salary) \n\n5️⃣ For me personally, it was a good experience (with an asterisk)\n\n+ Get an insider feel for multiple companies within a short period of time. \n+ More satisfying and hands-on than interviewing alone. \n- Tough to manage the awkwardness once I knew this is not for me yet there were still days in the work contract. \n- I wouldn't have been able to do that, if I had a full time job while going through the process. \n\nAnd ultimately, I still decided to take the plunge with a company where I didn’t get to do a work trials (but did 22 hours of interviews instead 😅). \n\n***\nI post weekly about my current experience as an engineer building in AI x voice space & early startup employee in San Francisco. \n\nNext week I'll dive into the kinks of employee stock options and the related mistakes I wish I WOULDN'T have done. Follow me for more.",
+   "likes": 34,
+   "commentsCount": 8,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7314889594691289088",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7314866215833817089?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7314866215833817089%2C7314889594691289088%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287314889594691289088%2Curn%3Ali%3Aactivity%3A7314866215833817089%29",
+     "postId": "7314866215833817089",
+     "date": "2025-04-07T05:59:43.452Z",
+     "text": "We are always looking for ways how to improve our recruitment process, so thanks for sharing this, really cool! In the past we did onsite “trial day” with selected candidates, but eventually dropped that. How long are usually those work trials?",
+     "likes": 0,
+     "actor": {
+      "name": "Jakub Karlec",
+      "url": "https://www.linkedin.com/in/jakubkarlec",
+      "position": "Founder at 2FRESH. Designers & Builders for ambitious startups and Fortune 500 companies."
+     }
+    },
+    {
+     "id": "7314937213534830592",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7314866215833817089?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7314866215833817089%2C7314937213534830592%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287314937213534830592%2Curn%3Ali%3Aactivity%3A7314866215833817089%29",
+     "postId": "7314866215833817089",
+     "date": "2025-04-07T09:08:56.668Z",
+     "text": "Interesting to see this trend catching on. It certainly makes sense for small teams, yet I can imagine not everybody has the luxury of doing such trials.",
+     "likes": 0,
+     "actor": {
+      "name": "Slavo Glinsky",
+      "url": "https://www.linkedin.com/in/slavomier",
+      "position": "Co-founder @modeinspect, designer by craft"
+     }
+    },
+    {
+     "id": "7315189361745018882",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7314866215833817089?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7314866215833817089%2C7315189361745018882%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287315189361745018882%2Curn%3Ali%3Aactivity%3A7314866215833817089%29",
+     "postId": "7314866215833817089",
+     "date": "2025-04-08T01:50:53.487Z",
+     "text": "I think it filters on unemployment. \n\nAnd if that was your intent, go for it.  But if that was not your intent, you're stuck without it.  ",
+     "likes": 1,
+     "actor": {
+      "name": "Kevin Meyer",
+      "url": "https://www.linkedin.com/in/kevin-meyer-822b9174",
+      "position": "Ex-Google Staff DevSecOps/Devops/Infrastructure/SRE/Cloud/Platform Engineer at every scale from 6 engineers to 60,000."
+     }
+    },
+    {
+     "id": "7319108966582493184",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7314866215833817089?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7314866215833817089%2C7319108966582493184%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287319108966582493184%2Curn%3Ali%3Aactivity%3A7314866215833817089%29",
+     "postId": "7314866215833817089",
+     "date": "2025-04-18T21:26:00.102Z",
+     "text": "This is great content, Peter! Loved that you called out the awkwardness of having days left in a work trial even after you’ve decided. I was literally having this conversation with a friend last night. \n\nWe should co-write / interview you / have you guest post for the FYSK audience one day! Super relevant stuff.",
+     "likes": 0,
+     "actor": {
+      "name": "Jennifer Yip",
+      "url": "https://www.linkedin.com/in/niffer",
+      "position": "Building \"Founders You Should Know\""
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7312923762998276097",
+   "url": "https://www.linkedin.com/posts/peter-csiba_what-reading-childrens-fairytales-taught-activity-7312923762998276097-yqmP",
+   "date": "2025-04-01T19:48:12.652Z",
+   "text": "👸What reading childrens fairytales taught me about B2B sales 🤝\n\nOutbound beats inbound when it comes to critical partnerships.\n\nJust compare the two princesses:\n* 🏰one princess stays in her castle and only receives proposals through their parents funnel\n* 🥾other flees first finds a friend in a common struggle which then evolves into love\n\nThis one is for you and your special day J.D. Rosensweig",
+   "likes": 19,
+   "commentsCount": 8,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7312928685496365057",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7312923762998276097?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7312923762998276097%2C7312928685496365057%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287312928685496365057%2Curn%3Ali%3Aactivity%3A7312923762998276097%29",
+     "postId": "7312923762998276097",
+     "date": "2025-04-01T20:07:46.268Z",
+     "text": "Peter Csiba, your approach of connecting fairytales to B2B sales is brilliantly refreshing! Sometimes building relationships through shared challenges creates the strongest partnerships.  ",
+     "likes": 1,
+     "actor": {
+      "name": "Rheanne Razo",
+      "url": "https://www.linkedin.com/in/rheanne-razo",
+      "position": "Top 100 LinkedIn Creator | Fractional CMO | Marketing Strategist & Consultant | Brand Positioning & Campaigns for Founders | Founder, Ascend North America"
+     }
+    },
+    {
+     "id": "7313025700108673025",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7312923762998276097?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7312923762998276097%2C7313025700108673025%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287313025700108673025%2Curn%3Ali%3Aactivity%3A7312923762998276097%29",
+     "postId": "7312923762998276097",
+     "date": "2025-04-02T02:33:16.354Z",
+     "text": "But what if the princess has very long hair and proposals can climb in direct?  Stealth B2B, that’s what happens.",
+     "likes": 1,
+     "actor": {
+      "name": "J.D. Rosensweig",
+      "url": "https://www.linkedin.com/in/jdrosensweig",
+      "position": "Director of Engineering at Intuit"
+     }
+    },
+    {
+     "id": "7313189471460433921",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7312923762998276097?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7312923762998276097%2C7313189471460433921%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287313189471460433921%2Curn%3Ali%3Aactivity%3A7312923762998276097%29",
+     "postId": "7312923762998276097",
+     "date": "2025-04-02T13:24:02.487Z",
+     "text": "Princess #1 clearly has a mismatch between what product (she) believes the IHP (ideal husband profile) is and what her marketing team (parents) is putting out there. I'd recommend busting the siloes and going through a family therapy. ",
+     "likes": 3,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    },
+    {
+     "id": "7313390081640124416",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7312923762998276097?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7312923762998276097%2C7313390081640124416%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287313390081640124416%2Curn%3Ali%3Aactivity%3A7312923762998276097%29",
+     "postId": "7312923762998276097",
+     "date": "2025-04-03T02:41:11.681Z",
+     "text": "I didn’t know you knew how to read",
+     "likes": 1,
+     "actor": {
+      "name": "Samuel B.",
+      "url": "https://www.linkedin.com/in/sam-pls",
+      "position": "Forward Deployed Engineer at Google | Previously Founding Engineer at Assort Health"
+     }
+    },
+    {
+     "id": "7319161560474492928",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7312923762998276097?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7312923762998276097%2C7319161560474492928%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287319161560474492928%2Curn%3Ali%3Aactivity%3A7312923762998276097%29",
+     "postId": "7312923762998276097",
+     "date": "2025-04-19T00:54:59.463Z",
+     "text": "Wow 10/10 no notes",
+     "likes": 0,
+     "actor": {
+      "name": "Chris Chang",
+      "url": "https://www.linkedin.com/in/chrisckchang",
+      "position": "Director, Sales @ Tailscale"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7305639846289518593",
+   "url": "https://www.linkedin.com/posts/peter-csiba_peter-eras-like-taylor-swift-my-past-decade-activity-7305639846289518593-XtnC",
+   "date": "2025-03-12T17:24:31.580Z",
+   "text": "Peter Eras \n\nLike Taylor Swift, my past decade had a lot of different eras. Let me reflect and share my learnings. \n\nWe all agree that work takes up a large part of our active lifespans. \nBUT we have many opinions on HOW to decide what work to do?\n\nObviously, there are many factors, and today I will focus on how *company size* affects your *learning* - which I believe is the most important outcome early in your career.\n\nOkay, so lets go back to the beginning. I grew up in s small village, and starting off at a huge accomplished corporation of a size a mid-tier city in my country was a dream-come true. In the eyes of many \"I have made it\". \nI have marveled at what computer systems can accomplish, and the brains I could pick.\nBUT it was Theory over Practice, and I felt like a helicopter-parented cog in a well-oiled machine. \n\nI was craving a hands-on experience and building more freely,\nso I switched to a hyper-growth Series B/C startup. It was Practice over Theory. Learning was faster, company growth lead to great ownership (and great “learnings from mistakes” 12/12 never forget). \n\nBut 5 years passed by, and the company became a public corporation - \"we made it\". And in those times I started to miss the \"good old early days\". Therefore I tried to re-live the same experience, BUT this time I was a different person in a different life-stage and my preferences changed to crave even more ownership and its implied learnings. \n\nCoincidentally at that time GPT goes mainstream, so I jump “on the AI hype train” feeling that “it is so easy to build anything now”. Did bunch of side projects, we did a founder try out. \nBUT even though you could build \"anything\" faster, the truths of businesses stayed - people want \"something\" with PMF, distribution, relationships and everything but the product was still quite hard - and it was too much toll on my personal life at that time. \n\nWith all the experience I have reflected on my past I was thinking what is the right size? And I decided it's about 10 people with some PMF. As I still believed that \"we need to be a bit uncomfortable to be comfortable\" but I also stayed true to the energy capacity I had to do so. More on that search next time! \n\nWhat is YOUR ideal company size? \n\n\nLearnings: \n* Company size is a tradeoff between learning be theory/drills versus DIY. The ideal size likely depends on your personality and life-stage.\n* Company growth. A derivative of company size. The higher the growth the more stressful, but also brings in leadership opportunities.",
+   "likes": 73,
+   "commentsCount": 7,
+   "shares": 0,
+   "images": [
+    "https://media.licdn.com/dms/image/v2/D5622AQE1ey2PG4qusg/feedshare-image-high-res/B56ZWLYuh6GoA4-/0/1741800270422?e=1799884800&v=beta&t=OG3xjKo2h9WjSMPsnXgcCpGZfvbXvJn0UozeIL4qFig"
+   ],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7305642939098046464",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7305639846289518593?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7305639846289518593%2C7305642939098046464%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287305642939098046464%2Curn%3Ali%3Aactivity%3A7305639846289518593%29",
+     "postId": "7305639846289518593",
+     "date": "2025-03-12T17:36:48.964Z",
+     "text": "Thanks for sharing these intimate thoughts!  What makes “10 person” special for you and do you think the rise of AI agents and tools changes what a 10 person company is?  I’ve been myself going back and forth on whether it’s best to start with generalists (not herbalists as autocorrect wanted) and scale up with them as you have different needs, or bring in more specialized people who can own, focus in on, and be fully accountable for specific areas.",
+     "likes": 4,
+     "actor": {
+      "name": "Ralph Furman",
+      "url": "https://www.linkedin.com/in/ralphfurman",
+      "position": "Math and AI"
+     }
+    },
+    {
+     "id": "7305652434368950272",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7305639846289518593?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7305639846289518593%2C7305652434368950272%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287305652434368950272%2Curn%3Ali%3Aactivity%3A7305639846289518593%29",
+     "postId": "7305639846289518593",
+     "date": "2025-03-12T18:14:32.814Z",
+     "text": "12/12 never forget",
+     "likes": 6,
+     "actor": {
+      "name": "Ryan McCaffrey",
+      "url": "https://www.linkedin.com/in/rybaby",
+      "position": "Co-founder @ loyd | prev. WMG, Hebbia, Robinhood"
+     }
+    },
+    {
+     "id": "7305738926554501120",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7305639846289518593?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7305639846289518593%2C7305738926554501120%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287305738926554501120%2Curn%3Ali%3Aactivity%3A7305639846289518593%29",
+     "postId": "7305639846289518593",
+     "date": "2025-03-12T23:58:14.157Z",
+     "text": "12/12 🤫 ",
+     "likes": 1,
+     "actor": {
+      "name": "Pavan Piratla",
+      "url": "https://www.linkedin.com/in/pavanp",
+      "position": "Financial Analytics at Coinbase"
+     }
+    },
+    {
+     "id": "7305867458798645249",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7305639846289518593?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7305639846289518593%2C7305867458798645249%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287305867458798645249%2Curn%3Ali%3Aactivity%3A7305639846289518593%29",
+     "postId": "7305639846289518593",
+     "date": "2025-03-13T08:28:58.631Z",
+     "text": "Interesting. I like how you are converging to a lower number of people. I'm all the time in between 10-30.",
+     "likes": 1,
+     "actor": {
+      "name": "Jan Kuchař",
+      "url": "https://www.linkedin.com/in/honzakuchar",
+      "position": "CEO & Founder of Ivy Assistant | I support IVF clinics in compliance through strict adherence to treatment procedures | serial entrepreneur | public speaker"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7301055666771689473",
+   "url": "https://www.linkedin.com/posts/peter-csiba_setup-ai-to-ai-talking-gibberlink-mode-activity-7301055666771689473-dJYN",
+   "date": "2025-02-28T01:48:38.013Z",
+   "text": "[fun] Me and Voice AI, both foreigners, share the similar problem of speaking the mainstream language. But when we switch to our mother languages using the same voice medium, it's something quite different.\n\nGibberlink using 0 and 1 bits feels like me using Slovak - many efficient! \n\nP.S. Or did they already talk like these in the 90s? Reminds me of sounds of PC-386\n\nhttps://lnkd.in/ewYZ92D5",
+   "likes": 18,
+   "commentsCount": 2,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7301097540244971520",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7301055666771689473?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7301055666771689473%2C7301097540244971520%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287301097540244971520%2Curn%3Ali%3Aactivity%3A7301055666771689473%29",
+     "postId": "7301055666771689473",
+     "date": "2025-02-28T04:35:01.428Z",
+     "text": "lol i love the video but I have no idea what you are saying in those 3 paragraphs. \n\nIt reads like English just weirdly encrypted to make no sense (to me). Gibberlink written form :D ? ",
+     "likes": 2,
+     "actor": {
+      "name": "Katka Sabo",
+      "url": "https://www.linkedin.com/in/katka-sabo",
+      "position": "Helping B2B tech & innovative scale-ups w/ revenue $10mil+ build their on-the-ground go-to-market in the US (value prop, pipeline, partnerships)"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7297688653173010432",
+   "url": "https://www.linkedin.com/posts/peter-csiba_assort-is-on-a-mission-to-make-exceptional-activity-7297688653173010432-egUR",
+   "date": "2025-02-18T18:49:19.415Z",
+   "text": "On a healthy mission with a cool eng problem of realtime voice to solve! 🚀 👩‍⚕️ 🏥",
+   "likes": 6,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Jeffery L.",
+    "username": "jefferyliu300",
+    "url": "https://www.linkedin.com/posts/jefferyliu300_assort-is-on-a-mission-to-make-exceptional-activity-7297436881347059712-AMJM",
+    "text": "Assort is on a mission to make exceptional healthcare accessible anytime, anywhere, for everyone. We’re building the most trusted patient-facing multimodal AI agent—with industry-leading safety, accuracy, and UX. Today, we’ve helped over 250,000 patients navigate care, generating millions in ARR each quarter with 6.1x growth since Q4 2024. Our flagship platform, Assort OS, empowers physicians and patients with customizable, specialty specific AI agents that automate operations, boost engagement, and drive superior health outcomes.\n\nWe’re hiring across the board, with a top focus on growing our in-person engineering team at our SF office near Jackson Square. We are well capitalized by top institutional investors, a few to be announced soon :)\n\nRefer a standout engineer—if they’re hired, I’ll come hand you a $10K bonus! Our job board link is in the comments, and you can reach me directly at jeff@assorthealth.com.\n\nTag the best engineers you know, and let’s build the future of healthcare together!"
+   },
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "7273407732836130816",
+   "url": "https://www.linkedin.com/posts/peter-csiba_excited-to-announce-i-have-joined-assort-activity-7273407732836130816-XQUX",
+   "date": "2024-12-13T18:45:36.889Z",
+   "text": "Excited to announce I have joined Assort Health two weeks ago!\n\nThree things which got me really excited to be part of:\n* The team is caring and laser focused \n* Addressing a real pain with a win-win solution\n* Voice AI is the most natural interface to computer systems developed so far\n\nLet me share a personal story to better relate on our service. \n\nOne evening my 4 year old daughter keeps on crying with fever and we don’t know what to do. \nWe decided to take her to the Pediatric department to double-check.\n\nSo lets schedule an appointment:\n* We call their phone number\n* We wait on a line for 35mins while kid is crying\n* Finally! A representative \n* But they just does intake, hang ups and goes to find a nurse/doctor to triage\n* We impatiently wait while searching / GPT-ing what to do\n* Later you get a callback\n* After some convincing, you finally schedule out a few hours\n* They found out it’s a bacterial infection and prescribe antibiotics \n\nIn a moment of need, the system made it stressful for us. \nWhile with Assort Health, you can be scheduled in 5mins predictably -\nAND a BIG PLUS medical staff can focus on what they are best at - providing care for us.\n\nWin-win! \n\nThanks Ryan McCaffrey for intro and Jamshed Vesuna, Henry T., Jaren Glover, John Schmocker, Katka Sabo and many many others providing me support during the recruiting process ❤️",
+   "likes": 122,
+   "commentsCount": 17,
+   "shares": 4,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7273411110404263937",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273411110404263937%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273411110404263937%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T18:59:02.165Z",
+     "text": "HYPE! Congrats, Peter!",
+     "likes": 1,
+     "actor": {
+      "name": "Edmund L.",
+      "url": "https://www.linkedin.com/in/edmundloo",
+      "position": "⠀"
+     }
+    },
+    {
+     "id": "7273415909061345280",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273415909061345280%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273415909061345280%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T19:18:06.254Z",
+     "text": "Exciting! Congrats Peter!",
+     "likes": 1,
+     "actor": {
+      "name": "Hana McTaggart",
+      "url": "https://www.linkedin.com/in/hanamctaggart",
+      "position": "Global Marketing Leader I AI Founder | Fmr Google, Google X | Advisor"
+     }
+    },
+    {
+     "id": "7273416372217364480",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273416372217364480%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273416372217364480%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T19:19:56.678Z",
+     "text": "They are so lucky to have you!!",
+     "likes": 1,
+     "actor": {
+      "name": "Yooni Ahn",
+      "url": "https://www.linkedin.com/in/yooni-ahn",
+      "position": "CEO at Odo (YC S24) | Ex-Robinhood, Oliver Wyman"
+     }
+    },
+    {
+     "id": "7273421517768519680",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273421517768519680%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273421517768519680%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T19:40:23.473Z",
+     "text": "Congrats Peter! 🚀",
+     "likes": 1,
+     "actor": {
+      "name": "Joe G.",
+      "url": "https://www.linkedin.com/in/josephgillespie",
+      "position": "Build"
+     }
+    },
+    {
+     "id": "7273424649957326849",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273424649957326849%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273424649957326849%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T19:52:50.246Z",
+     "text": "Congratulations!!",
+     "likes": 1,
+     "actor": {
+      "name": "Greg Pstrucha",
+      "url": "https://www.linkedin.com/in/greg-pstrucha",
+      "position": "Founder"
+     }
+    },
+    {
+     "id": "7273432194121920513",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273432194121920513%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273432194121920513%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T20:22:48.915Z",
+     "text": "Congrats Peter!",
+     "likes": 1,
+     "actor": {
+      "name": "Joe Werner",
+      "url": "https://www.linkedin.com/in/joewerneriii",
+      "position": "Senior Credit Officer at HSBC"
+     }
+    },
+    {
+     "id": "7273449656313929728",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273449656313929728%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273449656313929728%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T21:32:12.226Z",
+     "text": "CONGRATS Peter!! Looking forward to the insane things you're going to build",
+     "likes": 1,
+     "actor": {
+      "name": "Ryan McCaffrey",
+      "url": "https://www.linkedin.com/in/rybaby",
+      "position": "Co-founder @ loyd | prev. WMG, Hebbia, Robinhood"
+     }
+    },
+    {
+     "id": "7273453688466083840",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273453688466083840%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273453688466083840%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-13T21:48:13.565Z",
+     "text": "Well said, Peter!! Happy to have you on the team (:",
+     "likes": 0,
+     "actor": {
+      "name": "Robbie Harding",
+      "url": "https://www.linkedin.com/in/robert-harding-",
+      "position": "Director of Enterprise AI Solutions @Assort Health"
+     }
+    },
+    {
+     "id": "7273539640370839554",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273539640370839554%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273539640370839554%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-14T03:29:46.097Z",
+     "text": "Congrats Peter!",
+     "likes": 1,
+     "actor": {
+      "name": "Henry T.",
+      "url": "https://www.linkedin.com/in/henry-t-91a859a4",
+      "position": "Engineering at Vultron AI"
+     }
+    },
+    {
+     "id": "7273540272695734272",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273540272695734272%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273540272695734272%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-14T03:32:16.854Z",
+     "text": "Congrats Peter!",
+     "likes": 1,
+     "actor": {
+      "name": "Sanem Surel",
+      "url": "https://www.linkedin.com/in/sanem-surel-31472a10",
+      "position": "Developer-Focused General Contractor & Founder, ToolBox Construction (CA Lic. #1117920) | Principal Designer & Founder, PermitBox | President, NAWBO San Francisco Bay Area"
+     }
+    },
+    {
+     "id": "7273973814240112640",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7273973814240112640%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287273973814240112640%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-15T08:15:01.214Z",
+     "text": "Congrats Peter Csiba!",
+     "likes": 1,
+     "actor": {
+      "name": "Henry So",
+      "url": "https://www.linkedin.com/in/henryckso",
+      "position": "Product & Operations, Frontier AI @ Scale AI | ex-Robinhood"
+     }
+    },
+    {
+     "id": "7274339557100130305",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7274339557100130305%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287274339557100130305%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-16T08:28:21.107Z",
+     "text": "Congratulations Peter Csiba !",
+     "likes": 0,
+     "actor": {
+      "name": "Karan Ganju",
+      "url": "https://www.linkedin.com/in/karan-ganju-3b569a87",
+      "position": "Building something new | Ex - Underwriting & Decisioning TLM @ Parafin, Ex - Ads @ Google"
+     }
+    },
+    {
+     "id": "7275306182473359361",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7275306182473359361%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287275306182473359361%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2024-12-19T00:29:22.555Z",
+     "text": "We're lucky to have you!",
+     "likes": 1,
+     "actor": {
+      "name": "Assort Health",
+      "url": "https://www.linkedin.com/company/assorthealth/posts",
+      "position": "22,418 followers"
+     }
+    },
+    {
+     "id": "7280090995038330880",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7280090995038330880%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287280090995038330880%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2025-01-01T05:22:30.768Z",
+     "text": "Wow congrats!",
+     "likes": 1,
+     "actor": {
+      "name": "Ruirong Yang",
+      "url": "https://www.linkedin.com/in/ruirong-yang-839b02107",
+      "position": "Senior Software Engineer @ Airbnb"
+     }
+    },
+    {
+     "id": "7280977642676174848",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7280977642676174848%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287280977642676174848%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2025-01-03T16:05:44.038Z",
+     "text": "Exciting — this is such a much needed solution!",
+     "likes": 0,
+     "actor": {
+      "name": "Chinsin S.",
+      "url": "https://www.linkedin.com/in/chinsins",
+      "position": "Recruiting at Anthropic"
+     }
+    },
+    {
+     "id": "7282453425366188032",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7273407732836130816?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7273407732836130816%2C7282453425366188032%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287282453425366188032%2Curn%3Ali%3Aactivity%3A7273407732836130816%29",
+     "postId": "7273407732836130816",
+     "date": "2025-01-07T17:49:58.050Z",
+     "text": "Congrats Peter!",
+     "likes": 0,
+     "actor": {
+      "name": "Komal Mehta",
+      "url": "https://www.linkedin.com/in/kjmehta",
+      "position": "Experienced AGC/General Counsel to growth stage companies"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "7132427158521577472",
+   "url": "https://www.linkedin.com/posts/peter-csiba_it-was-unclear-who-or-what-could-stop-openai-activity-7132427158521577472-i80O",
+   "date": "2023-11-20T17:59:08.680Z",
+   "text": "Incredible what power concentrated in a dozen hands can do.\n\nTrying to catch up on the turmoil happened over the weekend- Gergely Orosz post is reasoned and researched well.",
+   "likes": 6,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Gergely Orosz",
+    "username": "gergelyorosz",
+    "url": "https://www.linkedin.com/posts/gergelyorosz_it-was-unclear-who-or-what-could-stop-openai-activity-7132402992665747457-fN0-",
+    "text": "It was unclear who or what could stop OpenAI from dominating and winning the AI race. The past 3 days, we've had our answer: OpenAI itself. Their board managed to implode the company from the inside.\n\nOn Friday, OpenAI's 6-person board fired their CEO Sam Altman (also a board member), and removed cofounder Greg Bockman from the board. Over the weekend, Sam Altman negotiated to potentially return to the company as CEO - following investors and employees demanding this - but OpenAI's now 4-person board hired a new interim CEO in a matter of hours from first contact to finalizing it: Emmett Shear, the cofounder of Twitch.\n\nToday, Sam Altman announced he will be the CEO of Microsoft's newly created AI unit. The majority of the 700-person staff at OpenAI are most likely to follow him there this week.\n\nFrom the leader in AI to a good question on what remains of the company, just in a few days.\n\nIf there's one takeaway from these events, it's that an inexperienced and immature board can cripple a company. OpenAI's board will be an example used to demonstrate this. So much value destroyed by a very small group of people who did not follow standard practices on how a board operates: like taking their time to debate key decisions; involving investors; and having a public communications plan ready for contentious decisions like removing a CEO, so they get ahead of public sentiment."
+   },
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "7127781056161738752",
+   "url": "https://www.linkedin.com/posts/peter-csiba_openai-openaidevday-ai-activity-7127781056161738752-Y7US",
+   "date": "2023-11-07T22:17:11.557Z",
+   "text": "Yesterday, I was one of 900 developers who attended OpenAI Dev Day in San Francisco.\nThese are five insights from it:\n\n💪  The promise of creating no-code apps through Custom GPTs is mind-blowing. For example, a salesperson compiled a \"GPT App\" that takes a picture of a damaged car, generates a claim based of their claims database, and lastly uploads it to Salesforce.\n\n🚀  \"AI will not wait for you\" – it’s evident that this technology is advancing faster than humans can adapt. It reminds me of the AlphaGo vs. Lee Sedol match in 2016, when the computer refined a skill in two weeks that would take humans a decade.\n\n😮  Fear – there was a buzz about the number of companies potentially made obsolete by the new ChatGPT(Plus) capabilities.\n\n📈  \"Using a bigger model\" – Andrej Karpathy addressed questions about model reasoning skills in a breakout room.\n\n🙏  Lastly, a huge THANK YOU to the #openai  team for organizing such a remarkable event – the team members all brought great vibes and were amiable and sharp.\n\nMy favorite features? \n* Retrieval (Memory up to 10GB) \n* Sharing Agents\n\n#openaidevday #ai #sanfrancisco #memory #chatgpt",
+   "likes": 122,
+   "commentsCount": 2,
+   "shares": 1,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "7127871749106372608",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7127781056161738752?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7127781056161738752%2C7127871749106372608%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287127871749106372608%2Curn%3Ali%3Aactivity%3A7127781056161738752%29",
+     "postId": "7127781056161738752",
+     "date": "2023-11-08T04:17:34.441Z",
+     "text": "Also saw it. Future is exciting and scary!",
+     "likes": 1,
+     "actor": {
+      "name": "David Nguyen",
+      "url": "https://www.linkedin.com/in/davidnguyenwm",
+      "position": "Software Engineer @ CARIAD, VW Group | ex-Meta (Video, Stories)"
+     }
+    },
+    {
+     "id": "7127939826711969792",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7127781056161738752?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7127781056161738752%2C7127939826711969792%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287127939826711969792%2Curn%3Ali%3Aactivity%3A7127781056161738752%29",
+     "postId": "7127781056161738752",
+     "date": "2023-11-08T08:48:05.406Z",
+     "text": "Juraj Ivan especially point 1 might be relevant for you guys at QikBuild ;) ",
+     "likes": 1,
+     "actor": {
+      "name": "Majo Porvažník",
+      "url": "https://www.linkedin.com/in/majoporvaznik",
+      "position": "Member of Košice Assembly at Mesto Košice"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "6960268514301538305",
+   "url": "https://www.linkedin.com/posts/peter-csiba_were-excited-to-share-that-we-raised-60m-activity-6960268514301538305-E-6i",
+   "date": "2022-08-02T16:22:09.345Z",
+   "text": "Proud of our company to raise in these times! \nIncluding our official LI post and the public Bloomberg article https://lnkd.in/ga9YfvRY",
+   "likes": 35,
+   "commentsCount": 0,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Parafin",
+    "username": null,
+    "url": "https://www.linkedin.com/posts/buildparafin_were-excited-to-share-that-we-raised-60m-activity-6960261585206394880-MSMP",
+    "text": "We’re excited to share that we raised $60M Series B to continue on our mission to help grow small businesses. 🎉\n\nOur first focus is providing small businesses with fast, easy access to capital. \n\nWhy capital?\n\nCapital is critical to small businesses because it allows owners to invest in and run their business the way they need to. Unfortunately, businesses are poorly served by the status quo. Capital is hard to access and inequitably distributed. On top of that, most institutions that offer capital don't have aligned incentives with those they offer it to.\n\nWe offer capital through platforms that small businesses already use to manage their business—platforms like DoorDash and Mindbody. For small business owners, getting capital through a trusted platform (like one they already use to run their business) means they get to work with a partner that’s invested in their success and cares about their growth.\n\nWith this funding, we’ll introduce even more products like a business charge card, strengthen our core product for our current and future customers, and grow our team to deliver on our mission. \n\nIf you’re looking for a new opportunity, check out our careers page below. Our mission is to grow small businesses and we need bright, collaborative, driven talent to do just that.\n\nhttps://lnkd.in/eNECqNCn"
+   },
+   "comments": []
+  },
+  {
+   "kind": "post",
+   "id": "6958422776139436032",
+   "url": "https://www.linkedin.com/posts/peter-csiba_tldr-i-have-joined-the-amazing-team-at-parafin-activity-6958422776139436032-6Irv",
+   "date": "2022-07-28T14:07:51.075Z",
+   "text": "TLDR: I have joined the amazing team at Parafin over a month ago to help build a freeway between SMBs and capital markets - the same way as more resourceful companies often have. \n\nLeveling the playing field is a mission which resonates with me deeply - be it education through the Internet, knowledge through Google, consumer finance through Robinhood and now access to capital through Parafin.\n\nLooking back on my past 5 years at Robinhood - the one overwhelming feeling which comes up is gratitude. I am glad that Nate Boyd and John Schmocker showed me the door on the long corridor, that Vlad Tenev and Baiju Bhatt gave me the opportunity and convinced me to join there company, that I got work alongside so many such driven talented folks who are too many to enumerate - we together really changed an industry. During my time at HOOD I have learned tremendously, be it being hands on the critical financial infrastructure, scaling through such growth and most importantly the great discussions with fellow hoodies which many I can call my friends. Thank you again! \n\nP.S. It’s been some time I have posted on here so if anyone wants to catchup or chat all things fintech then just knock on my always open virtual door.",
+   "likes": 167,
+   "commentsCount": 10,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": null,
+   "comments": [
+    {
+     "id": "6958434172788994050",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958434172788994050%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958434172788994050%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T14:53:08.250Z",
+     "text": "Congrats Peter!!",
+     "likes": 1,
+     "actor": {
+      "name": "Steven Wang",
+      "url": "https://www.linkedin.com/in/swangentr",
+      "position": "dub Founder & CEO | We're Hiring!"
+     }
+    },
+    {
+     "id": "6958437876099350529",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958437876099350529%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958437876099350529%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T15:07:51.186Z",
+     "text": "Congratulations Peter Csiba ",
+     "likes": 1,
+     "actor": {
+      "name": "Britt Clark",
+      "url": "https://www.linkedin.com/in/britt-clark-fintech",
+      "position": "Product Management 0-1 | Startups Seed to IPO | FinTech | Analyst | Brokerage | Ex-Robinhood"
+     }
+    },
+    {
+     "id": "6958438174620549120",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958438174620549120%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958438174620549120%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T15:09:02.359Z",
+     "text": "Welcome to the team Peter Csiba. Super excited to have you on board! 🙌🏾",
+     "likes": 1,
+     "actor": {
+      "name": "Sahill Poddar",
+      "url": "https://www.linkedin.com/in/sahill-poddar-57302461",
+      "position": "Credit at Stripe"
+     }
+    },
+    {
+     "id": "6958450278857662464",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958450278857662464%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958450278857662464%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T15:57:08.235Z",
+     "text": "Congratulations Peter!",
+     "likes": 1,
+     "actor": {
+      "name": "Vanesa Huang",
+      "url": "https://www.linkedin.com/in/vanesa-huang-22150063",
+      "position": "Real Estate Project Manager"
+     }
+    },
+    {
+     "id": "6958475453196111873",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958475453196111873%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958475453196111873%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T17:37:10.265Z",
+     "text": "Congratulations Peter! Excited for your next journey 👍",
+     "likes": 1,
+     "actor": {
+      "name": "John Suh",
+      "url": "https://www.linkedin.com/in/ssuh",
+      "position": "-"
+     }
+    },
+    {
+     "id": "6958546341513887744",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958546341513887744%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958546341513887744%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T22:18:51.357Z",
+     "text": "So glad to have you on the team!",
+     "likes": 1,
+     "actor": {
+      "name": "Parafin",
+      "url": "https://www.linkedin.com/company/buildparafin/posts",
+      "position": "13,754 followers"
+     }
+    },
+    {
+     "id": "6958560880527650816",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958560880527650816%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958560880527650816%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T23:16:37.728Z",
+     "text": "Congrats Peter!!",
+     "likes": 1,
+     "actor": {
+      "name": "Joe G.",
+      "url": "https://www.linkedin.com/in/josephgillespie",
+      "position": "Build"
+     }
+    },
+    {
+     "id": "6958562365218992128",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958562365218992128%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958562365218992128%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-28T23:22:31.706Z",
+     "text": "Let's go Peter! Parafin has a great team :)",
+     "likes": 2,
+     "actor": {
+      "name": "Alvin Hui",
+      "url": "https://www.linkedin.com/in/huialvin",
+      "position": "Talent @ Nuvo (I’m hiring!)"
+     }
+    },
+    {
+     "id": "6958646526713716736",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958646526713716736%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958646526713716736%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-29T04:56:57.369Z",
+     "text": "They got a really good one. Look forward to seeing the impact you all make.",
+     "likes": 1,
+     "actor": {
+      "name": "Nate Boyd",
+      "url": "https://www.linkedin.com/in/nateboyd",
+      "position": "Special Projects @ Chai"
+     }
+    },
+    {
+     "id": "6958833102097977344",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6958422776139436032?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6958422776139436032%2C6958833102097977344%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286958833102097977344%2Curn%3Ali%3Aactivity%3A6958422776139436032%29",
+     "postId": "6958422776139436032",
+     "date": "2022-07-29T17:18:20.408Z",
+     "text": "congrats!! Miss you Peter!!",
+     "likes": 1,
+     "actor": {
+      "name": "Alison W.",
+      "url": "https://www.linkedin.com/in/alisonywu",
+      "position": "Program Manager | ex- Robinhood, Box"
+     }
+    }
+   ]
+  },
+  {
+   "kind": "post",
+   "id": "6331519838204370944",
+   "url": "https://www.linkedin.com/posts/peter-csiba_robinhood-now-on-web-activity-6331519838204370944-XTkM",
+   "date": "2017-11-01T15:59:23.378Z",
+   "text": "Today, we announced we passed three million users, $100 billion in transactions, as well as Robinhood for Web, featuring powerful research and discovery tools so people can make better-informed investment decisions.",
+   "likes": 47,
+   "commentsCount": 4,
+   "shares": 0,
+   "images": [],
+   "videoUrl": null,
+   "repostOf": {
+    "author": "Robinhood",
+    "username": null,
+    "url": "https://www.linkedin.com/posts/robinhood_robinhood-now-on-web-activity-6331499800114053120-vcv2",
+    "text": "Robinhood, Now on Web. https://lnkd.in/e_SZuMi"
+   },
+   "comments": [
+    {
+     "id": "6331557283562164225",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6331519838204370944?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6331519838204370944%2C6331557283562164225%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286331557283562164225%2Curn%3Ali%3Aactivity%3A6331519838204370944%29",
+     "postId": "6331519838204370944",
+     "date": "2017-11-01T18:28:11.048Z",
+     "text": "nem zle",
+     "likes": 2,
+     "actor": {
+      "name": "Michal Simkovic",
+      "url": "https://www.linkedin.com/in/musho",
+      "position": "Head of Design at Mercor"
+     }
+    },
+    {
+     "id": "6331616359658594305",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6331519838204370944?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6331519838204370944%2C6331616359658594305%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286331616359658594305%2Curn%3Ali%3Aactivity%3A6331519838204370944%29",
+     "postId": "6331519838204370944",
+     "date": "2017-11-01T22:22:55.888Z",
+     "text": "So, when are you entering Europe?",
+     "likes": 4,
+     "actor": {
+      "name": "Viktor Seč",
+      "url": "https://www.linkedin.com/in/viktorsec",
+      "position": "Design System Engineer at Vacuumlabs"
+     }
+    },
+    {
+     "id": "6331725944549629952",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6331519838204370944?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6331519838204370944%2C6331725944549629952%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286331725944549629952%2Curn%3Ali%3Aactivity%3A6331519838204370944%29",
+     "postId": "6331519838204370944",
+     "date": "2017-11-02T05:38:22.961Z",
+     "text": "Congrats",
+     "likes": 1,
+     "actor": {
+      "name": "Vincent Touquet",
+      "url": "https://www.linkedin.com/in/vincenttouquet",
+      "position": "Business Development Manager at HitHorizons.com"
+     }
+    },
+    {
+     "id": "6331955351134568448",
+     "url": "https://www.linkedin.com/feed/update/urn:li:activity:6331519838204370944?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A6331519838204370944%2C6331955351134568448%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%286331955351134568448%2Curn%3Ali%3Aactivity%3A6331519838204370944%29",
+     "postId": "6331519838204370944",
+     "date": "2017-11-02T20:49:57.753Z",
+     "text": "Love the user experience, nice product",
+     "likes": 0,
+     "actor": {
+      "name": "Patrice Calligaris",
+      "url": "https://www.linkedin.com/in/patricecalligaris",
+      "position": "UX Lead | Design Manager - Aligning teams around quality, goals, and user needs."
+     }
+    }
+   ]
+  }
+ ],
+ "orphanComments": []
+}

@@ -765,6 +765,7 @@ def header_markup() -> str:
       <a class="site-name" href="/">Peter Csiba</a>
       <nav aria-label="Main navigation">
         <a href="/featured/its-a-people-problem-not-a-tech-problem/">⭐ Featured</a>
+        <a href="/#thinking">Thinking</a>
         <a href="/#archive">Archive</a>
         <a href="https://blog.petercsiba.com/">Current writing</a>
         <a href="/#about">About</a>
@@ -876,8 +877,28 @@ def page_html(entry: dict, content: Tag, language: str, all_entries: list[dict])
 """
 
 
-def render_index(entries: list[dict]) -> str:
-    indexed = [entry for entry in entries if entry.get("index", True)]
+RECENT_START = "<!-- recent-writing:start -->"
+RECENT_END = "<!-- recent-writing:end -->"
+
+
+def extract_recent_writing(page: str) -> str:
+    for start_token, end_token in [
+        (RECENT_START, RECENT_END),
+        ("<!-- linkedin-archive:start -->", "<!-- linkedin-archive:end -->"),
+    ]:
+        if start_token in page and end_token in page:
+            begin = page.index(start_token)
+            finish = page.index(end_token, begin) + len(end_token)
+            block = page[begin:finish]
+            return block.replace("<!-- linkedin-archive:start -->", RECENT_START).replace("<!-- linkedin-archive:end -->", RECENT_END)
+    return RECENT_START + "\n" + RECENT_END
+
+
+def render_index(entries: list[dict], recent_writing: str | None = None) -> str:
+    indexed = [
+        entry for entry in entries
+        if entry.get("index", True) and 2009 <= int(entry["sort_date"][:4]) <= 2017
+    ]
     indexed.sort(key=lambda entry: (entry["sort_date"], entry["title"]), reverse=True)
     groups = []
     current_year = None
@@ -895,14 +916,20 @@ def render_index(entries: list[dict]) -> str:
         else:
             date_label = entry.get("date", year)
             kind_label = f'<span class="entry-kind">{html.escape(entry["kind"])}</span>'
+        source_label = '<span class="entry-source">csip.sk</span>'
         groups.append(
             f'        <li><a href="/{entry["path"]}">{html.escape(entry["title"])}</a>'
-            f'<span class="entry-date">{kind_label}{html.escape(date_label)}</span></li>'
+            f'<span class="entry-date">{kind_label}{source_label}{html.escape(date_label)}</span></li>'
         )
     if current_year is not None:
         groups.append("      </ol>\n    </section>")
     archive = "\n".join(groups)
-    year_links = " ".join(
+
+    if recent_writing is None:
+        recent_writing = RECENT_START + "\n" + RECENT_END
+    recent_years = sorted({int(year) for year in re.findall(r'id="year-(\d{4})"', recent_writing)}, reverse=True)
+    recent_year_links = " ".join(f'<a href="#year-{year}">{year}</a>' for year in recent_years)
+    archive_year_links = " ".join(
         f'<a href="#year-{year}">{year}</a>' for year in archive_years(indexed)
     )
     post_count = sum(1 for entry in indexed if entry["kind"] == "Blog")
@@ -940,12 +967,22 @@ def render_index(entries: list[dict]) -> str:
       </div>
     </section>
 
+    <section id="thinking" class="archive thinking-archive">
+      <div class="archive-heading">
+        <p class="eyebrow">2021–2027 · Podcast, Substack, dev.to, Medium &amp; LinkedIn</p>
+        <h2>Thinking by Artisanal Writing</h2>
+        <p>Essays, notes, and longer thoughts from recent years, newest first.</p>
+        <nav class="year-nav" aria-label="Jump to recent writing year"><!-- recent-year-nav:start -->{recent_year_links}<!-- recent-year-nav:end --></nav>
+      </div>
+{recent_writing}
+    </section>
+
     <section id="archive" class="archive">
       <div class="archive-heading">
-        <p class="eyebrow">The archive · 2009–2017</p>
-        <h2>Writing &amp; projects</h2>
-        <p>{post_count} blog posts, projects, and study notes in Slovak and English, newest first.</p>
-        <nav class="year-nav" aria-label="Jump to year">{year_links}</nav>
+        <p class="eyebrow">csip.sk · 2009–2017</p>
+        <h2>Archive</h2>
+        <p>{post_count} blog posts plus projects and studies in Slovak and English, newest first.</p>
+        <nav class="year-nav" aria-label="Jump to archive year">{archive_year_links}</nav>
       </div>
 {archive}
     </section>
@@ -1032,6 +1069,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .archive-list li > a:hover { color: var(--link); text-decoration: underline; }
 .entry-date { flex: none; color: var(--muted); font-size: 13px; white-space: nowrap; }
 .entry-kind { display: inline-block; margin-right: 7px; padding: 1px 6px; color: var(--link); background: var(--tint); border-radius: 4px; font-size: 11px; line-height: 1.4; }
+.entry-source { display: inline-block; margin-right: 7px; padding: 1px 6px; color: #555; background: #eef1f4; border-radius: 4px; font-size: 11px; font-weight: 500; line-height: 1.4; }
 .page-main { padding-top: 28px; }
 .breadcrumbs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 34px; color: var(--muted); font-size: 13px; }
 .breadcrumbs a { color: var(--muted); text-decoration: none; }
@@ -1102,23 +1140,23 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .interview-kicker { margin: 0 0 10px; color: var(--link); font-size: 12px; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
 .interview-masthead-name { margin: 0; color: var(--muted); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; }
 .interview-masthead h1 { margin: 16px auto 12px; max-width: 900px; color: var(--ink-strong); font-family: var(--font-serif); font-size: clamp(38px, 6vw, 62px); font-weight: 400; line-height: 1.08; letter-spacing: -.02em; }
-.interview-standfirst { margin: 0 auto 22px; max-width: 720px; font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.55; color: #444; }
+.interview-standfirst { margin: 0 auto 22px; max-width: 720px; font-family: var(--font-sans); font-size: 19px; line-height: 1.6; color: #444; }
 .interview-byline { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
 .interview-episode-links a { color: var(--link); text-decoration: none; }
 .interview-episode-links a:hover { color: var(--accent); text-decoration: underline; }
-.interview-body { margin: 36px 0 44px; column-count: 2; column-gap: 52px; column-rule: 1px solid var(--line); font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.72; hyphens: auto; }
-.interview-body p { margin: 0 0 1.15em; break-inside: avoid; }
-.interview-body h2 { column-span: all; margin: 34px 0 22px; padding: 14px 0; color: var(--ink-strong); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-family: var(--font-serif); font-size: 27px; font-weight: 400; letter-spacing: .03em; text-align: center; text-transform: uppercase; }
-.interview-question { color: var(--ink-strong); font-family: var(--font-sans); font-weight: 600; break-after: avoid; }
+.interview-embed { margin: 28px auto 34px; max-width: 860px; aspect-ratio: 16 / 9; }
+.interview-embed iframe { width: 100%; height: 100%; display: block; border: 0; border-radius: 6px; }
+.interview-body { margin: 36px auto 44px; max-width: 768px; font-family: var(--font-sans); font-size: 18px; line-height: 1.72; }
+.interview-body p { margin: 0 0 1.25em; }
+.interview-body h2 { margin: 40px 0 20px; padding-top: 20px; color: var(--ink-strong); border-top: 1px solid var(--line); font-family: var(--font-sans); font-size: 25px; font-weight: 600; line-height: 1.3; letter-spacing: 0; }
+.interview-question { margin-top: 28px; color: var(--ink-strong); font-family: var(--font-sans); font-size: 19px; font-weight: 600; line-height: 1.5; break-after: avoid; }
 .question-mark { margin-right: 6px; color: var(--accent); }
-.speaker { color: var(--link); font-family: var(--font-sans); font-size: .82em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
-.lead-paragraph::first-letter { float: left; padding: 5px 9px 0 0; color: var(--link); font-family: var(--font-serif); font-size: 3.4em; line-height: .82; }
+.speaker { color: var(--link); font-family: var(--font-sans); font-size: .88em; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
 @media (max-width: 900px) {
   .article-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .article-aside { position: static; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .aside-card { margin-bottom: 0; }
   .archive-links { grid-column: 1 / -1; }
-  .interview-body { column-count: 1; column-rule: none; }
 }
 @media (max-width: 640px) {
   .shell-wide, .shell-narrow { width: min(calc(100% - 28px), 768px); }
@@ -1142,6 +1180,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .featured-strip h2 { font-size: 29px; }
   .interview-masthead h1 { font-size: 35px; }
   .interview-standfirst { font-size: 18px; }
+  .interview-body { font-size: 17px; }
+  .interview-question { font-size: 18px; }
   .interview-byline { flex-direction: column; }
 }
 @media print {
@@ -1211,7 +1251,7 @@ def featured_body_html() -> str:
 def featured_card_html() -> str:
     standfirst = html.escape(featured_blocks()[0])
     return f"""    <section class="featured-strip" aria-labelledby="featured-heading">
-      <p class="featured-label"><span class="featured-star" aria-hidden="true">⭐</span> Featured interview · Transformational Blueprints</p>
+      <p class="featured-label"><span class="featured-star" aria-hidden="true">⭐</span> Featured interview · Transformational Blueprints <span class="entry-source">Podcast</span></p>
       <h2 id="featured-heading"><a href="/{FEATURED['path']}">{html.escape(FEATURED['title'])}</a></h2>
       <p class="featured-standfirst">{standfirst}</p>
       <p class="featured-links">As told to Mario · <a href="/{FEATURED['path']}">Read the interview →</a> · {featured_links_html()}</p>
@@ -1245,6 +1285,9 @@ def write_featured() -> None:
       <p class="interview-standfirst">{standfirst}</p>
       <p class="interview-byline"><span>{html.escape(featured_blocks()[1])}</span><span class="interview-episode-links">{featured_links_html()}</span></p>
     </section>
+    <div class="interview-embed">
+      <iframe src="https://www.youtube-nocookie.com/embed/spuVLGlbors" title="It’s a people problem, not a tech problem — Transformational Blueprints" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
     <article class="interview-body">
 {body}
     </article>
@@ -1317,7 +1360,8 @@ def build(skip_assets: bool = False) -> list[dict]:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(page_html(entry, content, language, entries), encoding="utf-8")
         generated.append(entry)
-    (ROOT / "index.html").write_text(render_index(generated), encoding="utf-8")
+    existing_index = (ROOT / "index.html").read_text(encoding="utf-8")
+    (ROOT / "index.html").write_text(render_index(generated, extract_recent_writing(existing_index)), encoding="utf-8")
     (ROOT / "style.css").write_text(STYLE, encoding="utf-8")
     write_legacy_redirect("clanky", "/#archive", "the writing archive")
     write_legacy_redirect("about", "/#about", "About Peter")
@@ -1382,8 +1426,9 @@ def generate_report(entries: list[dict], asset_map: dict, failures: list) -> Non
 
 def audit() -> bool:
     entries = read_json(POSTS_INVENTORY, []) + read_json(LEGACY_INVENTORY, [])
-    pages = [ROOT / entry["path"] / "index.html" for entry in entries]
-    pages.extend([
+    pages = {ROOT / entry["path"] / "index.html" for entry in entries}
+    pages.update(ROOT.glob("20*/**/index.html"))
+    pages.update([
         ROOT / "index.html",
         ROOT / FEATURED["path"] / "index.html",
         ROOT / "featured" / "index.html",
@@ -1391,11 +1436,18 @@ def audit() -> bool:
         ROOT / "clanky" / "index.html",
     ])
     errors = []
-    for target in pages:
+    for target in sorted(pages):
         if not target.exists():
             errors.append(f"Missing generated page: {target.relative_to(ROOT)}")
             continue
-        soup = BeautifulSoup(target.read_text(encoding="utf-8"), "html.parser")
+        raw_html = target.read_text(encoding="utf-8")
+        soup = BeautifulSoup(raw_html, "html.parser")
+        if "data/linkedin/posts.json" in raw_html:
+            errors.append(f"Ledger file exposed in page: {target.relative_to(ROOT)}")
+        if "linkedin-to-blog.py" in raw_html and soup.select_one(".entry-content"):
+            body_text = soup.select_one(".entry-content").get_text("\n")
+            if re.search(r"(?m)^\s*\*\s", body_text) or "***" in body_text:
+                errors.append(f"Unrendered Markdown bullet/separator in {target.relative_to(ROOT)}")
         for link in soup.find_all("link", href=True):
             value = link["href"]
             if value.startswith(("http://", "https://", "//")):
@@ -1438,7 +1490,7 @@ def audit() -> bool:
         for error in errors:
             log("- " + error)
         return False
-    log(f"AUDIT OK: {len(entries)} generated pages; local links resolve; no Wayback asset dependencies")
+    log(f"AUDIT OK: {len(pages)} generated pages; local links resolve; no Wayback asset dependencies")
     return True
 
 

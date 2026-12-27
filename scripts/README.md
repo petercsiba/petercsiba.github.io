@@ -31,6 +31,8 @@ PYTHONPATH=.cache/csip-migration-deps python3 scripts/migrate_csip.py audit
 
 Use `crawl-posts` or `crawl-legacy` instead of `crawl` to run only one inventory stage. `all` runs crawl, build, and audit. Pass `--text-only` to `all` for a text-only run.
 
+The older migration preserves the homepage's `<!-- recent-writing:start -->` / `<!-- recent-writing:end -->` block. `linkedin-to-blog.py` regenerates only that block and the recent year navigation, so `Thinking by Artisanal Writing` and the `csip.sk` Archive do not overwrite each other.
+
 Raw responses, inventories, asset mappings, and failure records live in the gitignored `.cache/csip/` directory. Every successful fetch is cached, so rebuilding does not redownload pages and completed assets. Delete only the relevant cache key if a fresh fetch is required.
 
 ## Internet Archive etiquette

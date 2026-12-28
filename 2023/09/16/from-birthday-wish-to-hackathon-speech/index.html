@@ -1,224 +1,214 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>From birthday wish to hackathon: Speech to Excel | Peter Csiba</title>
-  <meta name="description" content="Humans create myths — and in software engineering we have the mythical concept of a 10x Engineer. For this blog, the key takeaway is the feeling of having superpowers. When I started to pair-programing with my team of 10 opened chrome tabs of GPT experts — really felt like a 10x engineer.">
-  <link rel="canonical" href="https://www.petercsiba.com/2023/09/16/from-birthday-wish-to-hackathon-speech/">
-  <link rel="icon" type="image/x-icon" href="../../../../images/favicon.ico">
-  <link rel="stylesheet" href="../../../../style.css">
+<head><link href="../../../../images/favicon-pc.svg" rel="icon" type="image/svg+xml"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>From birthday wish to hackathon: Speech to Excel | Peter Csiba</title>
+<meta content="Humans create myths — and in software engineering we have the mythical concept of a 10x Engineer. For this blog, the key takeaway is the feeling of having superpowers. When I started to pair-programing with my team of 10 opened chrome tabs of GPT experts — really felt like a 10x engineer." name="description"/>
+<link href="https://www.petercsiba.com/2023/09/16/from-birthday-wish-to-hackathon-speech/" rel="canonical"/>
+
+<link href="../../../../style.css" rel="stylesheet"/>
 </head>
 <body>
-  <header class="site-header">
-    <div class="shell-wide header-row">
-      <a class="site-name" href="/">Peter Csiba</a>
-      <nav aria-label="Main navigation">
-        <a href="/#archive">Archive</a>
-        <a href="https://blog.petercsiba.com/">Current writing</a>
-        <a href="/#about">About</a>
-      </nav>
-    </div>
-  </header>
-  <main class="shell-wide page-main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a><span>›</span><a href="/#year-2023">2023</a><span>›</span><span>Writing</span>
-    </nav>
-    <div class="article-layout">
-      <article class="article-main">
-        <header class="entry-header">
-          <p class="entry-meta"><span class="kind-label">Writing</span> · <time>Sep 16, 2023</time> · <a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Substack ↗</a></p>
-          <h1>From birthday wish to hackathon: Speech to Excel</h1>
-        </header>
-        <div class="entry-content">
-
+<header class="site-header">
+<div class="shell-wide header-row">
+<a class="site-name" href="/">Peter Csiba</a>
+<nav aria-label="Main navigation">
+<a href="/#thinking">Thinking</a><a href="/#archive">Archive</a>
+<a href="https://blog.petercsiba.com/">Current writing</a>
+<a href="/#about">About</a>
+</nav>
+</div>
+</header>
+<main class="shell-wide page-main">
+<nav aria-label="Breadcrumb" class="breadcrumbs">
+<a href="/">Home</a><span>›</span><a href="/#year-2023">2023</a><span>›</span><span>Writing</span>
+</nav>
+<div class="article-layout">
+<article class="article-main">
+<header class="entry-header">
+<p class="entry-meta"><span class="kind-label">Writing</span> · <time>Sep 16, 2023</time> · <a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Substack ↗</a></p>
+<h1>From birthday wish to hackathon: Speech to Excel</h1>
+</header>
+<div class="entry-content">
 <p class="original-source"><strong>Original source:</strong> This article was first published on <a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Unsupervised Journey (Substack)</a>. <em>OR the story how I get to feel like a 10x engineer</em></p>
-
 <h2>TLDR</h2>
 <p>Humans create myths — and in software engineering we have the mythical concept of a “<a href="http://simplethread.com/the-10x-programme…">10x Engineer</a>”. It simply defines as a</p>
 <pre><code>“developer 10x more productive than most other competent developers”.</code></pre>
 <p>For this blog, the key takeaway is the feeling of having superpowers. When I started to pair-programing with my team of 10 opened chrome tabs of GPT experts — really felt like a 10x engineer.</p>
 <figure>
-  <img src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-01.webp" alt="10x engineer" loading="lazy">
+<img alt="10x engineer" loading="lazy" src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-01.webp"/>
 </figure>
 <p>Why this feeling? Cause you feel like you <strong>can</strong> <strong>fly</strong> — which is even better than <strong>actually</strong> <strong>flying</strong>. You just know there is no integration abyss you cannot overcome, that even the most mundane data translations would be a swift layover, or there ain’t a stack trace deep enough you can’t climb (with the 100K token models especially). Just knowing this for a fact gets you so much dopamine.</p>
 <p>WOW</p>
 <p>This blogpost is the story of how that happened for me, sharing my usual prototyping workflow with type of prompts I do for insights.</p>
-
 <h2>Prosaic Intro which you can skip</h2>
 <p>This engineering project had an unlikely start — a long-weekend coinciding with my spouses birthday:</p>
 <figure>
-  <img src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-02.webp" alt="Selected Inference Job Image" loading="lazy">
-  <figcaption>Homer disappear. Source: SDXL prompt</figcaption>
+<img alt="Selected Inference Job Image" loading="lazy" src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-02.webp"/>
+<figcaption>Homer disappear. Source: SDXL prompt</figcaption>
 </figure>
 <ul>
-  <li><strong>She:</strong> For my wish, you know Peter, you a pretty good engineer …</li>
-  <li><strong>Me:</strong> [#homerdisappear]</li>
-  <li><strong>She:</strong> … and there is this thing I keep mentioning …</li>
-  <li><strong>Me:</strong> [#intensifies]</li>
-  <li><strong>She:</strong> … you remember when I was doing that annoying meeting note-taking work and you made this magic tool to transcribe it through GCP some years ago?</li>
-  <li><strong>Me:</strong> Yep, it didn’t quite work.</li>
-  <li><strong>She:</strong> Well, I heard the tools got better, while my problem is also more painful. I go to many events returning with my brain buzzing with all the conversations. And you know how much I care about relationships — so I obviously want to follow up next-day. But only if I would remember what we talked about.</li>
-  <li><strong>Me:</strong> Hmm, maybe we can automate that. What would you like?</li>
-  <li><strong>She:</strong> I would like to have something like the partners at my firm — an assistant they can just call and do the information organization for them. Maybe I record something and that ChatGPT summarize it.</li>
+<li><strong>She:</strong> For my wish, you know Peter, you a pretty good engineer …</li>
+<li><strong>Me:</strong> [#homerdisappear]</li>
+<li><strong>She:</strong> … and there is this thing I keep mentioning …</li>
+<li><strong>Me:</strong> [#intensifies]</li>
+<li><strong>She:</strong> … you remember when I was doing that annoying meeting note-taking work and you made this magic tool to transcribe it through GCP some years ago?</li>
+<li><strong>Me:</strong> Yep, it didn’t quite work.</li>
+<li><strong>She:</strong> Well, I heard the tools got better, while my problem is also more painful. I go to many events returning with my brain buzzing with all the conversations. And you know how much I care about relationships — so I obviously want to follow up next-day. But only if I would remember what we talked about.</li>
+<li><strong>Me:</strong> Hmm, maybe we can automate that. What would you like?</li>
+<li><strong>She:</strong> I would like to have something like the partners at my firm — an assistant they can just call and do the information organization for them. Maybe I record something and that ChatGPT summarize it.</li>
 </ul>
-
 <h2>Lets get started</h2>
 <figure>
-  <img src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-03.webp" alt="Challenge Accepted" loading="lazy">
-  <figcaption>Source: Internet culture</figcaption>
+<img alt="Challenge Accepted" loading="lazy" src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-03.webp"/>
+<figcaption>Source: Internet culture</figcaption>
 </figure>
 <p>First, lets just try what’s out there for our task:</p>
 <ul>
-  <li><strong>Input:</strong> A voice memo recording as mp4</li>
-  <li><strong>Output:</strong> Excel row for each person with contact notes as columns</li>
+<li><strong>Input:</strong> A voice memo recording as mp4</li>
+<li><strong>Output:</strong> Excel row for each person with contact notes as columns</li>
 </ul>
 <p>I like to get my hands dirty right away — to better understand the problem. Having not much expertise Google suggests using OpenAI Whisper for transcription, so I check their API, which looks modern, therefore I just <strong>write</strong> a short script and call it (Note: I tried to <strong>generate</strong> it but ChatGPT from 2021 didn’t know the ChatGPT API from 2023).</p>
 <p>Running the script yielded “fileformat not supported”. WTF OpenAI, your docs say you support .mp4. I guess you move so fast that your docs are already outdated! Luckily, I can just use <strong>ffmpeg</strong> to convert to mp3. Now it indeed works pretty well!</p>
 <p>Next I take that output and prompt: “Given the transcript, generate these 10 columns defined as follow” — slowly the response reveals what I was looking for and I am feeling like done:</p>
 <ul>
-  <li><strong>Me:</strong> “Hey honey, look here is your present”.</li>
-  <li><strong>She:</strong> Oh nice! How can I do it myself?</li>
-  <li><strong>Me:</strong> Oh you can just send it to your computer, run this python script, you get a csv, and in your excel you just import special → add row and you done. Dead simple.</li>
-  <li><strong>She:</strong> [not a happy face] — I mean this can be useful for other people too.</li>
+<li><strong>Me:</strong> “Hey honey, look here is your present”.</li>
+<li><strong>She:</strong> Oh nice! How can I do it myself?</li>
+<li><strong>Me:</strong> Oh you can just send it to your computer, run this python script, you get a csv, and in your excel you just import special → add row and you done. Dead simple.</li>
+<li><strong>She:</strong> [not a happy face] — I mean this can be useful for other people too.</li>
 </ul>
 <figure>
-  <img src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-04.webp" alt="Dead simple" loading="lazy">
-  <figcaption><strong>Me:</strong> Honey, dead simple. <strong>She:</strong> are you serious? Source: SDXL Prompt</figcaption>
+<img alt="Dead simple" loading="lazy" src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-04.webp"/>
+<figcaption><strong>Me:</strong> Honey, dead simple. <strong>She:</strong> are you serious? Source: SDXL Prompt</figcaption>
 </figure>
 <p>One face is thousand words — so clearly I got to automate this.</p>
-
 <h2>Design work [technical]</h2>
 <p>TBH it’s been a LONG time since I built something ground up. I was thinking of having a simple domain, and something in AWS to run ffmpeg and GPT queries. I felt stuck — but luckily, I had my local expert at hand to figure it out alongside my good DevOps guru friend in town:</p>
 <ul>
-  <li><strong>Me:</strong> I need to build a system where users send an MP4, and they get an Excel file back via email.</li>
-  <li><strong>ChatGPT:</strong> Have you considered direct file uploads for a better user experience?</li>
-  <li><strong>Me:</strong> Developer ease is key for me, I don't want to host any servers.</li>
+<li><strong>Me:</strong> I need to build a system where users send an MP4, and they get an Excel file back via email.</li>
+<li><strong>ChatGPT:</strong> Have you considered direct file uploads for a better user experience?</li>
+<li><strong>Me:</strong> Developer ease is key for me, I don't want to host any servers.</li>
 </ul>
 <p>[cut for brevity, see appendix]</p>
-
 <h2>Design Review</h2>
 <p>They alerted me that ChatGPT is a like a highschooler — so lets spend some effort reviewing the resulting design.</p>
 <figure>
-  <img src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-05.webp" alt="Design review" loading="lazy">
+<img alt="Design review" loading="lazy" src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-05.webp"/>
 </figure>
 <p>I reviewed our requirements:</p>
 <ol>
-  <li>recording voice [up to 20 minutes]</li>
-  <li>run transcription [up to a minute]</li>
-  <li>run customized gpt prompt [up to a minute]</li>
-  <li>send the structured output</li>
-  <li>served in cloud</li>
+<li>recording voice [up to 20 minutes]</li>
+<li>run transcription [up to a minute]</li>
+<li>run customized gpt prompt [up to a minute]</li>
+<li>send the structured output</li>
+<li>served in cloud</li>
 </ol>
 <p>Recognizing that from these, only part 3 is our “core custom business logic”. Ideally, part 3 is the only part we need to develop ourself. The other parts of 1, 2, 4, 5 can be hopefully re-used from the wild.</p>
 <p>The design would be then:</p>
 <ul>
-  <li>having Apple voice memos to record</li>
-  <li>will get that to cloud via <strong>email w/ attachment → lambda → email</strong></li>
-  <li>the 2, 3, 4 logic would be served out of that lambda</li>
+<li>having Apple voice memos to record</li>
+<li>will get that to cloud via <strong>email w/ attachment → lambda → email</strong></li>
+<li>the 2, 3, 4 logic would be served out of that lambda</li>
 </ul>
 <p>What I liked:</p>
 <ul>
-  <li>it was really minimalistic,</li>
-  <li>plus the entire thing can be processed <strong>asynchronously</strong> (with retries)</li>
-  <li>without any need of frontend or a server.</li>
-  <li>AND lastly easy to explain: it’s like sending your secretary a voicemail.</li>
+<li>it was really minimalistic,</li>
+<li>plus the entire thing can be processed <strong>asynchronously</strong> (with retries)</li>
+<li>without any need of frontend or a server.</li>
+<li>AND lastly easy to explain: it’s like sending your secretary a voicemail.</li>
 </ul>
-
 <h2>Implementation — The birth of a 10x Engineer</h2>
 <figure>
-  <img src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-06.webp" alt="Selected Inference Job Image" loading="lazy">
-  <figcaption>Gaining superpowers navigating the wilderness. Source: SDXL</figcaption>
+<img alt="Selected Inference Job Image" loading="lazy" src="../../../../images/2023/from-birthday-wish-to-hackathon-speech/body-06.webp"/>
+<figcaption>Gaining superpowers navigating the wilderness. Source: SDXL</figcaption>
 </figure>
 <p><strong>&lt;history-time&gt;</strong> Back to my elementary school times. I still remember the thrill when I was learning to code — it was kinda like discovering legos on steroids — as you could build out your ideas quite well.</p>
 <p>After my university, with me entering the workforce, there was always the tradeoff between my childish builder passion and our business needs. Slowly, coding become more of “work which needs to get done”. <strong>&lt;/history-time&gt;</strong></p>
 <p>At present time — prototyping with AI agents is like coding on steroids again. Or how my friend said it: “it’s just much closer to speed of thought”.</p>
 <p>For the prototype implementation itself, I would say 85% of the coding job was automated. The job was split so that AI agents wrote most of the logic — while I brought in the intent, supervision and maybe most importantly clicking the right buttons. See Appendix for details.</p>
-
 <h2>Conclusion</h2>
 <p>Great job us — we got what we wanted!</p>
 <p>But the true learning here is from the <strong>process</strong> we went through, and not he <strong>solution</strong> we created. Here we become <strong>trailblazers</strong> and not just mere <strong>hikers</strong> following a path. We got dropped at a random spot in the wild, and using magical tools we made our own path. Going through this Unsupervised Journey we gained confidence so we can blazer our paths repeatedly.</p>
 <p>So I encourage you too, go embark on a side project for your dear, and learn to fly with those AI agents.</p>
 <pre><code>== THE END ==</code></pre>
-
 <h3>Appendix 1: Rest of the design discussion</h3>
 <ul>
-  <li>[repeated] <strong>Me:</strong> Developer ease is key for me, I don't want to host any servers.</li>
-  <li><strong>ChatGPT:</strong> You could use SendGrid to process incoming emails and trigger a webhook. Let me break down the steps.</li>
-  <li><strong>Me:</strong> Tell me more about the email parsing.</li>
-  <li><strong>ChatGPT:</strong> SendGrid has an inbound parse feature. I can also suggest alternatives.</li>
-  <li><strong>Me:</strong> Hm, that's too much novelty for me to implement. Can we do the entire system in AWS?</li>
-  <li><strong>ChatGPT:</strong> You can set up the services like S3, SES, Lambda, and SQS, and I outlined the procedure.</li>
-  <li><strong>Me:</strong> Instead of Excel, how about a Google Sheet?</li>
-  <li><strong>ChatGPT:</strong> Use the Google Sheets API from Lambda. It allows creation, populating, and sharing.</li>
-  <li><strong>Me:</strong> Can I get a sample Python code for that?</li>
-  <li><strong>ChatGPT:</strong> Sure, I've provided an outline for authenticating, creating sheets, populating from CSV, and sharing with users.</li>
-  <li><strong>Me:</strong> Please summarize the discussed design in bullet points ordered by the user experience.</li>
+<li>[repeated] <strong>Me:</strong> Developer ease is key for me, I don't want to host any servers.</li>
+<li><strong>ChatGPT:</strong> You could use SendGrid to process incoming emails and trigger a webhook. Let me break down the steps.</li>
+<li><strong>Me:</strong> Tell me more about the email parsing.</li>
+<li><strong>ChatGPT:</strong> SendGrid has an inbound parse feature. I can also suggest alternatives.</li>
+<li><strong>Me:</strong> Hm, that's too much novelty for me to implement. Can we do the entire system in AWS?</li>
+<li><strong>ChatGPT:</strong> You can set up the services like S3, SES, Lambda, and SQS, and I outlined the procedure.</li>
+<li><strong>Me:</strong> Instead of Excel, how about a Google Sheet?</li>
+<li><strong>ChatGPT:</strong> Use the Google Sheets API from Lambda. It allows creation, populating, and sharing.</li>
+<li><strong>Me:</strong> Can I get a sample Python code for that?</li>
+<li><strong>ChatGPT:</strong> Sure, I've provided an outline for authenticating, creating sheets, populating from CSV, and sharing with users.</li>
+<li><strong>Me:</strong> Please summarize the discussed design in bullet points ordered by the user experience.</li>
 </ul>
-
 <h3>Appendix 2: List of AI agent Chat Threads</h3>
 <ul>
-  <li>Setup a new domain (should have used Namecheap)</li>
-  <li>Emails to katka.ai redirected</li>
-  <li>Convert Audio to MP3</li>
-  <li>SES Email Setup on AWS</li>
-  <li>Email Attachment from SES</li>
-  <li>Parse SES Email Attachments</li>
-  <li>Lambda function which can handle ffmpeg and Python code</li>
-  <li>CSV to XLS Conversion [stretch, didn’t happen]</li>
-  <li>Excel with Multiple Sheets [stretch, didn’t happen]</li>
-  <li>Convert Python objects to JSON</li>
-  <li>HTML code for this table</li>
-  <li>Sassy Follow-up style</li>
-  <li>Parsing Email Timestamps</li>
-  <li>Why this error in my lambda script? [a LONG thread indeed]</li>
-  <li>Email Alert on Lambda Failure.</li>
-  <li>Extract persons in the transcript</li>
+<li>Setup a new domain (should have used Namecheap)</li>
+<li>Emails to katka.ai redirected</li>
+<li>Convert Audio to MP3</li>
+<li>SES Email Setup on AWS</li>
+<li>Email Attachment from SES</li>
+<li>Parse SES Email Attachments</li>
+<li>Lambda function which can handle ffmpeg and Python code</li>
+<li>CSV to XLS Conversion [stretch, didn’t happen]</li>
+<li>Excel with Multiple Sheets [stretch, didn’t happen]</li>
+<li>Convert Python objects to JSON</li>
+<li>HTML code for this table</li>
+<li>Sassy Follow-up style</li>
+<li>Parsing Email Timestamps</li>
+<li>Why this error in my lambda script? [a LONG thread indeed]</li>
+<li>Email Alert on Lambda Failure.</li>
+<li>Extract persons in the transcript</li>
 </ul>
-
-        </div>
-        <div class="article-end">
-          <span></span>
-          <p>Thanks for reading. Originally published on <a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Unsupervised Journey (Substack)</a>.</p>
-        </div>
-      </article>
-      <aside class="article-aside" aria-label="Related information">
-        <div class="aside-card">
-          <h2>Original source</h2>
-          <p><a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Unsupervised Journey — Substack ↗</a></p>
-          <p>Published Sep 16, 2023</p>
-        </div>
-        <div class="aside-card author-card">
-          <img src="../../../../images/peter-profile.webp" alt="Peter Csiba">
-          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
-          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
-        </div>
-        <div class="aside-card">
-          <h2>From 2023</h2>
-          <ul>
-          <li><a href="/2023/10/31/ai-sketch-artist-can-it-really-learn/">AI Sketch Artist: Can it really learn any style?</a></li>
-          <li><a href="/2023/09/25/how-to-overcome-writers-block/">How to overcome Writer's Block</a></li>
-          <li><a href="/2023/09/14/unsupervised-journey/">Unsupervised Journey</a></li>
-          </ul>
-        </div>
-        <div class="aside-card archive-links">
-          <h2>Archive years</h2>
-          <p><a href="/#year-2024">2024</a> · <a href="/#year-2023">2023</a> · <a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
-          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
-        </div>
-      </aside>
-    </div>
-  </main>
-  <footer class="site-footer">
-    <div class="shell-wide footer-inner">
-      <span>© Peter Csiba</span>
-      <div class="footer-links">
-        <a href="/#archive">Archive</a>
-        <a href="https://blog.petercsiba.com/">Current writing</a>
-        <a href="https://github.com/petercsiba">GitHub</a>
-        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
-      </div>
-    </div>
-  </footer>
+</div>
+<div class="article-end published-footer">
+<span></span>
+<p><strong>Published</strong> Sep 16, 2023 on <a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Substack</a></p>
+</div>
+</article>
+<aside aria-label="Related information" class="article-aside">
+<div class="aside-card">
+<h2>Original source</h2>
+<p><a href="https://blog.petercsiba.com/p/from-birthday-wish-to-hackathon-speech">Unsupervised Journey — Substack ↗</a></p>
+<p>Published Sep 16, 2023</p>
+</div>
+<div class="aside-card author-card">
+<img alt="Peter Csiba" src="../../../../images/peter-profile-bobab-circle.webp"/>
+<p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+<p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+</div>
+<div class="aside-card">
+<h2>From 2023</h2>
+<ul>
+<li><a href="/2023/10/31/ai-sketch-artist-can-it-really-learn/">AI Sketch Artist: Can it really learn any style?</a></li>
+<li><a href="/2023/09/25/how-to-overcome-writers-block/">How to overcome Writer's Block</a></li>
+<li><a href="/2023/09/14/unsupervised-journey/">Unsupervised Journey</a></li>
+</ul>
+</div>
+<div class="aside-card archive-links">
+<h2>Archive years</h2>
+<p><a href="/#year-2024">2024</a> · <a href="/#year-2023">2023</a> · <a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+<p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+</div>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+<div class="shell-wide footer-inner">
+<span>© Peter Csiba</span>
+<div class="footer-links">
+<a href="/#archive">Archive</a>
+<a href="https://blog.petercsiba.com/">Current writing</a>
+<a href="https://github.com/petercsiba">GitHub</a>
+<a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+</div>
+</div>
+</footer>
 </body>
 </html>

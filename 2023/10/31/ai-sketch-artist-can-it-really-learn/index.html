@@ -1,142 +1,134 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Sketch Artist: Can it really learn any style? | Peter Csiba</title>
-  <meta name="description" content="With the obvious application of GenAI to reproduce a famous artists style — I wondered, if it can do the same for a local artist master like my dad.">
-  <link rel="canonical" href="https://www.petercsiba.com/2023/10/31/ai-sketch-artist-can-it-really-learn/">
-  <link rel="icon" type="image/x-icon" href="../../../../images/favicon.ico">
-  <link rel="stylesheet" href="../../../../style.css">
+<head><link href="../../../../images/favicon-pc.svg" rel="icon" type="image/svg+xml"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>AI Sketch Artist: Can it really learn any style? | Peter Csiba</title>
+<meta content="With the obvious application of GenAI to reproduce a famous artists style — I wondered, if it can do the same for a local artist master like my dad." name="description"/>
+<link href="https://www.petercsiba.com/2023/10/31/ai-sketch-artist-can-it-really-learn/" rel="canonical"/>
+
+<link href="../../../../style.css" rel="stylesheet"/>
 </head>
 <body>
-  <header class="site-header">
-    <div class="shell-wide header-row">
-      <a class="site-name" href="/">Peter Csiba</a>
-      <nav aria-label="Main navigation">
-        <a href="/#archive">Archive</a>
-        <a href="https://blog.petercsiba.com/">Current writing</a>
-        <a href="/#about">About</a>
-      </nav>
-    </div>
-  </header>
-  <main class="shell-wide page-main">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="/">Home</a><span>›</span><a href="/#year-2023">2023</a><span>›</span><span>Writing</span>
-    </nav>
-    <div class="article-layout">
-      <article class="article-main">
-        <header class="entry-header">
-          <p class="entry-meta"><span class="kind-label">Writing</span> · <time>Oct 31, 2023</time> · <a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Substack ↗</a></p>
-          <h1>AI Sketch Artist: Can it really learn any style?</h1>
-        </header>
-        <div class="entry-content">
-
+<header class="site-header">
+<div class="shell-wide header-row">
+<a class="site-name" href="/">Peter Csiba</a>
+<nav aria-label="Main navigation">
+<a href="/#thinking">Thinking</a><a href="/#archive">Archive</a>
+<a href="https://blog.petercsiba.com/">Current writing</a>
+<a href="/#about">About</a>
+</nav>
+</div>
+</header>
+<main class="shell-wide page-main">
+<nav aria-label="Breadcrumb" class="breadcrumbs">
+<a href="/">Home</a><span>›</span><a href="/#year-2023">2023</a><span>›</span><span>Writing</span>
+</nav>
+<div class="article-layout">
+<article class="article-main">
+<header class="entry-header">
+<p class="entry-meta"><span class="kind-label">Writing</span> · <time>Oct 31, 2023</time> · <a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Substack ↗</a></p>
+<h1>AI Sketch Artist: Can it really learn any style?</h1>
+</header>
+<div class="entry-content">
 <p class="original-source"><strong>Original source:</strong> This article was first published on <a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Unsupervised Journey (Substack)</a>. <em>Fine-tuning my dads caricature style</em></p>
-
 <p>With the obvious application of GenAI to reproduce a famous artists style — I wondered, if it can do the same for a local artist master like my dad. Although his art dataset is somehow available on the public Internet — it isn’t labelled well for the general model to reproduce it.</p>
-
 <h2>Plan — or not</h2>
 <p>Having a true Unsupervised Journey spirit, I have developed this bullet proof plan:</p>
 <ol>
-  <li><strong>Try:</strong> Lets just do something, I heard OpenJourney works ok.</li>
-  <li><strong>Feedback:</strong> See how it looks</li>
-  <li><strong>Iterate:</strong> Start over with the extended knowledge</li>
+<li><strong>Try:</strong> Lets just do something, I heard OpenJourney works ok.</li>
+<li><strong>Feedback:</strong> See how it looks</li>
+<li><strong>Iterate:</strong> Start over with the extended knowledge</li>
 </ol>
-
 <h3>Step 1: Lets just try something</h3>
 <p>Google: “Use OpenJourney”, click on first non-advertisment link and try some prompts like</p>
 <ul>
-  <li>“lionel messi”</li>
-  <li>“a caricature drawing of lionel messi”</li>
-  <li>IF I would continue for two more hours, I could get the third picture. But I didn’t.</li>
+<li>“lionel messi”</li>
+<li>“a caricature drawing of lionel messi”</li>
+<li>IF I would continue for two more hours, I could get the third picture. But I didn’t.</li>
 </ul>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-01.webp" alt="OpenJourneyV4 generated" loading="lazy">
-  <figcaption>Source: OpenJourneyV4 generated in LeapAI</figcaption>
+<img alt="OpenJourneyV4 generated" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-01.webp"/>
+<figcaption>Source: OpenJourneyV4 generated in LeapAI</figcaption>
 </figure>
 <p>TLDR — it was somewhat promising — but I wanted to get closer to my fathers mastery:</p>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-02.webp" alt="Scanned playing cards" loading="lazy">
-  <figcaption>Source: Scanned playing cards from viktorio.sk</figcaption>
+<img alt="Scanned playing cards" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-02.webp"/>
+<figcaption>Source: Scanned playing cards from viktorio.sk</figcaption>
 </figure>
 <p>The difference to the generated pictures is obvious. For example you can see there are many intricacies to be perfected, especially:</p>
 <ul>
-  <li>a more nuanced skin,</li>
-  <li>a stroke-detailed hair and</li>
-  <li>some funny object for the character (this is Ivan Miklos, a former finance minister of Slovakia).</li>
+<li>a more nuanced skin,</li>
+<li>a stroke-detailed hair and</li>
+<li>some funny object for the character (this is Ivan Miklos, a former finance minister of Slovakia).</li>
 </ul>
-
 <h3>Step 1: Take the idea of custom avatars</h3>
 <p>Back in spring, everyone was hyped about their AI-generated avatars. It is pretty cool — you upload 10-20 pictures of yourself and you could generate (almost) whatever pose you wanted. For example you being on a moon riding an unicorn or your next LinkedIn headshot.</p>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-03.webp" alt="AI avatars" loading="lazy">
-  <figcaption>Both <strong>Lensa</strong> and <strong>ToonMe</strong> are popular apps to spice up your online presence.</figcaption>
+<img alt="AI avatars" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-03.webp"/>
+<figcaption>Both <strong>Lensa</strong> and <strong>ToonMe</strong> are popular apps to spice up your online presence.</figcaption>
 </figure>
 <p>How this works under the hood? It’s essentially like teaching an adult artist on new knowledge. You repeatedly show the model new pictures of the new object (the person), and then you ask the model to draw it. On the neural network layer it essentially further trains the general model with a lower learning rate. This process is called <strong>fine-tuning</strong>, and that new knowledge can also be a new style.</p>
-
 <h3>Training the style</h3>
 <p>So now I have three problems:</p>
 <ul>
-  <li>Get the training data to teach the knowledge of dads mastery</li>
-  <li>Fine-tune OpenJourney</li>
-  <li>Generate outputs (and iterate on the above).</li>
+<li>Get the training data to teach the knowledge of dads mastery</li>
+<li>Fine-tune OpenJourney</li>
+<li>Generate outputs (and iterate on the above).</li>
 </ul>
 <p>For the first, it was kinda easy cause my dad gave a deck of cards in an uniform style of famous people in czechoslovakia. So I just went ahead, snapped pictures on my smartphone and voila!</p>
 <p>For the other two, luckily there are quite a few services doing model fine tuning for me. So I have tried LeapAI, LeonardoAI and RunwayAI — and after early results I have decided to commit to LeapAI.</p>
 <p>The process was roughly:</p>
 <ul>
-  <li>Hit Create New Model</li>
-  <li>Upload your sample images — 20 is enough
+<li>Hit Create New Model</li>
+<li>Upload your sample images — 20 is enough
     <ul>
-      <li>Wait for model finishing fine-tuning — that took about 30mins.</li>
-    </ul>
-  </li>
-  <li>Go to Playground and enter your prompt.</li>
+<li>Wait for model finishing fine-tuning — that took about 30mins.</li>
+</ul>
+</li>
+<li>Go to Playground and enter your prompt.</li>
 </ul>
 <pre><code>PRO TIP: Here, you should pick a well-known well-defined recent subject. Cause I first picked Albert Einstein first (who has no high-quality photo) and then Cristiano Ronaldo (and there are many very famous Ronaldo’s).</code></pre>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-04.webp" alt="Lionel Messi v1" loading="lazy">
-  <figcaption>Left: “Lionel Messi” using v1 model, Right: with more prompt tuning.</figcaption>
+<img alt="Lionel Messi v1" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-04.webp"/>
+<figcaption>Left: “Lionel Messi” using v1 model, Right: with more prompt tuning.</figcaption>
 </figure>
-
 <h3>Conclusion from the prototype</h3>
 <p>I was pumped that it looked pretty good for the first pass so I shared it with my brother and he said “wow”.</p>
 <p>But it was still far from the desire, and first the first Iteration I had a few ideas to improve:</p>
 <p><strong>Input images</strong></p>
 <ul>
-  <li>Use the good old scanner instead of my camera for consistent image quality</li>
-  <li>Crop pictures to 512x512, with faces only with cropped out backgrounds</li>
-  <li>Used 50 images instead of 20</li>
+<li>Use the good old scanner instead of my camera for consistent image quality</li>
+<li>Crop pictures to 512x512, with faces only with cropped out backgrounds</li>
+<li>Used 50 images instead of 20</li>
 </ul>
 <p><strong>Prompt engineering</strong></p>
 <ul>
-  <li>I have used ChatGPT to iterate on prompts. This ended up being more of a black magic than a scientific process as I ended up trying almost 100.</li>
-  <li>Inference parameters experimentation:
+<li>I have used ChatGPT to iterate on prompts. This ended up being more of a black magic than a scientific process as I ended up trying almost 100.</li>
+<li>Inference parameters experimentation:
     <ul>
-      <li>Steps: (more seemed to work better)</li>
-      <li>Temperature / Prompt strength (more variance in output)</li>
-      <li>#Images (more output, higher chances of success :D)</li>
-    </ul>
-  </li>
+<li>Steps: (more seemed to work better)</li>
+<li>Temperature / Prompt strength (more variance in output)</li>
+<li>#Images (more output, higher chances of success :D)</li>
 </ul>
-
+</li>
+</ul>
 <h3>Next Iteration: Consistent Data</h3>
 <p>My intent was to train portrait drawings, so I focused the input data to do that. These images were:</p>
 <ul>
-  <li>scanned at the same resolution, placement and cropping style (previously just camera pics).</li>
-  <li>manually post-processed (removed background, unnecessary parts, …)</li>
-  <li>scaled to 512x512 pixels which is the same resolution as the base models are trained on</li>
+<li>scanned at the same resolution, placement and cropping style (previously just camera pics).</li>
+<li>manually post-processed (removed background, unnecessary parts, …)</li>
+<li>scaled to 512x512 pixels which is the same resolution as the base models are trained on</li>
 </ul>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-05.webp" alt="Consistent data helps" loading="lazy">
-  <figcaption>We focus on faces, consistent data helps</figcaption>
+<img alt="Consistent data helps" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-05.webp"/>
+<figcaption>We focus on faces, consistent data helps</figcaption>
 </figure>
 <p>Lets now compare how much the underlying data helped to achieve our goals. We are using the same prompt “a photo of lionel messi” with the difference of our fine-tuned model — this was a STEP CHANGE. I got pumped.</p>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-06.webp" alt="Improved model" loading="lazy">
+<img alt="Improved model" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-06.webp"/>
 </figure>
-
 <h3>Next Iteration: Better prompts</h3>
 <p>Now, I best-effort tried to describe what I want to achieve. Most of the work was finding the right words for “caricature” (was “a caricature drawing of”) and my dads style (was “<strong>crosshatching</strong>”). The final prompts:</p>
 <pre><code>Positive: a caricature drawing of {person},
@@ -145,84 +137,81 @@ fits in frame, crosshatching, textured, fine strokes
 Negative: duplicate, malformed, color, mutated, jpeg artifacts,
 out of frame, digital, smooth</code></pre>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-07.webp" alt="Better prompts result" loading="lazy">
-  <figcaption>I mean, he missing fingers but face is pretty much there!</figcaption>
+<img alt="Better prompts result" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-07.webp"/>
+<figcaption>I mean, he missing fingers but face is pretty much there!</figcaption>
 </figure>
-
 <h3>Next Iteration: Parameter Tuning</h3>
 <p>TLDR; I just pretty much tried all parameter combination using a “binary search” process:</p>
 <ul>
-  <li>High-level best params
+<li>High-level best params
     <ul>
-      <li>Prompt strength (temperature): 4, 7, 10, 13, 16</li>
-      <li>Steps: 20, 30, 50, 70, 100 (NOTE: more steps takes longer)</li>
-    </ul>
-  </li>
-  <li>Narrow it down for the best combo — say it’s <strong>10</strong> strength and <strong>70</strong> steps then I would try:
+<li>Prompt strength (temperature): 4, 7, 10, 13, 16</li>
+<li>Steps: 20, 30, 50, 70, 100 (NOTE: more steps takes longer)</li>
+</ul>
+</li>
+<li>Narrow it down for the best combo — say it’s <strong>10</strong> strength and <strong>70</strong> steps then I would try:
     <ul>
-      <li>8, 9, 10, 11, 12 strengt</li>
-      <li>60, 65, 70, 75, 80 steps</li>
-    </ul>
-  </li>
+<li>8, 9, 10, 11, 12 strengt</li>
+<li>60, 65, 70, 75, 80 steps</li>
+</ul>
+</li>
 </ul>
 <pre><code>PRO TIP: Set the Seed parameter during experimentation to get deterministic and more comparable results. Also use as many output images as possible.</code></pre>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-08.webp" alt="Parameter tuning result" loading="lazy">
+<img alt="Parameter tuning result" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-08.webp"/>
 </figure>
-
 <h2>Oh, and wait what did my dad say? 🤪</h2>
 <p>Well, how should I tell my dad that machines are after his job which he is super-proud of?</p>
 <p>So I ended up ordering him a canvas print of the 32 soccer captains from last FIFA world cup and patiently waited for his call 😀</p>
 <figure>
-  <img src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-09.webp" alt="Canvas print" loading="lazy">
-  <figcaption>Source: Canva templates with my generated images</figcaption>
+<img alt="Canvas print" loading="lazy" src="../../../../images/2023/ai-sketch-artist-can-it-really-learn/body-09.webp"/>
+<figcaption>Source: Canva templates with my generated images</figcaption>
 </figure>
 <p>TLDR on response: Denial.</p>
 <p>So after text and images, I went onto exploring voice AI.</p>
-
-        </div>
-        <div class="article-end">
-          <span></span>
-          <p>Thanks for reading. Originally published on <a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Unsupervised Journey (Substack)</a>.</p>
-        </div>
-      </article>
-      <aside class="article-aside" aria-label="Related information">
-        <div class="aside-card">
-          <h2>Original source</h2>
-          <p><a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Unsupervised Journey — Substack ↗</a></p>
-          <p>Published Oct 31, 2023</p>
-        </div>
-        <div class="aside-card author-card">
-          <img src="../../../../images/peter-profile.webp" alt="Peter Csiba">
-          <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
-          <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
-        </div>
-        <div class="aside-card">
-          <h2>From 2023</h2>
-          <ul>
-          <li><a href="/2023/09/25/how-to-overcome-writers-block/">How to overcome Writer's Block</a></li>
-          <li><a href="/2023/09/16/from-birthday-wish-to-hackathon-speech/">From birthday wish to hackathon: Speech to Excel</a></li>
-          <li><a href="/2023/09/14/unsupervised-journey/">Unsupervised Journey</a></li>
-          </ul>
-        </div>
-        <div class="aside-card archive-links">
-          <h2>Archive years</h2>
-          <p><a href="/#year-2024">2024</a> · <a href="/#year-2023">2023</a> · <a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
-          <p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
-        </div>
-      </aside>
-    </div>
-  </main>
-  <footer class="site-footer">
-    <div class="shell-wide footer-inner">
-      <span>© Peter Csiba</span>
-      <div class="footer-links">
-        <a href="/#archive">Archive</a>
-        <a href="https://blog.petercsiba.com/">Current writing</a>
-        <a href="https://github.com/petercsiba">GitHub</a>
-        <a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
-      </div>
-    </div>
-  </footer>
+</div>
+<div class="article-end published-footer">
+<span></span>
+<p><strong>Published</strong> Oct 31, 2023 on <a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Substack</a></p>
+</div>
+</article>
+<aside aria-label="Related information" class="article-aside">
+<div class="aside-card">
+<h2>Original source</h2>
+<p><a href="https://blog.petercsiba.com/p/ai-sketch-artist-can-it-really-learn">Unsupervised Journey — Substack ↗</a></p>
+<p>Published Oct 31, 2023</p>
+</div>
+<div class="aside-card author-card">
+<img alt="Peter Csiba" src="../../../../images/peter-profile-bobab-circle.webp"/>
+<p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
+<p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
+</div>
+<div class="aside-card">
+<h2>From 2023</h2>
+<ul>
+<li><a href="/2023/09/25/how-to-overcome-writers-block/">How to overcome Writer's Block</a></li>
+<li><a href="/2023/09/16/from-birthday-wish-to-hackathon-speech/">From birthday wish to hackathon: Speech to Excel</a></li>
+<li><a href="/2023/09/14/unsupervised-journey/">Unsupervised Journey</a></li>
+</ul>
+</div>
+<div class="aside-card archive-links">
+<h2>Archive years</h2>
+<p><a href="/#year-2024">2024</a> · <a href="/#year-2023">2023</a> · <a href="/#year-2017">2017</a> · <a href="/#year-2016">2016</a> · <a href="/#year-2015">2015</a> · <a href="/#year-2014">2014</a> · <a href="/#year-2013">2013</a> · <a href="/#year-2012">2012</a> · <a href="/#year-2011">2011</a> · <a href="/#year-2010">2010</a> · <a href="/#year-2009">2009</a></p>
+<p><a href="/projekty/">Projects</a> · <a href="/studium/">Studies</a></p>
+</div>
+</aside>
+</div>
+</main>
+<footer class="site-footer">
+<div class="shell-wide footer-inner">
+<span>© Peter Csiba</span>
+<div class="footer-links">
+<a href="/#archive">Archive</a>
+<a href="https://blog.petercsiba.com/">Current writing</a>
+<a href="https://github.com/petercsiba">GitHub</a>
+<a href="https://www.linkedin.com/in/peter-csiba/">LinkedIn</a>
+</div>
+</div>
+</footer>
 </body>
 </html>

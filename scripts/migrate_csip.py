@@ -461,6 +461,9 @@ def clean_content(content: Tag) -> None:
         for attribute in list(node.attrs):
             if attribute.startswith("on") or attribute in {"style", "class"}:
                 del node.attrs[attribute]
+    for text_node in list(content.find_all(string=True)):
+        if text_node.strip() in {'.author-info', '.entry-footer'}:
+            text_node.extract()
     # Empty WordPress spacer paragraphs add substantial noise on long posts.
     for paragraph in list(content.find_all("p")):
         if not paragraph.get_text(" ", strip=True) and not paragraph.find(["img", "iframe", "video", "audio"]):
@@ -828,7 +831,7 @@ def page_html(entry: dict, content: Tag, language: str, all_entries: list[dict])
   <title>{html.escape(title)} | Peter Csiba</title>
   <meta name="description" content="{html.escape(description, quote=True)}">
   <link rel="canonical" href="{SITE_URL}/{entry['path']}">
-  <link rel="icon" type="image/x-icon" href="{assets}images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="{assets}images/favicon-pc.svg">
   <link rel="stylesheet" href="{assets}style.css">
 </head>
 <body>
@@ -848,12 +851,12 @@ def page_html(entry: dict, content: Tag, language: str, all_entries: list[dict])
         </div>
         <div class="article-end">
           <span></span>
-          <p>Thanks for reading.</p>
+          <p><strong>Published</strong> {html.escape(date_label)} on csip.sk</p>
         </div>
       </article>
       <aside class="article-aside" aria-label="Related information">
         <div class="aside-card author-card">
-          <img src="{assets}images/peter-profile.webp" alt="Peter Csiba">
+          <img src="{assets}images/peter-profile-bobab-circle.webp" alt="Peter Csiba">
           <p><strong>Peter Csiba</strong> — software engineer, builder, and occasional writer.</p>
           <p><a href="https://blog.petercsiba.com/">Current writing on Unsupervised Journey →</a></p>
         </div>
@@ -942,8 +945,7 @@ def render_index(entries: list[dict], recent_writing: str | None = None) -> str:
   <meta name="description" content="Peter Csiba's writing, studies, software projects, and travel notes from 2009 onward.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="{SITE_URL}/">
-  <link rel="icon" type="image/webp" sizes="32x32" href="images/favicon-32x32.webp">
-  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="images/favicon-pc.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -951,17 +953,16 @@ def render_index(entries: list[dict], recent_writing: str | None = None) -> str:
   <main class="shell-narrow home-main">
 {featured_card_html()}
     <section class="hero" id="about">
-      <img class="hero-portrait" src="images/peter-profile.webp" alt="Peter Csiba portrait" width="112" height="112">
+      <img class="hero-portrait" src="images/peter-profile-bobab-circle.webp" alt="Peter Csiba portrait" width="112" height="112">
       <div class="hero-copy">
-        <p class="eyebrow">Software engineer · Builder · Bay Area</p>
+        <p class="profile-line">Engineering at @AssortHealth; 2x girl dad; prev. early @RobinhoodApp experience growing from Seed to IPO</p>
         <h1>Peter Csiba</h1>
         <p>Hey folks! I write at <a href="https://blog.petercsiba.com/"><strong>Unsupervised Journey</strong></a> about software, AI, finance, and learning through doing. I previously worked on search at <a href="https://www.google.com/">Google</a>, trading and money movement at <a href="https://robinhood.com/">Robinhood</a>, and payments at <a href="https://www.parafin.com/">Parafin</a>.</p>
         <p class="tagline">CSIBA = Computer Scientist In Bay Area. Lives by “Better Done than Worry”.</p>
         <div class="social-links" aria-label="Social links">
           <a href="https://github.com/petercsiba" aria-label="GitHub"><img src="images/github.svg" alt=""></a>
           <a href="https://www.linkedin.com/in/peter-csiba/" aria-label="LinkedIn"><img src="images/linkedin.svg" alt=""></a>
-          <a href="https://twitter.com/peter_csiba" aria-label="Twitter"><img src="images/twitter.svg" alt=""></a>
-          <a href="https://bento.me/peter-csiba" aria-label="Bento"><img src="images/bento.webp" alt=""></a>
+          <a href="https://x.com/peter_csiba" aria-label="X"><img src="images/x-logo.svg" alt=""></a>
           <a class="contact-note" href="https://www.strv.com/blog/silicon-valley-insights-with-peter-csiba-from-robinhood/">Invited talk: STRV, Prague 2018 ↗</a>
         </div>
       </div>
@@ -969,7 +970,6 @@ def render_index(entries: list[dict], recent_writing: str | None = None) -> str:
 
     <section id="thinking" class="archive thinking-archive">
       <div class="archive-heading">
-        <p class="eyebrow">2021–2027 · Podcast, Substack, dev.to, Medium &amp; LinkedIn</p>
         <h2>Thinking by Artisanal Writing</h2>
         <p>Essays, notes, and longer thoughts from recent years, newest first.</p>
         <nav class="year-nav" aria-label="Jump to recent writing year"><!-- recent-year-nav:start -->{recent_year_links}<!-- recent-year-nav:end --></nav>
@@ -1048,6 +1048,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .eyebrow { margin: 0 0 6px; color: var(--link); font-size: 12px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; }
 .hero h1 { margin: 0 0 14px; color: var(--ink-strong); font-family: var(--font-serif); font-size: 36px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; }
 .hero p { margin: 0 0 12px; line-height: 1.6; }
+.profile-line { color: var(--link); font-size: 14px; font-weight: 600; }
 .hero .tagline { color: var(--muted); font-size: 14px; }
 .social-links { display: flex; flex-wrap: wrap; align-items: center; gap: 13px; margin-top: 16px; }
 .social-links a:not(.contact-note) { display: inline-flex; opacity: .78; transition: opacity .15s ease-in, transform .15s ease-in; }
@@ -1272,7 +1273,7 @@ def write_featured() -> None:
   <title>{html.escape(FEATURED['title'])} | Peter Csiba</title>
   <meta name="description" content="{standfirst}">
   <link rel="canonical" href="{SITE_URL}/{FEATURED['path']}">
-  <link rel="icon" type="image/x-icon" href="{assets}images/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="{assets}images/favicon-pc.svg">
   <link rel="stylesheet" href="{assets}style.css">
 </head>
 <body>
@@ -1291,6 +1292,10 @@ def write_featured() -> None:
     <article class="interview-body">
 {body}
     </article>
+    <div class="article-end published-footer">
+      <span></span>
+      <p><strong>Published</strong> on Transformational Blueprints · Podcast</p>
+    </div>
     <p class="back-link"><a href="/#archive">← All writing and projects</a></p>
   </main>
 {footer_markup()}

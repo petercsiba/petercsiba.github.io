@@ -762,18 +762,25 @@ def formatted_date(entry: dict) -> str:
     return value
 
 
-def header_markup() -> str:
-    return """  <header class="site-header">
+def header_markup(assets: str = "") -> str:
+    return f"""  <header class="site-header">
     <div class="shell-wide header-row">
-      <a class="site-name" href="/">Peter Csiba</a>
-      <nav aria-label="Main navigation">
-        <a href="/featured/its-a-people-problem-not-a-tech-problem/">⭐ Featured</a>
-        <a href="/#thinking">Thinking</a>
-        <a href="/#archive">Archive</a>
-        <a href="https://blog.petercsiba.com/">Current writing</a>
-        <a href="/#about">About</a>
-      </nav>
+      <a class="site-name" href="/"><img class="header-avatar" src="{assets}images/peter-profile-bobab-circle.webp" alt=""><span>Peter Csiba</span></a>
+      <div class="header-tools">
+        <nav aria-label="Main navigation">
+          <a href="/featured/its-a-people-problem-not-a-tech-problem/">⭐ Featured</a>
+          <a href="/#thinking">Thinking</a>
+          <a href="/#archive">Archive</a>
+          <a href="https://blog.petercsiba.com/">Current writing</a>
+        </nav>
+        <div class="social-links header-social" aria-label="Social links">
+          <a href="https://github.com/petercsiba" aria-label="GitHub"><img src="{assets}images/github.svg" alt=""></a>
+          <a href="https://www.linkedin.com/in/peter-csiba/" aria-label="LinkedIn"><img src="{assets}images/linkedin.svg" alt=""></a>
+          <a href="https://x.com/peter_csiba" aria-label="X"><img src="{assets}images/x-logo.svg" alt=""></a>
+        </div>
+      </div>
     </div>
+    <div class="shell-wide"><p class="header-topics">Ruminates on creating systems, startup careers, family office and home improvement</p></div>
   </header>"""
 
 
@@ -835,7 +842,7 @@ def page_html(entry: dict, content: Tag, language: str, all_entries: list[dict])
   <link rel="stylesheet" href="{assets}style.css">
 </head>
 <body>
-{header_markup()}
+{header_markup(assets)}
   <main class="shell-wide page-main">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="/">Home</a><span>›</span><a href="/#year-{year}">{year}</a><span>›</span><span>{html.escape(kind)}</span>
@@ -949,25 +956,9 @@ def render_index(entries: list[dict], recent_writing: str | None = None) -> str:
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-{header_markup()}
+{header_markup("")}
   <main class="shell-narrow home-main">
 {featured_card_html()}
-    <section class="hero" id="about">
-      <img class="hero-portrait" src="images/peter-profile-bobab-circle.webp" alt="Peter Csiba portrait" width="112" height="112">
-      <div class="hero-copy">
-        <p class="profile-line">Engineering at @AssortHealth; 2x girl dad; prev. early @RobinhoodApp experience growing from Seed to IPO</p>
-        <h1>Peter Csiba</h1>
-        <p>Hey folks! I write at <a href="https://blog.petercsiba.com/"><strong>Unsupervised Journey</strong></a> about software, AI, finance, and learning through doing. I previously worked on search at <a href="https://www.google.com/">Google</a>, trading and money movement at <a href="https://robinhood.com/">Robinhood</a>, and payments at <a href="https://www.parafin.com/">Parafin</a>.</p>
-        <p class="tagline">CSIBA = Computer Scientist In Bay Area. Lives by “Better Done than Worry”.</p>
-        <div class="social-links" aria-label="Social links">
-          <a href="https://github.com/petercsiba" aria-label="GitHub"><img src="images/github.svg" alt=""></a>
-          <a href="https://www.linkedin.com/in/peter-csiba/" aria-label="LinkedIn"><img src="images/linkedin.svg" alt=""></a>
-          <a href="https://x.com/peter_csiba" aria-label="X"><img src="images/x-logo.svg" alt=""></a>
-          <a class="contact-note" href="https://www.strv.com/blog/silicon-valley-insights-with-peter-csiba-from-robinhood/">Invited talk: STRV, Prague 2018 ↗</a>
-        </div>
-      </div>
-    </section>
-
     <section id="thinking" class="archive thinking-archive">
       <div class="archive-heading">
         <h2>Thinking by Artisanal Writing</h2>
@@ -1036,11 +1027,16 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .shell-narrow { width: min(calc(100% - 48px), 768px); margin-inline: auto; }
 .site-header { padding: 24px 0 16px; background: #fff; border-bottom: 1px solid #f0f1f3; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.site-name { color: var(--ink-strong); font-size: 22px; font-weight: 500; text-decoration: none; letter-spacing: -.01em; }
+.site-name { display: inline-flex; align-items: center; gap: 13px; color: var(--ink-strong); font-family: var(--font-serif); font-size: 32px; font-weight: 400; text-decoration: none; letter-spacing: -.015em; }
 .site-name:hover { color: var(--link); }
 .site-header nav { display: flex; flex-wrap: wrap; gap: 8px 26px; }
 .site-header nav a { color: var(--ink-strong); font-size: 15px; text-decoration: none; }
 .site-header nav a:hover { color: var(--link); }
+.header-avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.header-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.header-social { display: flex; align-items: center; gap: 10px; }
+.header-social img { width: 20px; height: 20px; }
+.header-topics { margin: 10px 0 0 61px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .home-main { padding-top: 44px; }
 .hero { display: flex; align-items: flex-start; gap: 26px; padding: 28px 32px; margin-bottom: 56px; background: linear-gradient(120deg, #f5f9fe 0%, #fff 70%); border: 1px solid #e5edf7; border-left: 4px solid var(--link); border-radius: 8px; }
 .hero-portrait { flex: none; width: 112px; height: 112px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 5px #fff, 0 0 0 6px #dfe7f1; }
@@ -1163,7 +1159,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .shell-wide, .shell-narrow { width: min(calc(100% - 28px), 768px); }
   .site-header { padding-top: 18px; }
   .header-row { align-items: flex-start; flex-direction: column; gap: 12px; }
-  .site-name { font-size: 20px; }
+  .site-name { font-size: 28px; }
+  .header-topics { margin-left: 0; }
   .home-main { padding-top: 26px; }
   .hero { flex-direction: column; gap: 22px; padding: 22px 20px; margin-bottom: 40px; }
   .hero-portrait { width: 86px; height: 86px; }
@@ -1277,7 +1274,7 @@ def write_featured() -> None:
   <link rel="stylesheet" href="{assets}style.css">
 </head>
 <body>
-{header_markup()}
+{header_markup(assets)}
   <main class="shell-wide interview-page">
     <section class="interview-masthead">
       <p class="interview-kicker"><span class="featured-star" aria-hidden="true">⭐</span> Featured interview · Transformational Blueprints</p>

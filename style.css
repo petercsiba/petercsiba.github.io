@@ -23,11 +23,16 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .shell-narrow { width: min(calc(100% - 48px), 768px); margin-inline: auto; }
 .site-header { padding: 24px 0 16px; background: #fff; border-bottom: 1px solid #f0f1f3; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.site-name { color: var(--ink-strong); font-size: 22px; font-weight: 500; text-decoration: none; letter-spacing: -.01em; }
+.site-name { display: inline-flex; align-items: center; gap: 13px; color: var(--ink-strong); font-family: var(--font-serif); font-size: 32px; font-weight: 400; text-decoration: none; letter-spacing: -.015em; }
 .site-name:hover { color: var(--link); }
 .site-header nav { display: flex; flex-wrap: wrap; gap: 8px 26px; }
 .site-header nav a { color: var(--ink-strong); font-size: 15px; text-decoration: none; }
 .site-header nav a:hover { color: var(--link); }
+.header-avatar { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.header-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
+.header-social { display: flex; align-items: center; gap: 10px; }
+.header-social img { width: 20px; height: 20px; }
+.header-topics { margin: 10px 0 0 61px; color: var(--muted); font-size: 15px; line-height: 1.5; }
 .home-main { padding-top: 44px; }
 .hero { display: flex; align-items: flex-start; gap: 26px; padding: 28px 32px; margin-bottom: 56px; background: linear-gradient(120deg, #f5f9fe 0%, #fff 70%); border: 1px solid #e5edf7; border-left: 4px solid var(--link); border-radius: 8px; }
 .hero-portrait { flex: none; width: 112px; height: 112px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 5px #fff, 0 0 0 6px #dfe7f1; }
@@ -150,7 +155,8 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .shell-wide, .shell-narrow { width: min(calc(100% - 28px), 768px); }
   .site-header { padding-top: 18px; }
   .header-row { align-items: flex-start; flex-direction: column; gap: 12px; }
-  .site-name { font-size: 20px; }
+  .site-name { font-size: 28px; }
+  .header-topics { margin-left: 0; }
   .home-main { padding-top: 26px; }
   .hero { flex-direction: column; gap: 22px; padding: 22px 20px; margin-bottom: 40px; }
   .hero-portrait { width: 86px; height: 86px; }

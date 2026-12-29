@@ -1,7 +1,9 @@
 .DS_Store
 .idea
+.opencode
 .cache/
 __pycache__/
 opencode.json
 data/crm
+data/crm2
 scripts

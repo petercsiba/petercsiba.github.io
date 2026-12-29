@@ -1177,6 +1177,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .interview-body { margin: 36px auto 44px; max-width: 768px; font-family: var(--font-sans); font-size: 18px; line-height: 1.72; }
 .interview-body p { margin: 0 0 1.25em; }
 .interview-body h2 { margin: 40px 0 20px; padding-top: 20px; color: var(--ink-strong); border-top: 1px solid var(--line); font-family: var(--font-sans); font-size: 25px; font-weight: 600; line-height: 1.3; letter-spacing: 0; }
+.interview-body .trust-callout { margin: 40px 0 8px; padding: 22px 24px; background: #f1f7fd; border-left: 4px solid var(--link); border-radius: 6px; color: var(--ink-strong); font-family: var(--font-sans); font-size: 21px; font-weight: 600; line-height: 1.5; }
 .interview-question { margin-top: 28px; color: var(--ink-strong); font-family: var(--font-sans); font-size: 19px; font-weight: 600; line-height: 1.5; break-after: avoid; }
 .question-mark { margin-right: 6px; color: var(--accent); }
 .speaker { color: var(--link); font-family: var(--font-sans); font-size: .88em; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
@@ -1270,6 +1271,9 @@ def featured_body_html() -> str:
                 f'<p class="interview-question"><span class="question-mark" aria-hidden="true">Q.</span> '
                 f'{html.escape(block)}</p>'
             )
+            continue
+        if block.startswith("Trust is not a feature"):
+            parts.append(f'<p class="trust-callout">{html.escape(block)}</p>')
             continue
         css_class = ' class="lead-paragraph"' if first_paragraph else ""
         parts.append(f"<p{css_class}>{html.escape(block)}</p>")

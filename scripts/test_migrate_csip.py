@@ -111,5 +111,32 @@ class MigrationTests(unittest.TestCase):
             self.assertIn(url, card)
 
 
+    def test_featured_selected_redlines_and_kept_items(self):
+        source = (migration.ROOT / migration.FEATURED["source"]).read_text(encoding="utf-8")
+        for forbidden in [
+            "scarred those relationships",
+            "RPA",
+            "computer-use workarounds",
+            "around 40 orthopedic clinics",
+            "banana cake",
+            "zero outages",
+            "Redox",
+            "handle the triage",
+            "75% delivers the commercial value",
+            "high stakes are just another constraint",
+        ]:
+            self.assertNotIn(forbidden, source)
+        for kept in [
+            "charging anywhere from a few cents to $2 per API call",
+            "100% unified",
+            "the volatility was just too much",
+            "guardrails—the “harness”—are airtight",
+            "about 15 EHRs",
+        ]:
+            self.assertIn(kept, source)
+        self.assertIn("a lot of orthopedic clinics", source)
+        self.assertIn("Trust is not a feature you add after the technology. It is the product:", source)
+
+
 if __name__ == "__main__":
     unittest.main()
